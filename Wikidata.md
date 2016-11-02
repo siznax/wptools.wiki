@@ -1,6 +1,6 @@
-We process Wikidata as follows. `props` are all the Wikidata [properties](https://www.wikidata.org/wiki/Wikidata:Glossary#Entities.2C_items.2C_properties_and_queries) that we listen for (via `_WIKIPROPS`) when we call `get_wikidata()` for an entity. Some of these properties will have a value that we can use immediately. Some of them have claims ("Q values" or "items") which must be [parsed](https://www.mediawiki.org/wiki/API:Presenting_Wikidata_knowledge#Parsing_claims) with another API call (`get_claims()`). 
+We process Wikidata as follows: `props` are all the Wikidata [properties](https://www.wikidata.org/wiki/Wikidata:Glossary#Entities.2C_items.2C_properties_and_queries) that we listen for (via `_WIKIPROPS`) when we call `get_wikidata()` for an entity. Some of these properties will have a value that we can use immediately. Some of them have claims ("Q values" or "items") which must be [parsed](https://www.mediawiki.org/wiki/API:Presenting_Wikidata_knowledge#Parsing_claims) with another API call (`get_claims()`). 
 
-We call them "claims" because that is how properties are presented by the Wikidata API (`entities[<item>][claims][<property>]`). We define a selection of properties because the [list of all properties](https://www.wikidata.org/wiki/Wikidata:List_of_properties) is enormous.
+We call them "claims" because that is how properties are presented by the Wikidata API (`entities[<item>][claims][<property>]`). We define a selection of properties because the [list of all properties](https://www.wikidata.org/wiki/Wikidata:List_of_properties) is enormous, and growing!
 
 Let's look at an example:
 
@@ -9,7 +9,21 @@ Let's look at an example:
 www.wikidata.org (wikidata) Art_Blakey
 www.wikidata.org (wikidata) Q8341|Q30|Q5|Q9048913
 en.wikipedia.org (imageinfo) File:Art Blakey08.JPG
-...
+Art_Blakey (en)
+{
+  cache: <dict(3)> {claims, imageinfo, wikidata}
+  claims: <dict(5)> {Q1342, Q30, Q5, Q8341, Q9048913}
+  description: American jazz drummer and bandleader
+  images: <list(1)>
+  label: Art Blakey
+  lang: en
+  modified: 2016-10-26T02:12:30Z
+  props: <dict(10)> {P136, P18, P19, P27, P31, P345, P569, P570, P85...
+  title: Art_Blakey
+  wikibase: Q311715
+  wikidata: <dict(10)> {IMDB, birth, birthplace, category, citizensh...
+  wikidata_url: https://www.wikidata.org/wiki/Q311715
+}
 ```
 
 Here are the properties and values we found for [Art Blakey](https://www.wikidata.org/w/api.php?action=wbgetentities&formatversion=2&ids=&languages=en&props=info|claims|descriptions|labels|sitelinks&redirects=yes&sites=enwiki&titles=Art_Blakey) with `get_wikidata()`:
@@ -48,7 +62,7 @@ Some property values are useful right away:
 P856: website = http://www.artblakey.com
 ```
 
-So that gets put in `wikidata` with the meaningful label we defined:
+So that gets put in `wikidata` with the meaningful label we defined in `_WIKIPROPS`:
 
 ```
 >>> art.wikidata['website']
@@ -77,14 +91,14 @@ When we get unresolved claims, the tool will call `get_claims()` (from above):
 www.wikidata.org (wikidata) Q8341|Q30|Q5|Q9048913
 ```
 
-You can find the [claims query](https://www.wikidata.org/w/api.php?action=wbgetentities&formatversion=2&ids=Q8341|Q30|Q5|Q9048913&languages=en&props=labels&redirects=yes&sites=&titles=) in the `cache` attribute:
+You can find the [claims query](https://www.wikidata.org/w/api.php?action=wbgetentities&formatversion=2&ids=Q8341|Q30|Q5|Q9048913&languages=en&props=labels&redirects=yes&sites=&titles=) in the `cache` attribute. We reuse the `action=wbgetentities` query with no title, and "Q values" or items for the `ids` parameter:
 
 ```
->>> art.cache['claims']['query'].replace('&format=json','')
+>>> art.cache['claims']['query']
 u'https://www.wikidata.org/w/api.php?action=wbgetentities&formatversion=2&ids=Q8341|Q30|Q5|Q9048913&languages=en&props=labels&redirects=yes&sites=&titles='
 ```
 
-We put the fully determined values for each claim into `wikidata`:
+We update `wikidata` with the fully determined value for each claim:
 
 ```
 >>> art.wikidata
@@ -110,7 +124,9 @@ Our `get_wikidata()` query returned many properties we did not resolve:
 46
 ```
 
-That's normal. You can listen for additional Wikidata properties by extending `_WIKIPROPS`:
+That is expected because we do not listen for all possible properties (as mentioned above). 
+
+You can listen for additional Wikidata properties by extending `_WIKIPROPS`:
 
 ```
 >>> art = wptools.page('Art Blakey')
@@ -133,3 +149,5 @@ Art_Blakey (en)
 >>> art.wikidata['birthplace']
 u'Pittsburgh'
 ```
+
+Now we know that Art Blakey's birthplace ("Pittsburgh") is Wikidata item [Q1342](https://www.wikidata.org/wiki/Q1342), but we only needed to ask for property [P19](https://www.wikidata.org/wiki/Property:P19) ("place of birth").
