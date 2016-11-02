@@ -1,4 +1,4 @@
-We process Wikidata as follows: `props` are all the Wikidata [properties](https://www.wikidata.org/wiki/Wikidata:Glossary#Entities.2C_items.2C_properties_and_queries) that we listen for (via `_WIKIPROPS`) when we call `get_wikidata()` for an entity. Some of these properties will have a value that we can use immediately. Some of them have claims ("Q values" or "items") which must be [parsed](https://www.mediawiki.org/wiki/API:Presenting_Wikidata_knowledge#Parsing_claims) with another API call (`get_claims()`). 
+We get Wikidata from the Wikidata API via [wbgetentities](https://www.wikidata.org/w/api.php?action=help&modules=wbgetentities). Our `props` are all the Wikidata [properties](https://www.wikidata.org/wiki/Wikidata:Glossary#Entities.2C_items.2C_properties_and_queries) that we listen for (via `_WIKIPROPS`) when we call `get_wikidata()` for an entity. Some of these properties will have a value that we can use immediately. Some of them have claims ("Q values" or "items") which must be [parsed](https://www.mediawiki.org/wiki/API:Presenting_Wikidata_knowledge#Parsing_claims) with another API call (`get_claims()`). 
 
 We call them "claims" because that is how properties are presented by the Wikidata API (`entities[<item>][claims][<property>]`). We define a selection of properties because the [list of all properties](https://www.wikidata.org/wiki/Wikidata:List_of_properties) is enormous, and growing!
 
@@ -151,3 +151,18 @@ u'Pittsburgh'
 ```
 
 Now we know that Art Blakey's birthplace ("Pittsburgh") is Wikidata item [Q1342](https://www.wikidata.org/wiki/Q1342), but we only needed to ask for property [P19](https://www.wikidata.org/wiki/Property:P19) ("place of birth").
+
+Further reading
+---------------
+
+* https://www.mediawiki.org/wiki/Wikibase/DataModel#Overview_of_the_data_model
+* https://www.wikidata.org/wiki/Help:Wikidata_datamodel
+* https://www.mediawiki.org/wiki/Wikibase/API#wbgetentities
+* https://www.mediawiki.org/wiki/API:Presenting_Wikidata_knowledge
+
+Properties
+
+* https://www.wikidata.org/wiki/Wikidata:List_of_properties/all
+* https://www.wikidata.org/wiki/Wikidata:List_of_properties/Generic
+* https://www.wikidata.org/wiki/Wikidata:List_of_properties/Person
+* https://www.wikidata.org/wiki/Wikidata:WikiProject_Taxonomy#Properties_each_item_.28that_deals_with_a_taxon.29_should_have
