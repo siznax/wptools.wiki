@@ -14,8 +14,7 @@ If you are new to MediaWiki APIs, and would like to know more, please see:
 * https://www.wikidata.org/wiki/Wikidata:Data_access
 * https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_records
 
-This project is listed in the MediaWiki  
-[API docs](https://www.mediawiki.org/wiki/API:Client_code#Python)
+This project is listed in the MediaWiki [API docs](https://www.mediawiki.org/wiki/API:Client_code#Python)
 as "wptools".
 
 
