@@ -75,8 +75,7 @@ But other property values are "claims" that need to be resolved:
 P136: genre = Q8341
 ```
 
-Property values that start with "Q" get put into `claims`. For example, this says that `art` has the item [Q8341](https://www.wikidata.org/wiki/Q8341) (jazz) for his _genre_:
-
+Property values that start with "Q" get put into `claims`:
 ```
 >>> art.claims
 {u'Q30': 'citizenship',
@@ -85,20 +84,24 @@ Property values that start with "Q" get put into `claims`. For example, this say
  u'Q9048913': 'category'}
 ```
 
+That says that `art` has the Wikidata item [Q8341](https://www.wikidata.org/wiki/Q8341) (jazz) for his _genre_.
+
 When we get unresolved claims, the tool will call `get_claims()` (from above):
 
 ```
 www.wikidata.org (wikidata) Q8341|Q30|Q5|Q9048913
 ```
 
-You can find the [claims query](https://www.wikidata.org/w/api.php?action=wbgetentities&formatversion=2&ids=Q8341|Q30|Q5|Q9048913&languages=en&props=labels&redirects=yes&sites=&titles=) in the `cache` attribute. We reuse the `action=wbgetentities` query with no title, and "Q values" or items for the `ids` parameter:
+You can find the [claims query](https://www.wikidata.org/w/api.php?action=wbgetentities&formatversion=2&ids=Q8341|Q30|Q5|Q9048913&languages=en&props=labels&redirects=yes&sites=&titles=) in the `cache` attribute:
 
 ```
 >>> art.cache['claims']['query']
 u'https://www.wikidata.org/w/api.php?action=wbgetentities&formatversion=2&ids=Q8341|Q30|Q5|Q9048913&languages=en&props=labels&redirects=yes&sites=&titles='
 ```
 
-We update `wikidata` with the fully determined value for each claim:
+We reuse the `action=wbgetentities` query with no title, and "Q values" or items for the `ids` parameter.
+
+We then update the `wikidata` attribute with the fully determined value for each claim:
 
 ```
 >>> art.wikidata
@@ -113,7 +116,7 @@ We update `wikidata` with the fully determined value for each claim:
  'website': u'http://www.artblakey.com'}
 ```
 
-Our `get_wikidata()` query returned many properties we did not resolve:
+Our `get_wikidata()` query returned many properties which we did not resolve:
 
 ```
 >>> len(art.wikidata)
@@ -124,7 +127,7 @@ Our `get_wikidata()` query returned many properties we did not resolve:
 46
 ```
 
-That is expected because we do not listen for all possible properties (as mentioned above). 
+That is expected because we do not listen for all possible properties, as mentioned above.
 
 You can listen for additional Wikidata properties by extending `_WIKIPROPS`:
 
@@ -150,7 +153,8 @@ Art_Blakey (en)
 u'Pittsburgh'
 ```
 
-Now we know that Art Blakey's birthplace ("Pittsburgh") is Wikidata item [Q1342](https://www.wikidata.org/wiki/Q1342), but we only needed to ask for property [P19](https://www.wikidata.org/wiki/Property:P19) ("place of birth").
+Now we know that Art Blakey's birthplace ("Pittsburgh") is Wikidata item [Q1342](https://www.wikidata.org/wiki/Q1342), but we only needed to ask for property [P19](https://www.wikidata.org/wiki/Property:P19) ("place of birth") and we can assign 
+that property a convenient label.
 
 Further reading
 ---------------
