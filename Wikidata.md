@@ -153,8 +153,8 @@ Art_Blakey (en)
 u'Pittsburgh'
 ```
 
-Now we know that Art Blakey's birthplace ("Pittsburgh") is Wikidata item [Q1342](https://www.wikidata.org/wiki/Q1342), but we only needed to ask for property [P19](https://www.wikidata.org/wiki/Property:P19) ("place of birth") and we can assign 
-that property a convenient label.
+Now we know that Art Blakey's birthplace ("Pittsburgh") is Wikidata item [Q1342](https://www.wikidata.org/wiki/Q1342), but we only needed to ask for property [P19](https://www.wikidata.org/wiki/Property:P19) ("place of birth") and we assigned 
+that property a convenient label 'birthplace'.
 
 Further reading
 ---------------
