@@ -1,6 +1,4 @@
-Currently we get an extract of only the "lead section" (content before
-the first setion) using ``action=query`` with ``&prop=extracts`` and
-``&exintro``. The lead section is essentially a summary of the article.
+Currently we get an extract of only the "lead section" (content before the first heading) using ``action=query`` with ``&prop=extracts`` and ``&exintro``. The lead section is essentially a summary of the article.
 
 * https://www.mediawiki.org/wiki/Extension:TextExtracts
 * https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Lead_section
