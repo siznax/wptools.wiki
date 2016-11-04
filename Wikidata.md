@@ -7,7 +7,7 @@ Let's look at an example:
 ```
 >>> art = wptools.page('Art Blakey').get_wikidata()
 www.wikidata.org (wikidata) Art_Blakey
-www.wikidata.org (wikidata) Q8341|Q30|Q5|Q9048913
+www.wikidata.org (claims) Q8341|Q30|Q5|Q9048913
 en.wikipedia.org (imageinfo) File:Art Blakey08.JPG
 Art_Blakey (en)
 {
@@ -89,7 +89,7 @@ That says that `art` has the Wikidata item [Q8341](https://www.wikidata.org/wiki
 When we get unresolved claims, the tool will call `get_claims()` (from above):
 
 ```
-www.wikidata.org (wikidata) Q8341|Q30|Q5|Q9048913
+www.wikidata.org (claims) Q8341|Q30|Q5|Q9048913
 ```
 
 You can find the [claims query](https://www.wikidata.org/w/api.php?action=wbgetentities&formatversion=2&ids=Q8341|Q30|Q5|Q9048913&languages=en&props=labels&redirects=yes&sites=&titles=) in the `cache` attribute:
@@ -138,7 +138,7 @@ You can listen for additional Wikidata properties by extending `_WIKIPROPS`:
 
 >>> art.get_wikidata()
 www.wikidata.org (wikidata) Art_Blakey
-www.wikidata.org (wikidata) Q8341|Q30|Q5|Q1342|Q9048913
+www.wikidata.org (claims) Q8341|Q30|Q5|Q1342|Q9048913
 en.wikipedia.org (imageinfo) File:Art Blakey08.JPG
 Art_Blakey (en)
 {
