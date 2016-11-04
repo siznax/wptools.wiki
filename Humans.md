@@ -1,6 +1,3 @@
-Humans
-------
-
 A goal of this project is to make it easier for humans—all humans.
 Let's have a preference for using Women, People of Color, and LGBTQ
 (lesbian, gay, bisexual, transgender, and queer) people in our
