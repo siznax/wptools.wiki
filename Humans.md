@@ -18,4 +18,4 @@ examples.
 11. Simone de Beauvoir - French writer, intellectual, existentialist philosopher, political activist, feminist, and social theorist
 12. Guatama Buddha - Nepalese (Madhesi) spiritual teacher on whose teachings Buddhism was founded
 13. Jill Lepore - American historian
-14. Jeann d'Arc - folk heroine and Roman Catholic saint
+14. Jeanne d'Arc - folk heroine and Roman Catholic saint
