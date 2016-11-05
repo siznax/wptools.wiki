@@ -1,7 +1,7 @@
 We ``get_rest`` results from https://en.wikipedia.org/api/rest_v1/
 
     /page/mobile-text/ => OK for lead HTML
-        json["sections"[0]["items"]
+        json["sections"][0]["items"]
         - ignore hatnote
         - prune references
         - prune IPA audio
