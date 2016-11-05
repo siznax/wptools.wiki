@@ -3,7 +3,7 @@ Let's have a preference for using Women, People of Color, and LGBTQ
 (lesbian, gay, bisexual, transgender, and queer) people in our
 examples.
 
-**README.md**
+**README.md**:
 
 1. Flannery O'Connor - American novelist, short story writer
 2. 穐吉敏子 (ja) Toshiko Akiyoshi - Japanese American jazz musician
