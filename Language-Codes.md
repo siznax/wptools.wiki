@@ -1,7 +1,9 @@
-Here's a list of language codes (even non-standard ones) currently in use:  
+[Wikimedia language codes](https://meta.wikimedia.org/wiki/Wikimedia_language_code) may surprise you.
+
+Here's a list of language codes currently in use:    
 https://meta.wikimedia.org/wiki/Table_of_Wikimedia_projects
 
-Another list sorted by number of articles:  
+Wikipedias sorted by number of articles (with language codes):    
 https://meta.wikimedia.org/wiki/List_of_Wikipedias
 
 
