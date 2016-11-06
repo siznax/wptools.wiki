@@ -6,7 +6,7 @@ All images are stored in the `images` attribute:
 images = [
   {'kind': 'parse-image', <imageinfo>},      # infobox['image']
   {'kind': 'parse-cover', <imageinfo>},      # infobox['Cover']
-  {'kind': 'query-thumbnail', <imageinfo>},  # query['page']['thumbnail']
+  {'kind': 'query-pageimage', <imageinfo>},  # query['page']['pageimage']
   {'kind': 'query-thumbnail', <imageinfo>},  # query['page']['thumbnail']
   {'kind': 'rest-image', <imageinfo>},       # rest['image']
   {'kind': 'rest-thum', <imageinfo>},        # rest['thumb']
