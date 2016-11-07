@@ -23,7 +23,7 @@ en.wikipedia.org (imageinfo) File:LetItBe.jpg
 ...
 ```
 
-and can be queried with the `image()` method:
+and can be queried with the `image(~kind)` method:
 
 ```python
 >>> p.image('cover')['url']
