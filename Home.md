@@ -1,4 +1,7 @@
-Welcome to the wptools wiki! 
+Welcome to the wptools wiki!
+
+[![pypi](https://img.shields.io/pypi/v/wptools.svg)](https://pypi.python.org/pypi/wptools/)
+[![ci](https://api.travis-ci.org/siznax/wptools.svg?branch=master)](https://travis-ci.org/siznax/wptools)
 
 This project is listed in the MediaWiki [API docs](https://www.mediawiki.org/wiki/API:Client_code#Python)
 as "wptools".
