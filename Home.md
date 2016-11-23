@@ -1,7 +1,8 @@
 Welcome to the wptools wiki!
 
 [![pypi](https://img.shields.io/pypi/v/wptools.svg)](https://pypi.python.org/pypi/wptools/)
-[![ci](https://api.travis-ci.org/siznax/wptools.svg?branch=master)](https://travis-ci.org/siznax/wptools)
+[![travis](https://api.travis-ci.org/siznax/wptools.svg?branch=master)](https://travis-ci.org/siznax/wptools)
+[![coveralls](https://coveralls.io/repos/github/siznax/wptools/badge.svg?branch=master)](https://coveralls.io/github/siznax/wptools)
 
 This project is listed in: 
 
