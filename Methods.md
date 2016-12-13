@@ -1,4 +1,4 @@
-Get help like this:
+Get help on instance methods like this:
 
 ```python
 >>> help(wptools.core)
