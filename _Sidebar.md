@@ -1,3 +1,7 @@
+[Install](https://github.com/siznax/wptools#install)
+
+[Usage](https://github.com/siznax/wptools#usage)
+
 [Examples](https://github.com/siznax/wptools#examples)
 
 [Methods](Methods)
@@ -17,4 +21,3 @@ Notes
 * [Wikidata](Wikidata)
 * [Wikitext](Wikitext)
 
-Usage
