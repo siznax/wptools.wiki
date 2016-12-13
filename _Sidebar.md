@@ -4,17 +4,17 @@ Methods
 
 Notes
 
-* DBPedia
-* Extracts
-* Hovercards
-* Humans
-* Images
-* Infoboxes
-* Language Codes
-* Parse tree
-* RESTBase
-* URL Shortener
-* Wikidata
-* Wikitext
+* [DBPedia](../DBPedia)
+* [Extracts](../Extracts)
+* [Hovercards](../Hovercards)
+* [Humans](../Humans)
+* [Images](../Images)
+* [Infoboxes](../Infoboxes)
+* [Language Codes](../Language Codes)
+* [Parse tree](../Parse tree)
+* [RESTBase](../RESTBase)
+* [URL Shortener](../URL Shortener)
+* [Wikidata](../Wikidata)
+* [Wikitext](../Wikitext)
 
 Usage
