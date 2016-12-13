@@ -1,4 +1,4 @@
-Examples
+[Examples](https://github.com/siznax/wptools#examples)
 
 [Methods](Methods)
 
