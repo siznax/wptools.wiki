@@ -1,6 +1,6 @@
 Examples
 
-Methods
+[Methods](Methods)
 
 Notes
 
