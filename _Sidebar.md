@@ -14,7 +14,7 @@ Notes
 * [Humans](Humans)
 * [Images](Images)
 * [Infoboxes](Infoboxes)
-* [Language Codes](Language Codes)
+* [Language Codes](Language_Codes)
 * [Parse tree](Parse tree)
 * [RESTBase](RESTBase)
 * [URL Shortener](URL Shortener)
