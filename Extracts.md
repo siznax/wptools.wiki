@@ -10,7 +10,9 @@ https://en.wikipedia.org/w/api.php?action=query&prop=extracts&titles=Abraham_Lin
 We get the extract in HTML and put it in the attribute `extract`, which we convert to Markdown text and put that into `extext`.
 
 ```
-exhtml: extract as HTML
-extext: extract as Markdown text
-extract: plain text extract
+{
+  exhtml: extract as HTML
+  extext: extract as Markdown text
+  extract: plain text extract
+}
 ```
