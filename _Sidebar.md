@@ -15,9 +15,9 @@ Notes
 * [Images](Images)
 * [Infoboxes](Infoboxes)
 * [Language Codes](Language-Codes)
-* [Parse tree](Parse tree)
+* [Parse tree](Parse-tree)
 * [RESTBase](RESTBase)
-* [URL Shortener](URL Shortener)
+* [URL Shortener](URL-Shortener)
 * [Wikidata](Wikidata)
 * [Wikitext](Wikitext)
 
