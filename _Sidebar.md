@@ -2,7 +2,7 @@ Basics
 
 * [Install](Install)
 * [Usage](Usage)
-* [Examples](https://github.com/siznax/wptools#examples)
+* [Examples](Examples)
 * [Methods](Methods)
 
 Details
