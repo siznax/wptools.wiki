@@ -1,0 +1,154 @@
+.. code-block:: python
+
+    >>> import wptools
+
+
+An instance can be initialized by:
+
+**wptools.page**
+
+- ``None``: <NoneType>
+- ``lang``: <str> MediaWiki `language code`_ (default='en')
+- ``pageid``: <int> a MediaWiki Page ID
+- ``title``: <str> a MediaWiki article title
+- ``wiki``: <str> any MediaWiki site
+- ``wikibase``: <str> Wikidata item `entity ID`_
+
+.. _`language code`: https://meta.wikimedia.org/wiki/Table_of_Wikimedia_projects
+.. _`entity ID`: https://www.wikidata.org/wiki/Wikidata:Glossary#Entities.2C_items.2C_properties_and_queries
+
+
+The simplest way to begin is with a title:
+
+.. code-block:: python
+
+    >>> f = wptools.page("Flannery O'Connor")
+    Flannery_O'Connor (en)
+    {
+      lang: en
+      title: Flannery_O'Connor
+    }
+
+
+The default language is 'en' (English):
+
+.. code-block:: python
+
+    >>> t = wptools.page('穐吉敏子')
+    穐吉敏子 (en)
+    {
+      lang: en
+      title: 穐吉敏子
+    }
+
+
+Leaving off arguments invokes a random_ lookup in English:
+
+.. code-block:: python
+
+    >>> r = wptools.page()
+    en.wikipedia.org (random) 🍜
+    Sylvia_Rivera (en)
+    {
+      lang: en
+      pageid: 3296309
+      title: Sylvia_Rivera
+    }
+
+.. _random: https://www.mediawiki.org/wiki/API:Random
+
+
+If you give only *lang*, you get a random_ article in that language:
+
+.. code-block:: python
+
+    >>> zh = wptools.page(lang='zh')
+    zh.wikipedia.org (random) 🍰
+    哈莉特·塔布曼 (zh)
+    {
+      lang: zh
+      pageid: 211070
+      title: 哈莉特·塔布曼
+    }
+
+
+You can also start with a *wikibase* item:
+
+.. code-block:: python
+
+    >>> q = wptools.page(wikibase='Q43303')
+    Q43303 (en)
+    {
+      lang: en
+      wikibase: Q43303
+    }
+
+
+Or, another *wiki* site:
+
+.. code-block:: python
+
+    >>> m = wptools.page(wiki='en.wikiquote.org')
+    en.wikiquote.org (random) 🍪
+    Malala_Yousafzai (en)
+    {
+      lang: en
+      pageid: 146817
+      title: Malala_Yousafzai
+      wiki: en.wikiquote.org
+    }
+
+
+Instance attributes echo automatically. You can turn that off with
+``silent=True``:
+
+.. code-block:: python
+
+    >>> r = wptools.page(silent=True)
+
+
+Request details echo to *stderr* with ``verbose=True``:
+
+.. code-block:: python
+
+    >>> r = wptools.page(verbose=True)
+
+
+All API entrypoints support setting ``proxy`` and ``timeout`` (in seconds):
+
+.. code-block:: python
+
+    >>> r.get(proxy='http://example.com:80', timeout=5)
+
+
+You can skip requests using the ``skip`` attribute:
+
+.. code-block:: python
+
+    >>> r = wptools.page(skip='claims imageinfo')
+
+
+All API queries and results are cached in the ``cache`` attribute:
+
+.. code-block::
+
+    <page>.cache
+    {
+      claims:    {query, response, info},
+      imageinfo: {query, response, info},
+      parse:     {query, response, info},
+      query:     {query, response, info},
+      rest:      {query, response, info},
+      wikidata:  {query, response, info}
+    }
+
+The ``wptools`` user-agent_ will look like this:
+
+.. code-block::
+
+    wptools/<version> (https://github.com/siznax/wptools) <libs>
+
+.. _user-agent: https://meta.wikimedia.org/wiki/User-Agent_policy
+
+
+
