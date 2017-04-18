@@ -9,7 +9,7 @@ This project is listed in:
 * MediaWiki [API docs](https://www.mediawiki.org/wiki/API:Client_code#Python)
 * Wikidata [External Tools](https://www.wikidata.org/wiki/Wikidata:Tools/External_tools)
 
-If you are new to MediaWiki APIs, and would like to know more, please see:
+If you are new to MediaWiki APIs, start here:
 
 * https://www.mediawiki.org/wiki/API:Main_page
 * https://www.mediawiki.org/wiki/Special:ApiSandbox
