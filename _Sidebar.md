@@ -1,12 +1,11 @@
-[Install](https://github.com/siznax/wptools#install)
+Basics
 
-[Usage](https://github.com/siznax/wptools#usage)
+* [Install](https://github.com/siznax/wptools#install)
+* [Usage](https://github.com/siznax/wptools#usage)
+* [Examples](https://github.com/siznax/wptools#examples)
+* [Methods](Methods)
 
-[Examples](https://github.com/siznax/wptools#examples)
-
-[Methods](Methods)
-
-Notes
+Details
 
 * [DBPedia](DBPedia)
 * [Extracts](Extracts)
