@@ -1,3 +1,5 @@
+[Home](Home)
+
 Basics
 
 * [Install](Install)
