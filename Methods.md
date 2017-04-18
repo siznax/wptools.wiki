@@ -66,6 +66,7 @@ Get help on instance methods like this:
 > [RESTBase](https://www.mediawiki.org/wiki/RESTBase) ``/page/mobile-text/`` request for:
 > 
 > - description: <str> apparently, Wikidata description
+> - exhtml: <str> HTML extract from RESTBase (includes wikilinks)
 > - images: <dict> {rest-image, rest-thumb}
 > - lead: <str> encyclopedia-like [lead section](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Lead_section)
 > - modified (page): <str> ISO8601 date and time
