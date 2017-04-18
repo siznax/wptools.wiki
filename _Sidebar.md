@@ -1,6 +1,6 @@
 Basics
 
-* [Install](https://github.com/siznax/wptools#install)
+* [Install](Install)
 * [Usage](https://github.com/siznax/wptools#usage)
 * [Examples](https://github.com/siznax/wptools#examples)
 * [Methods](Methods)
