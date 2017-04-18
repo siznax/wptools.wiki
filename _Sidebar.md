@@ -1,4 +1,4 @@
-[wptools](wptools)
+[wptools](Home)
 
 Basics
 
