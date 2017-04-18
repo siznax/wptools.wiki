@@ -11,8 +11,8 @@ We get the extract in HTML and put it in the attribute `extract`, which we conve
 
 ```
 page {
-  exhtml: extract as HTML
-  extext: extract as Markdown text
-  extract: plain text extract
+  exhtml: HTML extract from RESTBase (includes wikilinks)
+  extext: plain text extract as Markdown
+  extract: HTML extract from Extension:TextExtracts
 }
 ```
