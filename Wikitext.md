@@ -1,4 +1,4 @@
-We get wikitext by ``action=parse`` and put it in the _wikitext_ attribute.
+We get wikitext by ``action=parse`` and put it in the `wikitext` attribute.
 
 * https://www.mediawiki.org/wiki/API:Data_formats
 * https://www.mediawiki.org/wiki/API:Parsing_wikitext
