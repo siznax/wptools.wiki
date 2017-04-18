@@ -1,0 +1,49 @@
+Basic functionality on the command-line is provided by the ``wptool`` command.
+
+.. code-block:: bash
+
+    $ wptool -h
+    usage: wptool [-h] [-H] [-l L] [-n] [-q] [-s] [-t T] [-v] [-w W]
+
+    Get Wikipedia article info and Wikidata via MediaWiki APIs.
+
+    Gets a random English Wikipedia article by default, or in the
+    language -lang, or from the wikisite -wiki, or by specific
+    title -title. The output is a plain text extract unless -HTML.
+
+    optional arguments:
+      -h, --help      show this help message and exit
+      -H, -HTML       output HTML extract
+      -l L, -lang L   language code
+      -n, -nowrap     do not wrap text
+      -q, -query      show query and exit
+      -s, -shh        quiet output to stderr
+      -t T, -title T  get a specific title
+      -v, -verbose    HTTP status to stderr
+      -w W, -wiki W   use alternative wikisite
+
+    Powered by https://github.com/siznax/wptools/
+
+
+For example:
+
+.. code-block:: bash
+
+    $ wptool -t "Jeanne d'Arc" -l fr -s
+    JEANNE_D'ARC—sainte et héroïne de l'histoire de France
+
+    ![Jeanne d'Arc](https://upload.wikimedia.org/wikipedia/commons/3/39/...)
+
+    **Jeanne d'Arc**, née vers 1412 à Domrémy village du duché de Bar dont
+    une partie relevait du royaume de France pour le temporel et de
+    l'évêché de Toul pour le spirituel (actuellement dans le département
+    des Vosges en Lorraine), et morte sur le bûcher le 30 mai 1431 à
+    Rouen, capitale du duché de Normandie alors possession du royaume
+    d'Angleterre, est une héroïne de l'histoire de France, chef de guerre
+    et sainte de l'Église catholique, surnommée depuis le XVIe siècle «
+    _la Pucelle d'Orléans_ » et, depuis le XIXe siècle, « _mère de la
+    nation française_ ».
+    ...
+
+    <https://fr.wikipedia.org/wiki/Jeanne_d%27Arc>
+    <https://www.wikidata.org/wiki/Q7226>
