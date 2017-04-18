@@ -6,6 +6,7 @@ Basics
 * [Usage](Usage)
 * [Examples](Examples)
 * [Methods](Methods)
+* [CLI](CLI)
 * [Contributing](https://github.com/siznax/wptools/blob/master/CONTRIBUTING.md)
 
 Details
