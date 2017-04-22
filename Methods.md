@@ -92,17 +92,20 @@ Get help on instance methods like this:
 
 > returns first image info with kind containing token (e.g. 'thumb')
 
-**info** (self, action)
+**info** (self, action=None)
 
-> returns cache[action]['info']
+> returns cached query info for given action,
+> or list of cached actions
 
-**query** (self, action)
+**query** (self, action=None)
 
-> returns cache[action]['query'] without &format=json
+> returns cached query (without &format=json) for given action,
+> or list of cached actions
 
-**response** (self, action)
+**response** (self, action=None)
 
-> returns cache[action]['response'] as dict
+> returns cached query response (as dict) for given action,
+> or list of cached actions
 
 **show** (self)
 
