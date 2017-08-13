@@ -134,7 +134,7 @@ You can skip requests using the ``skip`` attribute:
     >>> page = wptools.page(skip='claims imageinfo')
 
 
-All API requests, responses and HTTP info are cached in the ``cache`` attribute:
+All API requests, responses and HTTP info are cached_ in the ``cache`` attribute:
 
 .. code-block::
 
@@ -147,6 +147,8 @@ All API requests, responses and HTTP info are cached in the ``cache`` attribute:
       rest:      {query, response, info},
       wikidata:  {query, response, info}
     }
+
+.. _cached: https://github.com/siznax/wptools/wiki/Actions
 
 The ``wptools`` user-agent_ will look like this:
 
