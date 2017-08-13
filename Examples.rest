@@ -5,34 +5,42 @@ Simply calling ``get()`` on a page will automagically fetch extracts, images, in
 
 .. code-block:: python
 
-    >>> jill = wptools.page('Jill Lepore').get()
-    en.wikipedia.org (query) Jill_Lepore
-    en.wikipedia.org (parse) 22469182
-    www.wikidata.org (wikidata) Q6192915
-    www.wikidata.org (claims) Q30|Q5
-    Jill_Lepore (en)
+    >>> gandhi = wptools.page('Gandhi').get()
+    Gandhi (en)
     {
-      cache: <dict(4)> {claims, parse, query, wikidata}
-      claims: <dict(2)> {Q30, Q5}
-      description: American historian
-      extext: <str(1016)> **Jill Lepore** (born August 27, 1966) is an A...
-      extract: <str(1114)> <p><b>Jill Lepore</b> (born August 27, 1966) ...
-      infobox: <dict(38)> {academic_advisors, alma_mater, alt, author_ab...
-      label: Jill Lepore
       lang: en
+      title: Gandhi
+    }
+    en.wikipedia.org (query) Gandhi
+    en.wikipedia.org (parse) 19379
+    www.wikidata.org (wikidata) Q1001
+    www.wikidata.org (claims) Q5|Q129286|Q6512732|Q668
+    en.wikipedia.org (imageinfo) File:Portrait Gandhi.jpg|File:MKGandhi.jpg
+    Mahatma_Gandhi (en)
+    {
+      cache: <dict(5)> {claims, imageinfo, parse, query, wikidata}
+      claims: <dict(4)> {Q129286, Q5, Q6512732, Q668}
+      description: pre-eminent leader of Indian nationalism during British-ruled India
+      extext: <str(2987)> **Mohandas Karamchand Gandhi** (; Hindustani: ...
+      extract: <str(3192)> <p><b>Mohandas Karamchand Gandhi</b> (<span><...
+      images: <list(4)>
+      infobox: <dict(22)> {alma_mater, alt, birth_date, birth_name, birt...
+      label: Mahatma Gandhi
+      lang: en
+      links: <list(10)>
       modified: <dict(2)> {page, wikidata}
-      pageid: 22469182
-      parsetree: <str(50677)> <root><template><title>Infobox scientist</...
-      props: <dict(3)> {P27, P31, P569}
-      random: Ramesh Bidhuri
-      title: Jill_Lepore
-      url: https://en.wikipedia.org/wiki/Jill_Lepore
-      url_raw: https://en.wikipedia.org/wiki/Jill_Lepore?action=raw
+      pageid: 19379
+      parsetree: <str(333110)> <root><template><title>Redirect</title><p...
+      props: <dict(7)> {P18, P27, P31, P345, P569, P570, P910}
+      random: ET.317
+      title: Mahatma_Gandhi
+      url: https://en.wikipedia.org/wiki/Mahatma_Gandhi
+      url_raw: https://en.wikipedia.org/wiki/Mahatma_Gandhi?action=raw
       what: human
-      wikibase: Q6192915
-      wikidata: <dict(3)> {birth, citizenship, instance}
-      wikidata_url: https://www.wikidata.org/wiki/Q6192915
-      wikitext: <str(22540)> {{Infobox scientist| name = Jill Lepore| na...
+      wikibase: Q1001
+      wikidata: <dict(7)> {IMDB, birth, category, citizenship, death, im...
+      wikidata_url: https://www.wikidata.org/wiki/Q1001
+      wikitext: <str(262675)> {{Redirect|Gandhi}}{{pp-move-indef}}{{pp-s...
     }
 
 Get a representative image:
