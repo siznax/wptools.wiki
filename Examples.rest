@@ -51,7 +51,7 @@ Simply calling ``get()`` on a page will automagically fetch extracts, images, in
 Get an article extract:
 ~~~~~~~~~~~~~~~~~~~~~~~
 
-The ``get_query()`` method gets HTML and text extracts. This is a *light HTML* version of the `lead section`_ without any infoboxes. Nice! RESTBase offers a full HTML version of the lead section (see below).
+The ``get_query()`` method gets HTML and text extracts. This is a *light HTML* version of the `lead section`_ without any infoboxes. Nice!
 
 .. code-block:: python
 
