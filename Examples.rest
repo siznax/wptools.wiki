@@ -130,8 +130,8 @@ Most media cover images on Wikipedia appear in an Infobox_. For convenience, we 
     .. image:: https://upload.wikimedia.org/wikipedia/en/6/68/John_Coltrane_-_Blue_Train.jpg
 
 
-Get an Infobox_ as a python object:
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Get Infobox_ data:
+~~~~~~~~~~~~~~~~~~
 
 Getting data from Infoboxes__ may be unavoidable, but getting
 Wikidata_ (via ``get_wikidata()``) is preferred. Wikidata is
@@ -156,8 +156,8 @@ __ Infobox_
 .. _`linked data`: https://en.wikipedia.org/wiki/Linked_data
 
 
-Get wikidata by *title*:
-~~~~~~~~~~~~~~~~~~~~~~~~
+Get wikidata:
+~~~~~~~~~~~~~
 
 Resolved properties and claims are stored in the
 ``wikidata`` attribute. Wikidata properties are selected by
