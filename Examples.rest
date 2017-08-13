@@ -238,3 +238,21 @@ RESTBase offers a shorter extract (see above) that we put in ``exrest`` (RESTBas
       url: https://en.wikipedia.org/wiki/Jill_Lepore
       url_raw: https://en.wikipedia.org/wiki/Jill_Lepore?action=raw
     }
+
+Get the full article HTML:
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The most performant way to get article HTML is via RESTBase.
+
+.. code-block:: python
+
+    >>> buddha = wptools.page('Buddha').get_rest('html')
+    en.wikipedia.org (rest) /page/html/Buddha
+    Buddha (en)
+    {
+      cache: <dict(1)> {rest}
+      endpoint: /page/html/Buddha
+      html: <str(615662)> <!DOCTYPE html><html prefix="dc: http://purl.o...
+      lang: en
+      title: Buddha
+    }
