@@ -51,7 +51,7 @@ Simply calling ``get()`` on a page will automagically fetch extracts, images, in
 Get an article extract:
 ~~~~~~~~~~~~~~~~~~~~~~~
 
-The ``get_query()`` gets HTML (``extract``) and text (``extext``) extracts from the MediaWiki API that appear to be the first section without any infoboxes.
+The ``get_query()`` method gets HTML (*extract*) and text (*extext*) extracts from the MediaWiki API that appear to be the first (lead) section of the article without any infoboxes. Nice!
 
 .. code-block:: python
 
