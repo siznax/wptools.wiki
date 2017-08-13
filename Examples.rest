@@ -212,3 +212,27 @@ Extend Wikidata claims_ to be resolved:
 
 
 .. _claims: https://www.wikidata.org/wiki/Wikidata:Glossary#Claims_and_statements
+
+
+Get an article summary:
+~~~~~~~~~~~~~~~~~~~~~~~
+
+RESTBase offers a shorter extract (see above) that we put in ``exrest`` (RESTBase "extract") and ``exhtml`` (RESTBase "extract_html"). The advantage here is better performance via RESTBase_.
+
+.. code-block:: python
+
+    >>> jill = wptools.page('Jill Lepore').get_rest('summary')
+    en.wikipedia.org (rest) /page/summary/Jill_Lepore
+    Jill_Lepore (en)
+    {
+      cache: <dict(1)> {rest}
+      description: American historian
+      endpoint: /page/summary/Jill_Lepore
+      exhtml: <str(1001)> <p><b>Jill Lepore</b> (born August 27, 1966) i...
+      exrest: <str(900)> Jill Lepore (born August 27, 1966) is an Americ...
+      lang: en
+      pageid: 22469182
+      title: Jill_Lepore
+      url: https://en.wikipedia.org/wiki/Jill_Lepore
+      url_raw: https://en.wikipedia.org/wiki/Jill_Lepore?action=raw
+    }
