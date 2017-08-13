@@ -109,6 +109,23 @@ See the Images_ wiki page for details.
 .. _RESTBase: https://www.mediawiki.org/wiki/RESTBase
 
 
+Get an (album, book, film, etc.) cover image:
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. code-block:: python
+
+    >>> blue = wptools.page('Blue Train (album)').get_parse()
+    en.wikipedia.org (parse) Blue_Train_(album)
+    en.wikipedia.org (imageinfo) File:John Coltrane - Blue Train.jpg
+
+    >>> blue.image('cover')['url']
+    u'https://upload.wikimedia.org/wikipedia/en/6/68/John_Coltrane_-_Blue_Train.jpg'
+
+..
+
+    .. image:: https://upload.wikimedia.org/wikipedia/en/6/68/John_Coltrane_-_Blue_Train.jpg
+
+
 Get an Infobox_ as a python object:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -133,23 +150,6 @@ __ Infobox_
 .. _structured: https://www.wikidata.org/wiki/Wikidata:Introduction
 .. _updating: https://www.wikidata.org/wiki/Wikidata:Contribute
 .. _`linked data`: https://en.wikipedia.org/wiki/Linked_data
-
-
-Get an (album, book, film, etc.) cover image:
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. code-block:: python
-
-    >>> blue = wptools.page('Blue Train (album)').get_parse()
-    en.wikipedia.org (parse) Blue_Train_(album)
-    en.wikipedia.org (imageinfo) File:John Coltrane - Blue Train.jpg
-
-    >>> blue.image('cover')['url']
-    u'https://upload.wikimedia.org/wikipedia/en/6/68/John_Coltrane_-_Blue_Train.jpg'
-
-..
-
-    .. image:: https://upload.wikimedia.org/wikipedia/en/6/68/John_Coltrane_-_Blue_Train.jpg
 
 
 Get wikidata by *title*:
