@@ -1,7 +1,7 @@
 Get all the things:
 ~~~~~~~~~~~~~~~~~~~
 
-Simply calling ``get()`` on a page will automagically fetch extracts, images, infobox data, wikidata, and other metadata via the MediaWiki and Wikidata APIs. The examples that follow are targeted to specific use cases, including some that target the high-availability RESTBase API.
+Simply calling ``get()`` on a page will automagically fetch extracts, images, infobox data, wikidata, and other metadata via the MediaWiki_ and Wikidata_ APIs. The examples that follow are targeted to specific use cases, including some that target the high-availability RESTBase_ API.
 
 .. code-block:: python
 
@@ -43,6 +43,39 @@ Simply calling ``get()`` on a page will automagically fetch extracts, images, in
       wikitext: <str(262675)> {{Redirect|Gandhi}}{{pp-move-indef}}{{pp-s...
     }
 
+.. _MediaWiki: https://www.mediawiki.org/wiki/API:Main_page
+.. _Wikidata: https://www.wikidata.org/wiki/Wikidata:Data_access
+.. _RESTBase: https://www.mediawiki.org/wiki/RESTBase
+
+
+Get a text (or HTML) extract:
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The MediaWiki
+
+.. code-block:: python
+
+    >>> ella = wptools.page('Ella Fitzgerald').get_query()
+    en.wikipedia.org (query) Ella_Fitzgerald
+    en.wikipedia.org (imageinfo) File:Ella Fitzgerald (Gottlieb 02871).jpg|F...
+
+    >>> print ella.extext
+    **Ella Jane Fitzgerald** (April 25, 1917 – June 15, 1996) was an
+    American jazz singer often referred to as the First Lady of Song,
+    Queen of Jazz and Lady Ella. She was noted for her purity of tone,
+    impeccable diction, phrasing and intonation, and a "horn-like"
+    improvisational ability, particularly in her scat singing.
+    ...
+
+    >>> print ella.extract
+    <p><b>Ella Jane Fitzgerald</b> (April 25, 1917 – June 15, 1996) was an
+    American jazz singer often referred to as the First Lady of Song,
+    Queen of Jazz and Lady Ella. She was noted for her purity of tone,
+    impeccable diction, phrasing and intonation, and a "horn-like"
+    improvisational ability, particularly in her scat singing.</p>
+    ...
+
+
 Get a representative image:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -74,32 +107,6 @@ See the Images_ wiki page for details.
 .. _Infobox: https://en.wikipedia.org/wiki/Template:Infobox
 .. _Property:P18: https://www.wikidata.org/wiki/Property:P18
 .. _RESTBase: https://www.mediawiki.org/wiki/RESTBase
-
-
-Get a text (or HTML) extract:
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. code-block:: python
-
-    >>> ella = wptools.page('Ella Fitzgerald').get_query()
-    en.wikipedia.org (query) Ella_Fitzgerald
-    en.wikipedia.org (imageinfo) File:Ella Fitzgerald (Gottlieb 02871).jpg|F...
-
-    >>> print ella.extext
-    **Ella Jane Fitzgerald** (April 25, 1917 – June 15, 1996) was an
-    American jazz singer often referred to as the First Lady of Song,
-    Queen of Jazz and Lady Ella. She was noted for her purity of tone,
-    impeccable diction, phrasing and intonation, and a "horn-like"
-    improvisational ability, particularly in her scat singing.
-    ...
-
-    >>> print ella.extract
-    <p><b>Ella Jane Fitzgerald</b> (April 25, 1917 – June 15, 1996) was an
-    American jazz singer often referred to as the First Lady of Song,
-    Queen of Jazz and Lady Ella. She was noted for her purity of tone,
-    impeccable diction, phrasing and intonation, and a "horn-like"
-    improvisational ability, particularly in her scat singing.</p>
-    ...
 
 
 Get an Infobox_ as a python object:
