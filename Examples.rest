@@ -1,7 +1,7 @@
 Get all the things:
 ~~~~~~~~~~~~~~~~~~~
 
-Simply calling ``get()`` on a page will automagically fetch extracts, images, infobox data, wikidata, and other metadata via the MediaWiki_ and Wikidata_ APIs. The examples that follow are targeted to specific use cases, including some that target the high-availability RESTBase_ API.
+Simply calling ``get()`` on a page will automagically fetch extracts, images, infobox data, wikidata, and other metadata via the MediaWiki_ and Wikidata_ APIs. The examples that follow are more specific use cases, including some that target the high-availability RESTBase_ API.
 
 .. code-block:: python
 
