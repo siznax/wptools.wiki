@@ -115,6 +115,12 @@ Most media (album, book, film, etc.) cover images on Wikipedia appear in an Info
     >>> blue = wptools.page('Blue Train (album)').get_parse()
     en.wikipedia.org (parse) Blue_Train_(album)
     en.wikipedia.org (imageinfo) File:John Coltrane - Blue Train.jpg
+    Blue_Train_(album) (en)
+    {
+      images: <list(1)>
+      infobox: <dict(16)> {Alt, Artist, Cover, Genre, Label, Language, L...
+      ...
+    }
 
     >>> blue.image('cover')['url']
     u'https://upload.wikimedia.org/wikipedia/en/6/68/John_Coltrane_-_Blue_Train.jpg'
