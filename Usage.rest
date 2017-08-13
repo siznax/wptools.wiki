@@ -105,7 +105,7 @@ Or, another wiki_ site:
 
 .. _wiki: https://en.wikipedia.org/wiki/List_of_wikis
 
-Instance attributes echo automatically. You can turn that off with
+Page attributes echo automatically. You can turn that off with
 ``silent=True``:
 
 .. code-block:: python
@@ -134,7 +134,7 @@ You can skip requests using the ``skip`` attribute:
     >>> page = wptools.page(skip='claims imageinfo')
 
 
-All API queries and results are cached in the ``cache`` attribute:
+All API requests, responses and HTTP info are cached in the ``cache`` attribute:
 
 .. code-block::
 
