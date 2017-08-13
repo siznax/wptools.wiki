@@ -1,14 +1,14 @@
-Get help on instance methods like this:
-
-```python
->>> help(wptools.core)
->>> help(<instance>)
-```
-
 The methods below are available to the ``page`` object. See [usage](https://github.com/siznax/wptools/wiki/Usage) for instantiation details.
 
 ```python
 >>> page = wptools.page()
+```
+
+Get help on instance methods like this:
+
+```python
+>>> help(page)
+>>> help(page.get)
 ```
 
 page.**get**(self, show=True, proxy=None, timeout=0)
