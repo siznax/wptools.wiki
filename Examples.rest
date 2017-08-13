@@ -261,8 +261,8 @@ Get the lead section:
 ~~~~~~~~~~~~~~~~~~~~~
 
 You can an article's `lead section`_ via RESTBase
-``/page/mobile-sections-lead``. This is full MediaWiki HTML version
-of *extract* (above) with infoboxes and everything.
+``/page/mobile-sections-lead``. This is the full HTML version
+of *extract* (above)—with infoboxes and everything.
 
 .. code-block:: python
 
