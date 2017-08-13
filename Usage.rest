@@ -76,7 +76,7 @@ Leaving off arguments invokes a random_ lookup in English:
 
 .. _random: https://www.mediawiki.org/wiki/API:Random
 
-You can also start with a *wikibase* item:
+You can also start with a wikibase_ item:
 
 .. code-block:: python
 
@@ -87,7 +87,9 @@ You can also start with a *wikibase* item:
       wikibase: Q43303
     }
 
-Or, another *wiki* site:
+.. _wikibase: https://www.mediawiki.org/wiki/Wikibase
+
+Or, another wiki_ site:
 
 .. code-block:: python
 
@@ -100,6 +102,8 @@ Or, another *wiki* site:
       title: Malala_Yousafzai
       wiki: en.wikiquote.org
     }
+
+.. _wiki: https://en.wikipedia.org/wiki/List_of_wikis
 
 Instance attributes echo automatically. You can turn that off with
 ``silent=True``:
