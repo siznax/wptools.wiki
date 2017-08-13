@@ -81,7 +81,13 @@ See the Images_ wiki page for details.
     >>> frida = wptools.page('Frida Kahlo').get_query()
     en.wikipedia.org (query) Frida_Kahlo
     en.wikipedia.org (imageinfo) File:Frida Kahlo, by Guillermo Kahlo.jpg|Fi...
-    Frida Kahlo (en) { ... }
+    Frida Kahlo (en) { 
+      images: <list(2)>
+      ...
+    }
+
+    >>> [x['kind'] for x in frida.images]
+    ['query-pageimage', 'query-thumbnail']
 
     >>> frida.image('page')['url']
     u'https://upload.wikimedia.org/wikipedia/commons/0/06/Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg'
