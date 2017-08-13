@@ -51,7 +51,7 @@ Simply calling ``get()`` on a page will automagically fetch extracts, images, in
 Get an article extract:
 ~~~~~~~~~~~~~~~~~~~~~~~
 
-The `get_query()` gets HTML (`extract`) and text (`extext`) extracts from the MediaWiki API that appear to be the first section without any infoboxes.
+The ``get_query()`` gets HTML (``extract``) and text (``extext``) extracts from the MediaWiki API that appear to be the first section without any infoboxes.
 
 .. code-block:: python
 
@@ -113,6 +113,8 @@ See the Images_ wiki page for details.
 
 Get an (album, book, film, etc.) cover image:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Most media cover images on Wikipedia appear in an Infobox_. For convenience, we put "cover" files from infoboxes in the ``image`` attribute.
 
 .. code-block:: python
 
