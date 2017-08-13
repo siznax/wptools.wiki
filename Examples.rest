@@ -199,6 +199,8 @@ in our wiki for more details.
 Extend Wikidata claims_ to be resolved:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+If the predefined ``_WIKIPROPS`` do not include something you want resolved from a claim, you can simply add your property label (as a dict) via the ``props`` keyword argument.
+
 .. code-block:: python
 
     >>> simone = wptools.page('Simone de Beauvoir', props={'P21': 'gender'})
