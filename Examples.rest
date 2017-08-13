@@ -4,8 +4,9 @@ Get a representative image:
 A page's image can come from the ``pageimage`` or
 ``thumbnail`` (via ``get_query()``), from an Infobox_ (via
 ``get_parse()``), from Wikidata Property:P18_ (via
-``get_wikidata()``), or from the RESTBase_ ``image`` or ``thumb`` (via
-``get_rest()``). See the Images_ wiki page for details.
+``get_wikidata()``), or from the RESTBase_ ``image``, 
+``originalimage`` or ``thumbnail`` (via ``get_rest()``). 
+See the Images_ wiki page for details.
 
 
 .. code-block:: python
