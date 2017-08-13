@@ -63,11 +63,11 @@ Get help on instance methods like this:
 
 **get_rest** (self, show=True, proxy=None, timeout=0)
 
-> [RESTBase](https://www.mediawiki.org/wiki/RESTBase) /page endpoints needing only {title}
-> for example:
->     /page/html
->     /page/summary
->     /page/mobile-sections-lead
+> [RESTBase](https://www.mediawiki.org/wiki/RESTBase) /page endpoints needing only {title}    
+> for example:    
+>     /page/html    
+>     /page/summary    
+>     /page/mobile-sections-lead    
 > 
 > Arguments:
 > - endpoint: the RESTBase entry point
