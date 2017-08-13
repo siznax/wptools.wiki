@@ -7,7 +7,7 @@ Get help on instance methods like this:
 
 **get** (self, show=True, proxy=None, timeout=0)
 
-> make all requests necessary to populate all the things.
+> make all requests necessary to populate most the things.
 > some sequence of:
 > 
 > - get_query()
@@ -65,9 +65,9 @@ Get help on instance methods like this:
 
 > [RESTBase](https://www.mediawiki.org/wiki/RESTBase) /page endpoints needing only {title}    
 > for example:    
->     /page/html    
->     /page/summary    
->     /page/mobile-sections-lead    
+> - /page/html    
+> - /page/summary    
+> - /page/mobile-sections-lead    
 > 
 > Arguments:
 > - endpoint: the RESTBase entry point
