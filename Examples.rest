@@ -155,34 +155,6 @@ Extend Wikidata claims_ to be resolved:
 .. _claims: https://www.wikidata.org/wiki/Wikidata:Glossary#Claims_and_statements
 
 
-Get a special (experimental) `lead section`_:
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. _`lead section`: https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Lead_section
-
-.. code-block:: python
-
-    >>> buddha = wptools.page('Buddha').get_rest()
-    en.wikipedia.org (/page/mobile-text/) Buddha
-    en.wikipedia.org (imageinfo) File:Buddha in Sarnath Museum (Dhammajak Mutra).jpg
-
-    >>> buddha.lead
-    <img query-thumbnail src="https://upload.wikimedia.org/wikipedia/commons...
-    <span heading><a href="https://en.wikipedia.org/wiki/Gautama_Buddha">Gau...
-    <span snipped><span><b>Gautama Buddha</b>, also known as <b>Siddhārtha G...
-    Gautama taught a <a href="https://en.wikipedia.org/wiki/Middle_Way" titl...
-    Gautama is the primary figure in Buddhism. He is recognized by Buddhists...
-    <span metadata>Modified: 2016-10-13T09:44:13Z</span>
-
-**Note**: The *lead* attribute contains an assembled stand-alone,
-encyclopedia-like HTML fragment:
-
-- ``<img {kind}>`` selected image
-- ``<span heading>`` wiki-linked title and description
-- ``<span snipped>`` lead paragraphs with noprint, reference, etc. snipped
-- ``<span metadata>`` available metadata (e.g. modified date)
-
-
 Get all the things:
 ~~~~~~~~~~~~~~~~~~~
 
