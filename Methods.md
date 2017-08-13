@@ -61,7 +61,7 @@ Get help on instance methods like this:
 > - pageid: <int> MediaWiki database ID
 > - title: <str> article title
 
-**get_rest** (self, show=True, proxy=None, timeout=0)
+**get_rest** (self, endpoint=None, show=True, proxy=None, timeout=0)
 
 > [RESTBase](https://www.mediawiki.org/wiki/RESTBase) /page endpoints needing only {title}    
 > for example:    
