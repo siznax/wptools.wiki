@@ -63,15 +63,31 @@ Get help on instance methods like this:
 
 **get_rest** (self, show=True, proxy=None, timeout=0)
 
-> [RESTBase](https://www.mediawiki.org/wiki/RESTBase) ``/page/mobile-text/`` request for:
+> [RESTBase](https://www.mediawiki.org/wiki/RESTBase) /page endpoints needing only {title}
+> for example:
+>     /page/html
+>     /page/summary
+>     /page/mobile-sections-lead
 > 
-> - description: <str> apparently, Wikidata description
-> - exhtml: <str> HTML extract from RESTBase (includes wikilinks)
+> Arguments:
+> - endpoint: the RESTBase entry point
+> 
+> Without arguments, lists RESTBase /page/ entry points
+> 
+> Attributes affected:
+> - exhtml: <str> "extract_html" from /page/summary
+> - exrest: <str> "extract" from /page/summary
+> - html: <str> from /page/html
 > - images: <dict> {rest-image, rest-thumb}
-> - lead: <str> encyclopedia-like [lead section](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Lead_section)
+> - lead: <str> section[0] from /page/mobile-sections-lead
 > - modified (page): <str> ISO8601 date and time
+> - title: <str> the article title
 > - url: <str> the canonical wiki URL
-> - url_raw: <str> ostensible raw wikitext URL
+> - url_raw: <str> probable raw wikitext URL
+> - wikibase: <str> Wikidata item ID
+> - wikidata_url: <str> Wikidata URL
+> 
+> See https://en.wikipedia.org/api/rest_v1/
 
 **get_wikidata** (self, show=True, proxy=None, timeout=0)
 
