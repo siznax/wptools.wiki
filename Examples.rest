@@ -1,3 +1,38 @@
+Get all the things:
+~~~~~~~~~~~~~~~~~~~
+
+.. code-block:: python
+
+    >>> jill = wptools.page('Jill Lepore').get()
+    en.wikipedia.org (query) Jill_Lepore
+    en.wikipedia.org (parse) 22469182
+    www.wikidata.org (wikidata) Q6192915
+    www.wikidata.org (claims) Q30|Q5
+    Jill_Lepore (en)
+    {
+      cache: <dict(4)> {claims, parse, query, wikidata}
+      claims: <dict(2)> {Q30, Q5}
+      description: American historian
+      extext: <str(1016)> **Jill Lepore** (born August 27, 1966) is an A...
+      extract: <str(1114)> <p><b>Jill Lepore</b> (born August 27, 1966) ...
+      infobox: <dict(38)> {academic_advisors, alma_mater, alt, author_ab...
+      label: Jill Lepore
+      lang: en
+      modified: <dict(2)> {page, wikidata}
+      pageid: 22469182
+      parsetree: <str(50677)> <root><template><title>Infobox scientist</...
+      props: <dict(3)> {P27, P31, P569}
+      random: Ramesh Bidhuri
+      title: Jill_Lepore
+      url: https://en.wikipedia.org/wiki/Jill_Lepore
+      url_raw: https://en.wikipedia.org/wiki/Jill_Lepore?action=raw
+      what: human
+      wikibase: Q6192915
+      wikidata: <dict(3)> {birth, citizenship, instance}
+      wikidata_url: https://www.wikidata.org/wiki/Q6192915
+      wikitext: <str(22540)> {{Infobox scientist| name = Jill Lepore| na...
+    }
+
 Get a representative image:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -156,39 +191,3 @@ Extend Wikidata claims_ to be resolved:
 
 
 .. _claims: https://www.wikidata.org/wiki/Wikidata:Glossary#Claims_and_statements
-
-
-Get all the things:
-~~~~~~~~~~~~~~~~~~~
-
-.. code-block:: python
-
-    >>> jill = wptools.page('Jill Lepore').get()
-    en.wikipedia.org (query) Jill_Lepore
-    en.wikipedia.org (parse) 22469182
-    www.wikidata.org (wikidata) Q6192915
-    www.wikidata.org (claims) Q30|Q5
-    Jill_Lepore (en)
-    {
-      cache: <dict(4)> {claims, parse, query, wikidata}
-      claims: <dict(2)> {Q30, Q5}
-      description: American historian
-      extext: <str(1016)> **Jill Lepore** (born August 27, 1966) is an A...
-      extract: <str(1114)> <p><b>Jill Lepore</b> (born August 27, 1966) ...
-      infobox: <dict(38)> {academic_advisors, alma_mater, alt, author_ab...
-      label: Jill Lepore
-      lang: en
-      modified: <dict(2)> {page, wikidata}
-      pageid: 22469182
-      parsetree: <str(50677)> <root><template><title>Infobox scientist</...
-      props: <dict(3)> {P27, P31, P569}
-      random: Ramesh Bidhuri
-      title: Jill_Lepore
-      url: https://en.wikipedia.org/wiki/Jill_Lepore
-      url_raw: https://en.wikipedia.org/wiki/Jill_Lepore?action=raw
-      what: human
-      wikibase: Q6192915
-      wikidata: <dict(3)> {birth, citizenship, instance}
-      wikidata_url: https://www.wikidata.org/wiki/Q6192915
-      wikitext: <str(22540)> {{Infobox scientist| name = Jill Lepore| na...
-    }
