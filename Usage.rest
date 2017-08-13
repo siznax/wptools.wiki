@@ -28,7 +28,7 @@ The simplest way to begin is with a title:
 
 .. code-block:: python
 
-    >>> f = wptools.page("Flannery O'Connor")
+    >>> flannery = wptools.page("Flannery O'Connor")
     Flannery_O'Connor (en)
     {
       lang: en
@@ -40,7 +40,7 @@ The default language is 'en' (English):
 
 .. code-block:: python
 
-    >>> t = wptools.page('穐吉敏子')
+    >>> toshiko = wptools.page('穐吉敏子')
     穐吉敏子 (en)
     {
       lang: en
@@ -52,7 +52,7 @@ Leaving off arguments invokes a random_ lookup in English:
 
 .. code-block:: python
 
-    >>> r = wptools.page()
+    >>> page = wptools.page()
     en.wikipedia.org (random) 🍜
     Sylvia_Rivera (en)
     {
@@ -68,7 +68,7 @@ If you give only *lang*, you get a random_ article in that language:
 
 .. code-block:: python
 
-    >>> zh = wptools.page(lang='zh')
+    >>> tubman = wptools.page(lang='zh')
     zh.wikipedia.org (random) 🍰
     哈莉特·塔布曼 (zh)
     {
@@ -82,7 +82,7 @@ You can also start with a *wikibase* item:
 
 .. code-block:: python
 
-    >>> q = wptools.page(wikibase='Q43303')
+    >>> malcolmx = wptools.page(wikibase='Q43303')
     Q43303 (en)
     {
       lang: en
@@ -94,7 +94,7 @@ Or, another *wiki* site:
 
 .. code-block:: python
 
-    >>> m = wptools.page(wiki='en.wikiquote.org')
+    >>> page = wptools.page(wiki='en.wikiquote.org')
     en.wikiquote.org (random) 🍪
     Malala_Yousafzai (en)
     {
@@ -110,28 +110,28 @@ Instance attributes echo automatically. You can turn that off with
 
 .. code-block:: python
 
-    >>> r = wptools.page(silent=True)
+    >>> page = wptools.page(silent=True)
 
 
 Request details echo to *stderr* with ``verbose=True``:
 
 .. code-block:: python
 
-    >>> r = wptools.page(verbose=True)
+    >>> page = wptools.page(verbose=True)
 
 
 All API entrypoints support setting ``proxy`` and ``timeout`` (in seconds):
 
 .. code-block:: python
 
-    >>> r.get(proxy='http://example.com:80', timeout=5)
+    >>> page.get(proxy='http://example.com:80', timeout=5)
 
 
 You can skip requests using the ``skip`` attribute:
 
 .. code-block:: python
 
-    >>> r = wptools.page(skip='claims imageinfo')
+    >>> page = wptools.page(skip='claims imageinfo')
 
 
 All API queries and results are cached in the ``cache`` attribute:
