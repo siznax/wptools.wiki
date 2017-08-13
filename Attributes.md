@@ -1,5 +1,38 @@
 Here we describe the various ``page`` attributes and point out which [methods](https://github.com/siznax/wptools/wiki/Methods) can populate them.
 
+Page (en)
+{
+  [cache](#page.cache),
+  [claims](#page.claims),
+  [description](#page.description),
+  [endpoint](#page.endpoint),
+  [exhtml](#page.exhtml),
+  [exrest](#page.exrest),
+  [extext](#page.extext),
+  [extract](#page.extract),
+  [html](#page.html),
+  [images](#page.images),
+  [infobox](#page.infobox),
+  [label](#page.label),
+  [lang](#page.lang),
+  [lead](#page.lead),
+  [links](#page.links),
+  [modified](#page.modified),
+  [pageid](#page.pageid),
+  [parsetree](#page.parsetree),
+  [props](#page.props),
+  [random](#page.random),
+  [title](#page.title),
+  [url](#page.url),
+  [url_raw](#page.url_raw),
+  [what](#page.what),
+  [wikibase](#page.wikibase),
+  [wikidata](#page.wikidata),
+  [wikidata_url](#page.wikidata_url),
+  [wikitext](#page.wikitext)
+}
+
+
 ### page.cache
 
     <dict> HTTP request, response, info cache
