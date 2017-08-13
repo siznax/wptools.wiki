@@ -11,7 +11,7 @@ Wptools allows you to create a ``page`` object for any Mediawiki page (or Wikipe
 
 A page can be initialized by:
 
-**wptools.page**
+wptools.**page**()
 
 - ``None``: <NoneType>
 - ``lang``: <str> MediaWiki `language code`_ (default='en')
