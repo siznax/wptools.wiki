@@ -9,12 +9,12 @@ images = [
   {'kind': 'query-pageimage', <imageinfo>},  # query['page'][i]['pageimage']
   {'kind': 'query-thumbnail', <imageinfo>},  # query['page'][i]['thumbnail']
   {'kind': 'rest-image', <imageinfo>},       # rest['image']
-  {'kind': 'rest-thum', <imageinfo>},        # rest['thumb']
+  {'kind': 'rest-thumb', <imageinfo>},        # rest['thumb']
   {'kind': 'wikidata-image', <imageinfo>},   # wikidata['image']
 ]
 ```
 
-Image info is supplied by `get_imageinfo()` (automagically):
+Image info is supplied by `get_imageinfo()` automatically:
 
 ```python
 >>> p = wptools.page().get_parse()
