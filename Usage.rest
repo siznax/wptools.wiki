@@ -1,7 +1,8 @@
+Wptools allows you to create a ``page`` object for any Mediawiki page (or Wikipedia article), and provides methods to populate selected attributes via MediaWiki APIs ([Mediawiki](https://www.mediawiki.org/wiki/API:Main_page), [Wikidata](https://www.wikidata.org/wiki/Wikidata:Data_access), and [RESTBase](https://www.mediawiki.org/wiki/RESTBase)). Simply import wptools to get started.
+
 .. code-block:: python
 
     >>> import wptools
-
 
 A page can be initialized by:
 
