@@ -160,8 +160,8 @@ Resolved properties and claims are stored in the
 ``_WIKIPROPS``.  Properties (e.g. P17_ "country") are stored in
 ``props`` and those properties that have Wikidata items for values
 (e.g. Q142_ for "France") are stored in ``claims`` and resolved by
-another Wikidata API call (as shown above). See the Wikidata_
-page in our wiki for more details.
+another Wikidata API call (as shown above). See the `Wikidata page`_
+in our wiki for more details.
 
 .. code-block:: python
 
@@ -189,7 +189,7 @@ page in our wiki for more details.
 
 .. _P17: https://www.wikidata.org/wiki/Property:P17
 .. _Q142: https://www.wikidata.org/wiki/
-.. _Wikidata: https://github.com/siznax/wptools/wiki/Wikidata
+.. _`Wikidata page`: https://github.com/siznax/wptools/wiki/Wikidata
 
 
 Extend Wikidata claims_ to be resolved:
