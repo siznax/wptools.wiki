@@ -9,7 +9,7 @@ images = [
   {'kind': 'query-pageimage', <imageinfo>},  # query['page'][i]['pageimage']
   {'kind': 'query-thumbnail', <imageinfo>},  # query['page'][i]['thumbnail']
   {'kind': 'rest-image', <imageinfo>},       # rest['image']
-  {'kind': 'rest-thumb', <imageinfo>},        # rest['thumb']
+  {'kind': 'rest-thumb', <imageinfo>},       # rest['thumb']
   {'kind': 'wikidata-image', <imageinfo>},   # wikidata['image']
 ]
 ```
