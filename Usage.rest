@@ -3,7 +3,7 @@
     >>> import wptools
 
 
-An instance can be initialized by:
+An page can be initialized by:
 
 **wptools.page**
 
