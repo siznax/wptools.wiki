@@ -256,3 +256,23 @@ The most performant way to get article HTML is via RESTBase.
       lang: en
       title: Buddha
     }
+
+Get the lead section:
+~~~~~~~~~~~~~~~~~~~~~
+
+You can an articles `lead section`_ via RESTBase
+``/page/mobile-sections-lead``. This is full MediaWiki HTML version
+of *extract* (above) with infoboxes and everything.
+
+.. code-block:: python
+
+    >>> buddha = wptools.page('Buddha').get_rest('mobile-sections-lead')
+    en.wikipedia.org (rest) /page/mobile-sections-lead/Buddha
+    en.wikipedia.org (imageinfo) File:Buddha in Sarnath Museum (Dhammajak Mutra).jpg
+    Gautama_Buddha (en)
+    {
+      lead: <str(19229)> <span><p><b>Gautama Buddha</b> (c. 563 BCE/480 ...
+      ...
+    }
+
+.. _`lead section`: https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Lead_section
