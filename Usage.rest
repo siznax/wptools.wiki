@@ -35,8 +35,7 @@ The simplest way to begin is with a title:
       title: Flannery_O'Connor
     }
 
-
-The default language is 'en' (English):
+The default language_ is 'en' (English):
 
 .. code-block:: python
 
@@ -46,6 +45,8 @@ The default language is 'en' (English):
       lang: en
       title: 穐吉敏子
     }
+
+.. language_: https://github.com/siznax/wptools/wiki/Language-Codes
 
 If you specify only *lang*, you get a random_ article in that language:
 
