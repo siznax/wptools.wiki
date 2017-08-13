@@ -20,7 +20,7 @@ A page can be initialized by:
 - ``wiki``: <str> any MediaWiki site
 - ``wikibase``: <str> Wikidata item `entity ID`_
 
-.. _`language code`: https://meta.wikimedia.org/wiki/Table_of_Wikimedia_projects
+.. _`language code`: https://github.com/siznax/wptools/wiki/Language-Codes
 .. _`entity ID`: https://www.wikidata.org/wiki/Wikidata:Glossary#Entities.2C_items.2C_properties_and_queries
 
 
@@ -46,7 +46,7 @@ The default language_ is 'en' (English):
       title: 穐吉敏子
     }
 
-.. language_: https://github.com/siznax/wptools/wiki/Language-Codes
+.. _language: https://github.com/siznax/wptools/wiki/Language-Codes
 
 If you specify only *lang*, you get a random_ article in that language:
 
