@@ -20,7 +20,7 @@ page.**get**(self, show=True, proxy=None, timeout=0)
 > - get_parse()
 > - get_wikidata()
 
-pages.**get_claims**(self, show=True, proxy=None, timeout=0)
+page.**get_claims**(self, show=True, proxy=None, timeout=0)
 
 > Wikidata:API [action=wbgetentities](https://www.wikidata.org/w/api.php?action=help&modules=wbgetentities) for labels of claims
 > 
@@ -33,7 +33,7 @@ page.**get_imageinfo**(self, show=True, proxy=None, timeout=0)
 > 
 > - images: <dict> updates image URLs, sizes, etc.
 
-**get_parse** (self, show=True, proxy=None, timeout=0)
+page.**get_parse**(self, show=True, proxy=None, timeout=0)
 
 > MediaWiki:API [action=parse](https://en.wikipedia.org/w/api.php?action=help&modules=parse) request for:
 > 
@@ -45,7 +45,7 @@ page.**get_imageinfo**(self, show=True, proxy=None, timeout=0)
 > - wikibase: <str> Wikidata [entity ID](https://www.wikidata.org/wiki/Wikidata:Glossary#Entities.2C_items.2C_properties_and_queries) or wikidata URL
 > - wikitext: <str> raw wikitext URL
 
-**get_query** (self, show=True, proxy=None, timeout=0)
+page.**get_query**(self, show=True, proxy=None, timeout=0)
 
 > MediaWiki:API [action=query](https://en.wikipedia.org/w/api.php?action=help&modules=query) request for:
 > 
@@ -60,14 +60,14 @@ page.**get_imageinfo**(self, show=True, proxy=None, timeout=0)
 > - url: <str> the canonical wiki URL
 > - url_raw: <str> ostensible raw wikitext URL
 
-**get_random** (self, show=True, proxy=None, timeout=0)
+page.**get_random**(self, show=True, proxy=None, timeout=0)
 
 > MediaWiki:API `action=query`_ request for:
 > 
 > - pageid: <int> MediaWiki database ID
 > - title: <str> article title
 
-**get_rest** (self, endpoint=None, show=True, proxy=None, timeout=0)
+page.**get_rest**(self, endpoint=None, show=True, proxy=None, timeout=0)
 
 > [RESTBase](https://www.mediawiki.org/wiki/RESTBase) /page endpoints needing only {title}    
 > for example:    
@@ -95,7 +95,7 @@ page.**get_imageinfo**(self, show=True, proxy=None, timeout=0)
 > 
 > See https://en.wikipedia.org/api/rest_v1/
 
-**get_wikidata** (self, show=True, proxy=None, timeout=0)
+page.**get_wikidata**(self, show=True, proxy=None, timeout=0)
 
 > Wikidata:API [action=wbgetentities](https://www.wikidata.org/w/api.php?action=help&modules=wbgetentities) request for:
 > 
@@ -110,29 +110,29 @@ page.**get_imageinfo**(self, show=True, proxy=None, timeout=0)
 > - wikidata: <dict> resolved Wikidata properties
 > - wikidata_url: <str> Wikidata URL
 
-**image** (self, token)
+page.**image**(self, token)
 
 > returns first image info with kind containing token (e.g. 'thumb')
 
-**info** (self, action=None)
+page.**info**(self, action=None)
 
 > returns cached query info for given action,
 > or list of cached actions
 
-**query** (self, action=None)
+page.**query**(self, action=None)
 
 > returns cached query (without &format=json) for given action,
 > or list of cached actions
 
-**response** (self, action=None)
+page.**response**(self, action=None)
 
 > returns cached query response (as dict) for given action,
 > or list of cached actions
 
-**show** (self)
+page.**show**(self)
 
 > pretty-print instance attributes
 
-**update_wikiprops** (self, props)
+page.**update_wikiprops**(self, props)
 
->updates WIKIPROPS dict with props
+>updates WIKIPROPS dict with props <dict>
