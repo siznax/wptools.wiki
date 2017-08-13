@@ -111,10 +111,10 @@ See the Images_ wiki page for details.
 .. _RESTBase: https://www.mediawiki.org/wiki/RESTBase
 
 
-Get an (album, book, film, etc.) cover image:
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Get a cover image:
+~~~~~~~~~~~~~~~~~~
 
-Most media cover images on Wikipedia appear in an Infobox_. For convenience, we put "cover" files from infoboxes in the ``image`` attribute.
+Most media (album, book, film, etc.) cover images on Wikipedia appear in an Infobox_. For convenience, we put "cover" files from infoboxes in the ``image`` attribute.
 
 .. code-block:: python
 
