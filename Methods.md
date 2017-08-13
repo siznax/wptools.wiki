@@ -5,7 +5,13 @@ Get help on instance methods like this:
 >>> help(<instance>)
 ```
 
-**get** (self, show=True, proxy=None, timeout=0)
+The methods below are available to the ``page`` object. See [usage](https://github.com/siznax/wptools/wiki/Usage) for instantiation details.
+
+```python
+>>> page = wptools.page()
+```
+
+page.**get**(self, show=True, proxy=None, timeout=0)
 
 > make all requests necessary to populate most the things.
 > some sequence of:
@@ -14,14 +20,14 @@ Get help on instance methods like this:
 > - get_parse()
 > - get_wikidata()
 
-**get_claims** (self, show=True, proxy=None, timeout=0)
+pages.**get_claims**(self, show=True, proxy=None, timeout=0)
 
 > Wikidata:API [action=wbgetentities](https://www.wikidata.org/w/api.php?action=help&modules=wbgetentities) for labels of claims
 > 
 > - e.g. {'Q298': 'country'} resolves to {'country': 'Chile'}
 > - use get_wikidata() to populate claims
 
-**get_imageinfo** (self, show=True, proxy=None, timeout=0)
+page.**get_imageinfo**(self, show=True, proxy=None, timeout=0)
 
 > MediaWiki request for [API:Imageinfo](https://www.mediawiki.org/wiki/API:Imageinfo)
 > 
