@@ -47,6 +47,18 @@ The default language is 'en' (English):
       title: 穐吉敏子
     }
 
+If you specify only *lang*, you get a random_ article in that language:
+
+.. code-block:: python
+
+    >>> tubman = wptools.page(lang='zh')
+    zh.wikipedia.org (random) 🍰
+    哈莉特·塔布曼 (zh)
+    {
+      lang: zh
+      pageid: 211070
+      title: 哈莉特·塔布曼
+    }
 
 Leaving off arguments invokes a random_ lookup in English:
 
@@ -63,21 +75,6 @@ Leaving off arguments invokes a random_ lookup in English:
 
 .. _random: https://www.mediawiki.org/wiki/API:Random
 
-
-If you give only *lang*, you get a random_ article in that language:
-
-.. code-block:: python
-
-    >>> tubman = wptools.page(lang='zh')
-    zh.wikipedia.org (random) 🍰
-    哈莉特·塔布曼 (zh)
-    {
-      lang: zh
-      pageid: 211070
-      title: 哈莉特·塔布曼
-    }
-
-
 You can also start with a *wikibase* item:
 
 .. code-block:: python
@@ -88,7 +85,6 @@ You can also start with a *wikibase* item:
       lang: en
       wikibase: Q43303
     }
-
 
 Or, another *wiki* site:
 
@@ -103,7 +99,6 @@ Or, another *wiki* site:
       title: Malala_Yousafzai
       wiki: en.wikiquote.org
     }
-
 
 Instance attributes echo automatically. You can turn that off with
 ``silent=True``:
