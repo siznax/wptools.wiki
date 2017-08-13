@@ -1,6 +1,8 @@
 Get all the things:
 ~~~~~~~~~~~~~~~~~~~
 
+Simply calling ``get()`` on a page will automagically fetch extracts, images, infobox data, and wikidata via the MediaWiki and Wikidata APIs. The examples that follow are targeted to specific use cases.
+
 .. code-block:: python
 
     >>> jill = wptools.page('Jill Lepore').get()
