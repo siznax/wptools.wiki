@@ -219,7 +219,7 @@ If the predefined ``_WIKIPROPS`` do not include something you want resolved from
 Get an article summary:
 ~~~~~~~~~~~~~~~~~~~~~~~
 
-RESTBase offers a shorter extract (see above) that we put in ``exrest`` (RESTBase "extract") and ``exhtml`` (RESTBase "extract_html"). The advantage here is better performance via RESTBase_.
+RESTBase offers a shorter *extract* (see above) that we put in ``exrest`` (RESTBase "extract") and ``exhtml`` (RESTBase "extract_html"). The advantage here is better performance via RESTBase_.
 
 .. code-block:: python
 
