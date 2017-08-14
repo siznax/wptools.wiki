@@ -51,8 +51,7 @@ Example:
 >  'user-agent': 'wptools/0.2.3 (https://github.com/siznax/wptools) PycURL/7.43.0 libcurl/7.54.0 SecureTransport zlib/1.2.8'}
 > ```
 
-Methods:
-> _get_claims(), get_imageinfo(), get_parse(), get_query(), get_rest(), get_wikidata()_
+Methods: _get_claims(), get_imageinfo(), get_parse(), get_query(), get_rest(), get_wikidata()_
 
 
 ### page.claims
@@ -70,8 +69,7 @@ Example:
 >  u'Q668': 'citizenship'}
 > ```
 
-Methods:
-> _get_claims()_
+Methods: _get_claims()_
 
 
 ### page.description
