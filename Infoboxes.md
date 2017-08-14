@@ -7,12 +7,12 @@ Example:
 
 > ```python
 > >>> gandhi.infobox
-> {'alma_mater': '[[University College London]]<ext><name>ref</name><attr/><i...
->  'alt': u'The face of Gandhi in old age\u2014smiling, wearing glasses, and ...
+> {'alma_mater': '[[University College London]]<ext><name>ref</name><attr/><inner>{{cite book|author1=Jeffrey M. Shaw |author2=Timothy J. Demy |title=War and Religion: An Encyclopedia of Faith and Conflict |url=https://books.google.com/books?id=KDlFDgAAQBAJ&amp;pg=PA309|year=2017|publisher=ABC-CLIO|isbn=978-1-61069-517-6|pages=309 }}</inner><close>&lt;/ref&gt;</close></ext><br>[[Inner Temple]]',
+>  'alt': u'The face of Gandhi in old age\u2014smiling, wearing glasses, and with a white sash over his right shoulder',
 >  'birth_date': '{{Birth date|df|=|yes|1869|10|2}}',
 >  'birth_name': 'Mohandas Karamchand Gandhi',
->  'birth_place': '[[Porbandar State]], [[Kathiawar Agency]], [[British India...
->  'children': '{{hlist|[[Harilal Gandhi|Harilal]]|[[Manilal Gandhi|Manilal]]...
+>  'birth_place': '[[Porbandar State]], [[Kathiawar Agency]], [[British Indian Empire]]<ext><name>ref</name><attr> name="Gandhi DOB"</attr><inner>[[#Rajmohan|Gandhi, Rajmohan (2006)]] [https://books.google.com/?id=FauJL7LKXmkC pp. 1&#8211;3].</inner><close>&lt;/ref&gt;</close></ext><br />(now in [[Gujarat]], India)',
+>  'children': '{{hlist|[[Harilal Gandhi|Harilal]]|[[Manilal Gandhi|Manilal]]|[[Ramdas Gandhi|Ramdas]]|[[Devdas Gandhi|Devdas]]}}',
 >  'death_cause': '[[Assassination of Mahatma Gandhi|Assassination]]',
 >  'death_date': '{{Death date and age|df|=|yes|1948|1|30|1869|10|2}}',
 >  'death_place': 'New Delhi, [[Delhi]], [Dominion of India] (now India)',
