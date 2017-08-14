@@ -1,3 +1,5 @@
+Here are some examples of how wptools is being used.
+
 Get all the things:
 ~~~~~~~~~~~~~~~~~~~
 
