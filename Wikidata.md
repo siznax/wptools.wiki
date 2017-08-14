@@ -12,16 +12,17 @@ en.wikipedia.org (imageinfo) File:Art Blakey08.JPG
 Art_Blakey (en)
 {
   cache: <dict(3)> {claims, imageinfo, wikidata}
-  claims: <dict(5)> {Q1342, Q30, Q5, Q8341, Q9048913}
+  claims: <dict(4)> {Q30, Q5, Q8341, Q9048913}
   description: American jazz drummer and bandleader
   images: <list(1)>
   label: Art Blakey
   lang: en
-  modified: 2016-10-26T02:12:30Z
-  props: <dict(10)> {P136, P18, P19, P27, P31, P345, P569, P570, P85...
+  modified: <dict(1)> {wikidata}
+  props: <dict(9)> {P136, P18, P27, P31, P345, P569, P570, P856, P91...
   title: Art_Blakey
+  what: human
   wikibase: Q311715
-  wikidata: <dict(10)> {IMDB, birth, birthplace, category, citizensh...
+  wikidata: <dict(9)> {IMDB, birth, category, citizenship, death, ge...
   wikidata_url: https://www.wikidata.org/wiki/Q311715
 }
 ```
