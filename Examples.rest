@@ -196,7 +196,7 @@ in our wiki for more details.
 Extend Wikidata claims_ to be resolved:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If the predefined ``_WIKIPROPS`` do not include something you want resolved from a claim, you can simply add your property label (as a dict) via the ``props`` keyword argument.
+If the predefined WIKIPROPS_ do not include something you want resolved from a claim, you can simply add your property label (as a dict) via the ``props`` keyword argument.
 
 .. code-block:: python
 
@@ -210,6 +210,7 @@ If the predefined ``_WIKIPROPS`` do not include something you want resolved from
     'female'
 
 
+.. _WIKIPROPS: https://github.com/siznax/wptools/blob/master/wptools/core.py
 .. _claims: https://www.wikidata.org/wiki/Wikidata:Glossary#Claims_and_statements
 
 
