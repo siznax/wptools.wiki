@@ -5,9 +5,9 @@ Basics
 * [Install](Install)
 * [Usage](Usage)
 * [Examples](Examples)
-* [Actions](Actions)
 * [Attributes](Attributes)
 * [Methods](Methods)
+* [Actions](Actions)
 * [CLI](CLI)
 * [Contributing](https://github.com/siznax/wptools/blob/master/CONTRIBUTING.md)
 
