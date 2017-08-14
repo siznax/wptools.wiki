@@ -9,7 +9,7 @@ This project is listed in:
 * MediaWiki [API docs](https://www.mediawiki.org/wiki/API:Client_code#Python)
 * Wikidata [External Tools](https://www.wikidata.org/wiki/Wikidata:Tools/External_tools)
 
-If you are in a hurry, take a look at page [attributes](https://github.com/siznax/wptools/wiki/Attributes) we get.
+If you are in a hurry, take a look at our fine [examples](https://github.com/siznax/wptools/wiki/Examples), or page [attributes](https://github.com/siznax/wptools/wiki/Attributes) you can get.
 
 If you are new to MediaWiki APIs, start here:
 
