@@ -79,10 +79,11 @@ Methods: _get_claims()_
 This is a short description of the page from Mediawiki or Wikidata. When it is available it is often very enlightening.
 
 Example:
-> ghandi.description: pre-eminent leader of Indian nationalism during British-ruled India
+```
+ghandi.description: pre-eminent leader of Indian nationalism during British-ruled India
+```
 
-Methods:
-> _get_query(), get_wikidata()_
+Methods: _get_query(), get_wikidata()_
 
 
 ### page.endpoint
@@ -92,10 +93,11 @@ Methods:
 This attribute contains the endpoint formed by wptools to make a request to a RESTBase /page/ [entry point](https://wikimedia.org/api/rest_v1/).
 
 Example:
-> gandhi.endpoint: /page/summary/Mahatma_Gandhi
+```
+gandhi.endpoint: /page/summary/Mahatma_Gandhi
+```
 
-Methods:
->_get_rest()_
+Methods: _get_rest()_
 
 
 ### page.exhtml
@@ -105,10 +107,11 @@ Methods:
 This is the RESTBase "extract_html" (summary) in limited HTML. It does not contain interwiki links, citations or infoboxes. It is basically a _trunctated_ version of ``page.extract``.
 
 Example:
-> gandhi.exhtml: <str(1036)> <p><b>Mohandas Karamchand Gandhi</b> (<span></...
+```
+gandhi.exhtml: <str(1036)> <p><b>Mohandas Karamchand Gandhi</b> (<span></...
+```
 
-Methods:
-> _get_rest('/page/summary')_
+Methods: _get_rest('/page/summary')_
 
 
 ### page.exrest
@@ -118,10 +121,11 @@ Methods:
 This is the RESTBase "extract" (summary) in plain text. It is basically a truncated version of ``page.extext``.
 
 Example:
-> gandhi.exrest: <str(889)> Mohandas Karamchand Gandhi (; Hindustani: [ˈmoː...
+```
+gandhi.exrest: <str(889)> Mohandas Karamchand Gandhi (; Hindustani: [ˈmoː...
+```
 
-Methods:
-> _get_rest('/page/summary')_
+Methods: _get_rest('/page/summary')_
 
 
 ### page.extext
@@ -131,10 +135,11 @@ Methods:
 This is the [lead section](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Lead_section), or summary, of the page in plain text. It does not include infoboxes, and some data is removed by the API.
 
 Example:
-> gandhi.extext: <str(2987)> **Mohandas Karamchand Gandhi** (; Hindustani: ...
+```
+gandhi.extext: <str(2987)> **Mohandas Karamchand Gandhi** (; Hindustani: ...
+```
 
-Methods:
-> _get_query()_
+Methods: _get_query()_
 
 
 ### page.extract
@@ -144,10 +149,11 @@ Methods:
 This is the [lead section](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Lead_section), or summary, of the page in limited HTML. It is simple markup only; no wikilinks, citations, infoboxes, etc.
 
 Example:
-> gandhi.extract: <str(3192)> <p><b>Mohandas Karamchand Gandhi</b> (<span><...
+```
+gandhi.extract: <str(3192)> <p><b>Mohandas Karamchand Gandhi</b> (<span><...
+```
 
-Methods:
-> _get_query()_
+Methods: _get_query()_
 
 
 ### page.html
@@ -161,8 +167,7 @@ Example:
 > gandhi.html: <str(1394338)> <!DOCTYPE html><html prefix="dc: http://purl....
 ```
 
-Methods:
-> _get_rest('/page/html')_
+Methods: _get_rest('/page/html')_
 
 
 ### page.images
@@ -190,6 +195,7 @@ Example:
 >  u'width': 160}
 > ```
 
+Methods: _get_imageinfo(), get_parse(), get_query(), get_rest(), get_wikidata()_
 
 ### page.infobox
 
@@ -224,8 +230,7 @@ Example:
 >  'spouse': '{{marriage|[[Kasturba Gandhi]]|1883|1944|end|=|died}}'}
 > ```
 
-Methods:
-> _get_parse()_
+Methods: _get_parse()_
 
 
 ### page.label
@@ -235,10 +240,11 @@ Methods:
 This is the [Wikidata label](https://www.wikidata.org/wiki/Help:Label) (common name) in the language specified.
 
 Example:
-> gandhi.label: Mahatma Gandhi
+```
+gandhi.label: Mahatma Gandhi
+```
 
-Methods:
-> _get_query(), get_wikidata()_
+Methods: _get_query(), get_wikidata()_
 
 
 ### page.lang
@@ -248,10 +254,11 @@ Methods:
 This is the Mediawiki [language code](https://github.com/siznax/wptools/wiki/Language-Codes). The default language is "en" (English).
 
 Example:
-> gandhi.lang: en
+```
+gandhi.lang: en
+```
 
-Methods:
-> _None_
+Methods: _\_\_init\_\__
 
 
 ### page.lead
@@ -262,11 +269,10 @@ This is the page's [lead section](https://en.wikipedia.org/wiki/Wikipedia:Manual
 
 Example:
 ```
-> gandhi.lead: <str(15770)> <span><p><b>Mohandas Karamchand Gandhi</b> (<sp...
+gandhi.lead: <str(15770)> <span><p><b>Mohandas Karamchand Gandhi</b> (<sp...
 ```
 
-Methods:
-> _get_rest('/page/mobile-sections-lead')_
+Methods: _get_rest('/page/mobile-sections-lead')_
 
 
 ### page.links
@@ -290,8 +296,7 @@ Example:
 >  u'https://www.wikidata.org/wiki/Q1001']
 > ```
 
-Methods:
-> _get_parse()_
+Methods: _get_parse()_
 
 
 ### page.modified
@@ -306,8 +311,7 @@ Example:
 > {'page': u'2017-08-13T10:14:17Z', 'wikidata': u'2017-08-13T04:30:27Z'}
 > ```
 
-Methods:
-> _get_query(), get_rest(), get_wikidata()_
+Methods: _get_query(), get_rest(), get_wikidata()_
 
 ### page.pageid
 
@@ -316,10 +320,11 @@ Methods:
 This is the numeric identifier of the page in the Mediawiki database. It is useful as a pivot point for wptools to gather information across APIs.
 
 Example:
-> gandhi.pageid: 19379
+```
+gandhi.pageid: 19379
+```
 
-Methods:
-> _get_query(), get_parse()_
+Methods: _get_query(), get_parse()_
 
 
 ### page.parsetree
@@ -329,10 +334,11 @@ Methods:
 This the full parsetree XML for the page which is used by wptools to parse infoboxes. It is certainly useful for a great many other things too.
 
 Example:
-> gandhi.parsetree: <str(333213)> <root><template><title>Redirect</title><p...
+```
+gandhi.parsetree: <str(333213)> <root><template><title>Redirect</title><p...
+```
 
-Methods:
-> _get_parse()_
+Methods: _get_parse()_
 
 
 ### page.props
@@ -353,8 +359,7 @@ Example:
 >  u'P910': [u'Q6512732']}
 > ```
 
-Methods:
-> _get_wikidata()_
+Methods: _get_wikidata()_
 
 
 ### random
@@ -364,10 +369,11 @@ Methods:
 This attribute contains a random title that we get for free with some requests.
 
 Example:
-> gandhi.random: Elfcon
+```
+gandhi.random: Elfcon
+```
 
-Methods:
-> _get_query()_
+Methods: _get_query()_
 
 
 ### page.title
@@ -377,10 +383,11 @@ Methods:
 This is the normalized title of the page with proper case and underscores inserted from the Mediawiki database.
 
 Example:
-> gandhi.title: Mahatma_Gandhi
+```
+gandhi.title: Mahatma_Gandhi
+```
 
-Methods:
-> _get_parse(), get_query(), get_random(), get_rest(), get_wikidata()_
+Methods: _get_parse(), get_query(), get_random(), get_rest(), get_wikidata()_
 
 
 ### page.url
@@ -390,10 +397,11 @@ Methods:
 This is the canonical URL from the Mediawiki database. 
 
 Example:
-> gandhi.url: https://en.wikipedia.org/wiki/Mahatma_Gandhi
+```
+gandhi.url: https://en.wikipedia.org/wiki/Mahatma_Gandhi
+```
 
-Methods:
-> _get_query(), get_rest()_
+Methods: _get_query(), get_rest()_
 
 
 ### page.url_raw
@@ -403,10 +411,11 @@ Methods:
 This is the ostensible direct link to a page's wikitext. However, this link does not resolve correctly in many cases. 
 
 Example:
-> gandhi.url_raw: https://en.wikipedia.org/wiki/Mahatma_Gandhi?action=raw
+```
+gandhi.url_raw: https://en.wikipedia.org/wiki/Mahatma_Gandhi?action=raw
+```
 
-Methods:
-> _get_query(), get_rest()_
+Methods: _get_query(), get_rest()_
 
 
 ### page.what
@@ -416,10 +425,11 @@ Methods:
 This is Wikidata [Property:P31 "instance of"](https://www.wikidata.org/wiki/Property:P31), which basically tells us something about what this page is. Incredibly useful if you're not familiar with the title and want to know what kind of data you are looking at.
 
 Example:
-> gandhi.what: human
+```
+gandhi.what: human
+```
 
-Methods:
-> _get_wikidata()_
+Methods: _get_wikidata()_
 
 
 ### page.wikibase
@@ -429,10 +439,11 @@ Methods:
 This is the wikibase [item](https://www.wikidata.org/wiki/Wikidata:Glossary#Item) identifier that represents an object, concept, or event in Wikidata.
 
 Example:
-> gandhi.wikibase: Q1001
+```
+gandhi.wikibase: Q1001
+```
 
-Methods:
-> _get_wikidata()_
+Methods: _get_wikidata()_
 
 
 ### page.wikidata
@@ -453,8 +464,7 @@ Example:
 >  'instance': u'human'}
 > ```
 
-Methods:
-> _get_claims(), get_wikidata()_
+Methods: _get_claims(), get_wikidata()_
 
 
 ### page.wikidata_url
@@ -464,10 +474,11 @@ Methods:
 This is simply the URL to a page's Wikidata page.
 
 Example:
-> gandhi.wikidata_url: https://www.wikidata.org/wiki/Q1001
+```
+gandhi.wikidata_url: https://www.wikidata.org/wiki/Q1001
+```
 
-Methods:
-> _get_parse(), get_query(), get_rest(), get_wikidata()_
+Methods: _get_parse(), get_query(), get_rest(), get_wikidata()_
 
 
 ### page.wikitext
@@ -477,7 +488,8 @@ Methods:
 This is the raw wikitext used to render Mediawiki pages. Fascinating! It took me a while to figure out that there is absolutely no hope of reproducing the HTML that results from Mediawiki and its vast ecosystem of templates and add-ons from the raw wikitext.
 
 Example:
-> gandhi.wikitext: <str(262702)> {{Redirect|Gandhi}}{{pp-move-indef}}{{pp-s...
+```
+gandhi.wikitext: <str(262702)> {{Redirect|Gandhi}}{{pp-move-indef}}{{pp-s...
+```
 
-Methods:
-> _get_parse()_
+Methods: _get_parse()_
