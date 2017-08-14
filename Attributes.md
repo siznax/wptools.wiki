@@ -241,7 +241,7 @@ Methods:
 > _get_query(), get_wikidata()_
 
 
-### page.lang: en
+### page.lang
 
     <str> language code
 
