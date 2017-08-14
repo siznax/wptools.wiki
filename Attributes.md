@@ -159,7 +159,9 @@ Methods:
 This is the most performant way to get page HTML outside of running your own Mediawiki instance. It is verbatim what Mediawiki is serving for that page.
 
 Example:
+```
 > gandhi.html: <str(1394338)> <!DOCTYPE html><html prefix="dc: http://purl....
+```
 
 Methods:
 > _get_rest('/page/html')_
