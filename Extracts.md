@@ -11,8 +11,8 @@ We get the extract in HTML and put it in the attribute `extract`, which we conve
 
 ```
 page {
-  exhtml: <str> RESTBase page extract in HTML
-  exrest: <str> RESTBase page extract in plain text
+  exhtml: <str> RESTBase page extract (truncated summary) in HTML
+  exrest: <str> RESTBase page extract (truncated summary) in plain text
   extext: <str> page extract in plain text
   extract: <str> page extract in limited HTML
 }
