@@ -6,7 +6,7 @@ en.wikipedia.org (rest) /page/
 RESTBase /page/ entry points: [u'data-parsoid', u'graph', u'html', u'mobile-sections', u'mobile-sections-lead', u'mobile-sections-remaining', u'pdf', u'random', u'related', u'revision', u'segments', u'summary', u'title', u'wikitext']
 ```
 
-RESTBase ``/page`` entry points that require only a title will yield a useful result. RESTBase is still evolving, so we only populate page attributes for a selction of entry points. For example, ``/page/summary``:
+RESTBase ``/page`` entry points that require only a title will yield a useful result. RESTBase is still evolving, so we only populate selected page [attributes](https://github.com/siznax/wptools/wiki/Attributes). For example, ``/page/summary``:
 
 ```python
 >>> page = wptools.page('Mount Everest').get_rest('/page/summary')
