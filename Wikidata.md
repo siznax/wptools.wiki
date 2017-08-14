@@ -132,9 +132,7 @@ That is expected because we do not listen for all possible properties, as mentio
 You can listen for additional Wikidata properties by extending `_WIKIPROPS`:
 
 ```
->>> art = wptools.page('Art Blakey')
-
->>> art._WIKIPROPS['P19'] = 'birthplace'
+>>> art = wptools.page('Art Blakey', props={'P19': 'birthplace'})
 
 >>> art.get_wikidata()
 www.wikidata.org (wikidata) Art_Blakey
