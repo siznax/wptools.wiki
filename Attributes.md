@@ -394,7 +394,7 @@ Methods: _get_parse(), get_query(), get_random(), get_rest(), get_wikidata()_
 
     <str> canonical URL
 
-This is the canonical URL from the Mediawiki database. 
+This is the canonical URL formed from Mediawiki convention.
 
 Example:
 ```
