@@ -10,8 +10,7 @@ page {
   exhtml: <str> RESTBase page extract (truncated summary) in HTML
   exrest: <str> RESTBase page extract (truncated summary) in plain text
   extext: <str> page extract in plain text
-  extract: <str> page extract in limited HTML
-}
+  extract: <str> page extract in limited HTML }
 ```
 
 Examples:
