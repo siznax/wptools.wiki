@@ -263,7 +263,9 @@ Methods:
 This is the page's [lead section](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Lead_section), or summary, in full HTML including references, citations, and infoboxes.
 
 Example:
+```
 > gandhi.lead: <str(15770)> <span><p><b>Mohandas Karamchand Gandhi</b> (<sp...
+```
 
 Methods:
 > _get_rest('/page/mobile-sections-lead')_
