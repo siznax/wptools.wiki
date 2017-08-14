@@ -3,13 +3,7 @@ We get an extract of the "lead section" (content before the first heading) via t
 * https://www.mediawiki.org/wiki/Extension:TextExtracts
 * https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Lead_section
 
-Examples
-
-https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro&titles=Abraham_Lincoln
-
-https://en.wikipedia.org/api/rest_v1/page/summary/Abraham_Lincoln
-
-We get a full extract in limited HTML from Mediawiki, and truncated extracts, or summaries, from RESTBase. We converted the Mediawiki extract to Markdown text.
+We get a full extract in limited HTML from Mediawiki, and truncated extracts, or summaries, from RESTBase. We converted the Mediawiki extract to Markdown text. The extract ("ex" prefix) attributes are described in [Attributes](https://github.com/siznax/wptools/wiki/Attributes) on this wiki.
 
 ```
 page {
@@ -20,4 +14,9 @@ page {
 }
 ```
 
-The extract ("ex" prefix) attributes are described in [Attributes](https://github.com/siznax/wptools/wiki/Attributes) on this wiki.
+Examples
+
+https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro&titles=Abraham_Lincoln
+
+https://en.wikipedia.org/api/rest_v1/page/summary/Abraham_Lincoln
+
