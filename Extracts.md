@@ -1,13 +1,15 @@
-We get an extract of only the "lead section" (content before the first heading) using ``action=query`` with ``&prop=extracts&exintro``. We consider this lead section to be essentially a summary of the article.
+We get an extract of the "lead section" (content before the first heading) via the Mediawiki API and RESTBase. We consider this lead section to be essentially a summary of the article.
 
 * https://www.mediawiki.org/wiki/Extension:TextExtracts
 * https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Lead_section
 
-Example
+Examples
 
 https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro&titles=Abraham_Lincoln
 
-We get the extract in HTML and put it in the attribute `extract`, which we convert to Markdown text and put that into `extext`.
+https://en.wikipedia.org/api/rest_v1/page/summary/Abraham_Lincoln
+
+We get a full extract in limited HTML from Mediawiki, and truncated extracts, or summaries, from RESTBase. We converted the Mediawiki extract to Markdown text.
 
 ```
 page {
