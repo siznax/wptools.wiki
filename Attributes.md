@@ -59,7 +59,7 @@ Methods:
 
     <dict> Q entity claims that resolve to wikidata labels
 
-Claims are Q entities that have labels in different languages. For example [Q1](https://www.wikidata.org/wiki/Q1) is "universe" in English. Claims are collected when fetching wikidata. They are later resolved into labels for the specified language to populate ``wikidata`` page attribute.
+Claims are Q entities that have labels in different languages. For example [Q1](https://www.wikidata.org/wiki/Q1) is "universe" in English. Claims are collected when fetching wikidata. They are later resolved into labels for the specified language to populate the ``wikidata`` page attribute.
 
 Example:
 > ```python
