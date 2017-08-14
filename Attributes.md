@@ -172,9 +172,9 @@ Methods: _get_rest('/page/html')_
 
 ### page.images
 
-    <list> list of images found
+    <list> list of page images found
 
-The image data contained in each API response is stored in this attribute with a ``kind`` label. See the [Images](https://github.com/siznax/wptools/wiki/Images) documentation for more details. There is also a ``page.image()`` convenience [method](https://github.com/siznax/wptools/wiki/Methods).
+The image data contained in each API response is stored in this attribute with a ``kind`` label. These are NOT all the images contained in a page, only the so-called [PageImage](https://www.mediawiki.org/wiki/Extension:PageImages) that aims to be a representative image for the page. See the [Images](https://github.com/siznax/wptools/wiki/Images) documentation for more details.
 
 Example:
 > ```python
