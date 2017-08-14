@@ -134,9 +134,9 @@ Get Infobox_ data:
 ~~~~~~~~~~~~~~~~~~
 
 Getting data from Infoboxes__ may be unavoidable, but getting
-Wikidata_ (via ``get_wikidata()``) is preferred. Wikidata is
-structured_ but (sometimes) data poor, while Infoboxen are
-unstructured and (frequently) data rich. Please consider updating_
+Wikidata_ (via ``page.get_wikidata()``) is preferred. Wikidata is
+structured_ but sometimes data poor, while Infoboxen are
+unstructured and frequently data rich. Please consider updating_
 Wikidata if the information you want is only available in a MediaWiki
 instance so that others may benefit from open, `linked data`_.
 
