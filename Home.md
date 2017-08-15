@@ -12,8 +12,8 @@ If you are new to MediaWiki APIs, start here:
 * https://www.mediawiki.org/wiki/Special:ApiSandbox
 * https://www.mediawiki.org/wiki/Web_APIs_hub
 * https://www.wikidata.org/wiki/Wikidata:Data_access
-* https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_records
 * https://www.mediawiki.org/wiki/RESTBase
+* https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_records
 
 This project is listed in: 
 
