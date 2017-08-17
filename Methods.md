@@ -1,4 +1,6 @@
-The methods below are available to the ``page`` object. See [usage](https://github.com/siznax/wptools/wiki/Usage) for instantiation details.
+### Page methods
+
+See [usage](https://github.com/siznax/wptools/wiki/Usage) for instantiation details.
 
 ```python
 >>> page = wptools.page()
@@ -10,6 +12,8 @@ Get help on instance methods like this:
 >>> help(page)
 >>> help(page.get)
 ```
+
+The methods below are available to the ``page`` object.
 
 page.**get**(self, show=True, proxy=None, timeout=0)
 
@@ -138,7 +142,7 @@ page.**update_wikiprops**(self, props)
 >updates WIKIPROPS dict with props <dict>
 
 
-### Category
+### Category methods
 
 You can enumerate category members with via ``wptools.cat`` with a category title or pageid.
 
