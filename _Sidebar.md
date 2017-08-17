@@ -13,6 +13,7 @@ Basics
 
 Details
 
+* [Categories](Categories)
 * [DBPedia](DBPedia)
 * [Extracts](Extracts)
 * [Hovercards](Hovercards)
