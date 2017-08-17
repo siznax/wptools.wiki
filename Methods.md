@@ -1,3 +1,6 @@
+* [Page methods](#page-methods)
+* [Category methods](#category-methods)
+
 ### Page methods
 
 See [usage](https://github.com/siznax/wptools/wiki/Usage) for instantiation details.
