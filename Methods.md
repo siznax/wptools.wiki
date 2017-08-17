@@ -148,7 +148,7 @@ You can enumerate category members with via ``wptools.cat`` with a category titl
 
 ```python
 >>> cat = wtpools.cat('Category:Book censorship')
->>> cat = wptools.cat(pageid=34848597)
+>>> cat = wptools.cat(pageid=34830764)
 ```
 
 The methods below are available to the ``category`` object.
