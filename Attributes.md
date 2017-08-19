@@ -3,6 +3,8 @@ Here we describe the various ``page`` attributes and point out which [methods](h
 Page (en)
 {
   [cache](#pagecache),
+  [categories](#pagecategories),
+  [contributors](#contributors),
   [claims](#pageclaims),
   [description](#pagedescription),
   [endpoint](#pageendpoint),
@@ -54,6 +56,20 @@ Example:
 Methods: _get_claims(), get_imageinfo(), get_parse(), get_query(), get_rest(), get_wikidata()_
 
 
+### page.categories
+
+    <list> all categories page belongs to
+
+This is a list of all categories that appear on the page and which the page belongs to. We get this from the Mediawiki [API:Categories](https://www.mediawiki.org/wiki/API:Categories) module.
+
+Example:
+```
+gandhi.categories: <list(66)>
+```
+
+Methods: _get_query()_
+
+
 ### page.claims
 
     <dict> Q entity claims that resolve to wikidata labels
@@ -70,7 +86,6 @@ Example:
 > ```
 
 Methods: _get_claims()_
-
 
 ### page.description
 
