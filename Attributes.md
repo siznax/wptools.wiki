@@ -18,6 +18,7 @@ Page (en)
   [infobox](#pageinfobox),
   [label](#pagelabel),
   [lang](#pagelang),
+  [languages](#pagelanguages),
   [lead](#pagelead),
   [links](#pagelinks),
   [modified](#pagemodified),
@@ -302,9 +303,9 @@ Methods: _get_query(), get_wikidata()_
 
 ### page.lang
 
-    <str> language code
+    <str> language code of this page
 
-This is the Mediawiki [language code](https://github.com/siznax/wptools/wiki/Language-Codes). The default language is "en" (English).
+This is the Mediawiki [language code](https://github.com/siznax/wptools/wiki/Language-Codes) of the page requestsed. The default language is "en" (English).
 
 Example:
 ```
@@ -312,6 +313,29 @@ gandhi.lang: en
 ```
 
 Methods: _\_\_init\_\__
+
+
+### page.languages
+
+    <list> languages available
+
+This is the list of languages that this page can be found in on other Wikipedias. Each entry contains the [language code](https://github.com/siznax/wptools/wiki/Language-Codes) and the name of the page rendered in that language. What a treasure!
+
+Example:
+```
+gandhi.languages: <list(167)>
+```
+
+```python
+>>> p.languages[5]
+{u'lang': u'ar',
+ u'title': u'\u0645\u0647\u0627\u062a\u0645\u0627 \u063a\u0627\u0646\u062f\u064a'}
+
+>>> print p.languages[5]['title']
+مهاتما غاندي
+```
+
+Methods: _get_query()_
 
 
 ### page.lead
