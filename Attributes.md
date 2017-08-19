@@ -91,7 +91,7 @@ Methods: _get_claims()_
 
     <int> total number of contributors to this page
 
-This is the total of logged-in AND anonymous contributors from Mediawiki [API:Contributors](Get the list of logged-in contributors and the count of anonymous contributors to a page.) Fascinating!
+This is the total of logged-in AND anonymous contributors from Mediawiki [API:Contributors](https://www.mediawiki.org/wiki/API:Contributors). Fascinating!
 
 Example:
 ```
