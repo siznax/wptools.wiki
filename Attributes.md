@@ -213,7 +213,6 @@ Example:
 >  'parse-image',
 >  'wikidata-image',
 >  'rest-image',
->  'rest-image',
 >  'rest-thumb']
 > 
 > >>> gandhi.pageimage('thumb')
