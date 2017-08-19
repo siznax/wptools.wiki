@@ -327,11 +327,11 @@ gandhi.languages: <list(167)>
 ```
 
 ```python
->>> p.languages[5]
+>>> gandhi.languages[5]
 {u'lang': u'ar',
  u'title': u'\u0645\u0647\u0627\u062a\u0645\u0627 \u063a\u0627\u0646\u062f\u064a'}
 
->>> print p.languages[5]['title']
+>>> print gandhi.languages[5]['title']
 مهاتما غاندي
 ```
 
