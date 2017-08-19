@@ -201,9 +201,9 @@ Methods: _get_rest('/page/html')_
 
 ### page.image
 
-    <list> list of representative images for this page
+    <list> representative image(s) for this page
 
-The _epitome_  ("single most appropriate") image data contained in each API response is stored in this attribute with a ``kind`` label. These are NOT all the images/files contained in a page—that would be ``page.files``—, only the so-called [PageImage](https://www.mediawiki.org/wiki/Extension:PageImages) that aims to be a representative image for the page. See the [Images](https://github.com/siznax/wptools/wiki/Images) documentation for more details.
+The _epitome_  ("single most appropriate") image data contained in each API response is stored in this attribute with a ``kind`` label. They are often all the same image file. These are NOT all the images/files contained in a page—that would be ``page.files``—, only the so-called [PageImage](https://www.mediawiki.org/wiki/Extension:PageImages) that aims to be a representative image for the page. See the [Images](https://github.com/siznax/wptools/wiki/Images) documentation for more details.
 
 Example:
 > ```python
