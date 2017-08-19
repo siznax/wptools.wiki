@@ -514,7 +514,7 @@ Methods: _get_parse(), get_query(), get_rest(), get_wikidata()_
 
     <str> page wikitext
 
-This is the raw wikitext used to render Mediawiki pages. Fascinating! It took me a while to figure out that there is absolutely no hope of reproducing the HTML that results from Mediawiki and its vast ecosystem of templates and add-ons from the raw wikitext.
+This is the raw wikitext used to render Mediawiki pages. It took me a while to figure out that there is absolutely no hope of reproducing the HTML that results from Mediawiki and its vast ecosystem of templates and add-ons from the raw wikitext. Phenomenal!
 
 Example:
 ```
