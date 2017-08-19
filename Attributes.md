@@ -199,15 +199,15 @@ Example:
 Methods: _get_rest('/page/html')_
 
 
-### page.images
+### page.image
 
-    <list> list of page images found
+    <list> list of representative images for this page
 
-The image data contained in each API response is stored in this attribute with a ``kind`` label. These are NOT all the images contained in a page, only the so-called [PageImage](https://www.mediawiki.org/wiki/Extension:PageImages) that aims to be a representative image for the page. See the [Images](https://github.com/siznax/wptools/wiki/Images) documentation for more details.
+The _epitome_  ("single most appropriate") image data contained in each API response is stored in this attribute with a ``kind`` label. These are NOT all the images/files contained in a page—that would be ``page.files``—, only the so-called [PageImage](https://www.mediawiki.org/wiki/Extension:PageImages) that aims to be a representative image for the page. See the [Images](https://github.com/siznax/wptools/wiki/Images) documentation for more details.
 
 Example:
 > ```python
-> >>> [x['kind'] for x in gandhi.images]
+> >>> gandhi.pageimage()
 > ['query-pageimage',
 >  'query-thumbnail',
 >  'parse-image',
@@ -216,7 +216,7 @@ Example:
 >  'rest-image',
 >  'rest-thumb']
 > 
-> >>> gandhi.image('thumb')
+> >>> gandhi.pageimage('thumb')
 > {'file': u'Portrait_Gandhi.jpg',
 >  u'height': 240,
 >  'kind': 'query-thumbnail',
@@ -225,6 +225,7 @@ Example:
 > ```
 
 Methods: _get_imageinfo(), get_parse(), get_query(), get_rest(), get_wikidata()_
+
 
 ### page.infobox
 
