@@ -5,7 +5,7 @@ Page (en)
   [cache](#pagecache),
   [categories](#pagecategories),
   [claims](#pageclaims),
-  [contributors](#contributors),
+  [contributors](#pagecontributors),
   [description](#pagedescription),
   [endpoint](#pageendpoint),
   [exhtml](#pageexhtml),
