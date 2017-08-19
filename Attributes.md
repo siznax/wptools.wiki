@@ -12,6 +12,7 @@ Page (en)
   [exrest](#pageexrest),
   [extext](#pageextext),
   [extract](#pageextract),
+  [files](#pagefiles),
   [html](#pagehtml),
   [image](#pageimage),
   [infobox](#pageinfobox),
@@ -180,6 +181,29 @@ This is the [lead section](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Sty
 Example:
 ```
 gandhi.extract: <str(3192)> <p><b>Mohandas Karamchand Gandhi</b> (<span><...
+```
+
+Methods: _get_query()_
+
+
+### page.files
+
+    <list> list of files embedded in this page
+
+This is the list of embedded (image, audio, video) files included on this page from Mediawiki [API:Images](https://www.mediawiki.org/wiki/API:Images). Awesome!
+
+Example:
+```
+gandhi.files: <list(53)>
+```
+
+```python
+>>> [x for x in p.files if not x.endswith('jpg') and not x.endswith('svg')]
+[u'File:Mohandas Karamchand Gandhi pronunciation 3.oga',
+ u'File:Salt March.ogg',
+ u'File:Salt March.ogv',
+ u'File:Socrates.png',
+ u'File:Young India.png']
 ```
 
 Methods: _get_query()_
