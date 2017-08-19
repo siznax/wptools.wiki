@@ -13,7 +13,7 @@ Page (en)
   [extext](#pageextext),
   [extract](#pageextract),
   [html](#pagehtml),
-  [images](#pageimages),
+  [image](#pageimage),
   [infobox](#pageinfobox),
   [label](#pagelabel),
   [lang](#pagelang),
