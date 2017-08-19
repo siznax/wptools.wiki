@@ -319,7 +319,7 @@ Methods: _\_\_init\_\__
 
     <list> languages available
 
-This is the list of languages that this page can be found in on other Wikipedias. Each entry contains the [language code](https://github.com/siznax/wptools/wiki/Language-Codes) and the name of the page rendered in that language. What a treasure!
+This is the list of languages that this page can be found in on other Wikipedias from Mediawiki [API:Langlinks](https://www.mediawiki.org/wiki/API:Langlinks). Each entry contains the [language code](https://github.com/siznax/wptools/wiki/Language-Codes) and _the name of the page rendered in that language_. What a treasure!
 
 Example:
 ```
