@@ -4,8 +4,8 @@ Page (en)
 {
   [cache](#pagecache),
   [categories](#pagecategories),
-  [contributors](#contributors),
   [claims](#pageclaims),
+  [contributors](#contributors),
   [description](#pagedescription),
   [endpoint](#pageendpoint),
   [exhtml](#pageexhtml),
@@ -86,6 +86,20 @@ Example:
 > ```
 
 Methods: _get_claims()_
+
+### page.contributors
+
+    <int> total number of contributors to this page
+
+This is the total of logged-in AND anonymous contributors from Mediawiki [API:Contributors](Get the list of logged-in contributors and the count of anonymous contributors to a page.) Fascinating!
+
+Example:
+```
+gandhi.contributors: 2118
+```
+
+Methods: _get_query()_
+
 
 ### page.description
 
