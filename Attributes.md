@@ -30,6 +30,7 @@ Page (en)
   [title](#pagetitle),
   [url](#pageurl),
   [url_raw](#pageurl_raw),
+  [views](#pageviews),
   [what](#pagewhat),
   [wikibase](#pagewikibase),
   [wikidata](#pagewikidata),
@@ -508,6 +509,20 @@ gandhi.url_raw: https://en.wikipedia.org/wiki/Mahatma_Gandhi?action=raw
 ```
 
 Methods: _get_query(), get_rest()_
+
+
+### page.views
+
+    <int> average daily page views for last 60 days
+
+We average the daily page views from the last 60 days from API:Query](https://www.mediawiki.org/wiki/API:Query) [prop=pageviews](https://www.mediawiki.org/w/api.php?action=help&modules=query%2Bpageviews).
+
+Example:
+```
+gand.views: 21479
+```
+
+Methods: _get_query()_
 
 
 ### page.what
