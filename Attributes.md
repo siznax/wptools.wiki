@@ -20,6 +20,7 @@ Page (en)
   [lang](#pagelang),
   [languages](#pagelanguages),
   [lead](#pagelead),
+  [length](#pagelength),
   [links](#pagelinks),
   [modified](#pagemodified),
   [pageid](#pagepageid),
@@ -350,6 +351,20 @@ gandhi.lead: <str(15770)> <span><p><b>Mohandas Karamchand Gandhi</b> (<sp...
 ```
 
 Methods: _get_rest('/page/mobile-sections-lead')_
+
+
+### page.length
+
+    <int> page length in bytes
+
+This is the size of the page in bytes from Mediawiki [API:Info](https://www.mediawiki.org/wiki/API:Info).
+
+Example:
+```
+gandhi.length: 264260
+```
+
+Methods: _get_query()_
 
 
 ### page.links
