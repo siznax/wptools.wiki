@@ -31,7 +31,7 @@ Page (en)
   [url](#pageurl),
   [url_raw](#pageurl_raw),
   [views](#pageviews),
-  [watchers](#watchers),
+  [watchers](#pagewatchers),
   [what](#pagewhat),
   [wikibase](#pagewikibase),
   [wikidata](#pagewikidata),
