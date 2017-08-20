@@ -31,6 +31,7 @@ Page (en)
   [url](#pageurl),
   [url_raw](#pageurl_raw),
   [views](#pageviews),
+  [watchers](#watchers),
   [what](#pagewhat),
   [wikibase](#pagewikibase),
   [wikidata](#pagewikidata),
@@ -520,6 +521,20 @@ We average the daily page views from the last 60 days from API:Query](https://ww
 Example:
 ```
 gand.views: 21479
+```
+
+Methods: _get_query()_
+
+
+### page.watchers
+
+    <int> number of page watchers
+
+This is simply the number of people watching the page from Mediawiki [API:Info](https://www.mediawiki.org/wiki/API:Info). Intriguing!
+
+Example:
+```
+gandhi.watchers: 1724
 ```
 
 Methods: _get_query()_
