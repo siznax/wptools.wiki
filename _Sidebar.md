@@ -17,7 +17,6 @@ Details
 * [DBPedia](DBPedia)
 * [Extracts](Extracts)
 * [Hovercards](Hovercards)
-* [Humans](Humans)
 * [Images](Images)
 * [Infoboxes](Infoboxes)
 * [Language Codes](Language-Codes)
