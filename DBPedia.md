@@ -1,4 +1,4 @@
-It's not clear to me how to make use of DBPedia yet.
+See https://meta.wikimedia.org/wiki/Wikidata/Notes/DBpedia_and_Wikidata
 
 http://dbpedia.org/page/Napoleon
 
