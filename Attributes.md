@@ -516,7 +516,7 @@ Methods: _get_query(), get_rest()_
 
     <int> average daily page views for last 60 days
 
-We average the daily page views from the last 60 days from API:Query](https://www.mediawiki.org/wiki/API:Query) [prop=pageviews](https://www.mediawiki.org/w/api.php?action=help&modules=query%2Bpageviews).
+We average the daily page views from the last 60 days from [API:Query](https://www.mediawiki.org/wiki/API:Query) [prop=pageviews](https://www.mediawiki.org/w/api.php?action=help&modules=query%2Bpageviews). No way!
 
 Example:
 ```
