@@ -4,7 +4,7 @@ https://www.mediawiki.org/wiki/Extension:SiteMatrix
 We get wiki site info (general, statistics, siteviews, mostviewed) via
 via https://www.mediawiki.org/wiki/API:Siteinfo
 
-We get average daily unique visitors for past 60 days via
+We get average daily unique visitors via
 https://www.mediawiki.org/wiki/Extension:PageViewInfo
 
 See also:
