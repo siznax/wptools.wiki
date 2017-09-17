@@ -22,6 +22,7 @@ Details
 * [Language Codes](Language-Codes)
 * [Parse tree](Parse-tree)
 * [RESTBase](RESTBase)
+* [Site](Site)
 * [URL Shortener](URL-Shortener)
 * [Wikidata](Wikidata)
 * [Wikitext](Wikitext)
