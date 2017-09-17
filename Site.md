@@ -1,4 +1,4 @@
-We get Wikimedia sites via Extension:SiteMatrix via
+We get Wikimedia sites via
 https://www.mediawiki.org/wiki/Extension:SiteMatrix
 
 We get wiki site info (general, statistics, siteviews, mostviewed) via
