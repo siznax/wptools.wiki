@@ -4,13 +4,16 @@ Basics
 
 * [Install](Install)
 * [Usage](Usage)
-   * [Page object](Page-object)
-   * [Category object](Category-object)
-   * [Site object](Site-object)
+    * [Page object](Page-object)
+    * [Category object](Category-object)
+    * [Site object](Site-object)
 * [Examples](Examples)
-* [Attributes](Attributes)
+* [Data captured](Data-captured)
+    * [Page data](page-data)
+    * Category data
+    * Site data
 * [Methods](Methods)
-* [Actions](Actions)
+* [Request actions](Request-actions)
 * [CLI](CLI)
 * [Contributing](https://github.com/siznax/wptools/blob/master/CONTRIBUTING.md)
 
