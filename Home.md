@@ -4,11 +4,6 @@ Welcome to the wptools wiki!
 [![travis](https://api.travis-ci.org/siznax/wptools.svg?branch=master)](https://travis-ci.org/siznax/wptools)
 [![coveralls](https://coveralls.io/repos/github/siznax/wptools/badge.svg?branch=master)](https://coveralls.io/github/siznax/wptools)
 
-This project is listed in: 
-
-* MediaWiki [API docs](https://www.mediawiki.org/wiki/API:Client_code#Python)
-* Wikidata [External Tools](https://www.wikidata.org/wiki/Wikidata:Tools/External_tools)
-
 If you are in a hurry, take a look at our fine [examples](https://github.com/siznax/wptools/wiki/Examples), and then browse the menu on the right for more details.
 
 Wptools makes [read-only](https://www.mediawiki.org/wiki/API:Query) access to the various [Wikimedia APIs](https://www.mediawiki.org/wiki/Web_APIs_hub) as [easy as pie](https://en.wikipedia.org/wiki/As_easy_as_pie). You can get info about a wiki sites, categories, and pages from any [Wikimedia project](https://wikimediafoundation.org/wiki/Our_projects) in any language via the good 'ol [Mediawiki API](https://www.mediawiki.org/wiki/API:Main_page). You can extract [unstructured](https://www.mediawiki.org/wiki/API:Parsing_wikitext) data from page [Infoboxes](https://en.wikipedia.org/wiki/Help:Infobox) or get structured, [linked open data](https://en.wikipedia.org/wiki/Linked_data#Linked_open_data) about a page via the [Wikidata API]( https://www.wikidata.org/wiki/Wikidata:Data_access). You can also get page contents from the high-performance [RESTBase API](https://www.mediawiki.org/wiki/RESTBase).
@@ -18,3 +13,9 @@ This project was built to help us understand how to easily and reliably get all 
 Happy Hacking!
 
 @siznax
+
+P.S. This project is listed in: 
+
+* MediaWiki [API docs](https://www.mediawiki.org/wiki/API:Client_code#Python)
+* Wikidata [External Tools](https://www.wikidata.org/wiki/Wikidata:Tools/External_tools)
+
