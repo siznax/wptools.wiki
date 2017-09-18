@@ -8,7 +8,7 @@ Basics
     * [Category object](Category-object)
     * [Site object](Site-object)
 * [Examples](Examples)
-* [Data captured](Data-captured)
+* Data captured
     * [Page data](page-data)
     * Category data
     * Site data
