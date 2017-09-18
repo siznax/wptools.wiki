@@ -36,7 +36,7 @@ You can skip requests using the ``skip`` attribute:
 >>> wptools.page(skip=['claims', 'imageinfo']
 ```
 
-All request [actions](https://github.com/siznax/wptools/wiki/Actions) are cached:
+All [request actions](Request-actions) are cached:
 
 ```
 page.cache
