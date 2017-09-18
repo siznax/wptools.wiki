@@ -1,6 +1,3 @@
-Page objects
-============
-
 A page can be initialized by:
 
 **wptools.page()**
