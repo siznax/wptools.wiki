@@ -21,6 +21,7 @@ Details
 * [Infoboxes](Infoboxes)
 * [Language Codes](Language-Codes)
 * [Parse tree](Parse-tree)
+* [Parsoid](Parsoid)
 * [RESTBase](RESTBase)
 * [Site](Site)
 * [URL Shortener](URL-Shortener)
