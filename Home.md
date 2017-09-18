@@ -4,12 +4,12 @@ Welcome to the wptools wiki!
 [![travis](https://api.travis-ci.org/siznax/wptools.svg?branch=master)](https://travis-ci.org/siznax/wptools)
 [![coveralls](https://coveralls.io/repos/github/siznax/wptools/badge.svg?branch=master)](https://coveralls.io/github/siznax/wptools)
 
-If you are in a hurry, take a look at our fine [examples](https://github.com/siznax/wptools/wiki/Examples), or page [attributes](https://github.com/siznax/wptools/wiki/Attributes) you can get.
-
 This project is listed in: 
 
 * MediaWiki [API docs](https://www.mediawiki.org/wiki/API:Client_code#Python)
 * Wikidata [External Tools](https://www.wikidata.org/wiki/Wikidata:Tools/External_tools)
+
+If you are in a hurry, take a look at our fine [examples](https://github.com/siznax/wptools/wiki/Examples), or page [attributes](https://github.com/siznax/wptools/wiki/Attributes) you can get.
 
 If you are new to MediaWiki APIs, start here:
 
