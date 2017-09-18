@@ -4,9 +4,9 @@ Basics
 
 * [Install](Install)
 * [Usage](Usage)
-   * Pages
-   * Categories
-   * Sites
+   * [Page object](Page-object)
+   * [Category object](Category-object)
+   * [Site object](Site-object)
 * [Examples](Examples)
 * [Attributes](Attributes)
 * [Methods](Methods)
