@@ -6,9 +6,9 @@ Simply import wptools to get started.
 
 You can instantiate one of the following:
 
-* Page object — get info about a Mediawiki page
-* Category object - get info about Mediawiki categories
-* Site object - get Wikimedia site data
+* [Page object](Page-object) — get info about a Mediawiki page
+* [Category object](Category-object) - get info about Mediawiki categories
+* [Site object](Site-object) - get Wikimedia site data
 
 The following apply to all wptools objects...
 
