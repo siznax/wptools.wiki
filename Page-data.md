@@ -1,6 +1,6 @@
-Here we describe the various ``page`` attributes and point out which [methods](https://github.com/siznax/wptools/wiki/Methods) can populate them.
+Here we describe the various ``page`` data members and point out which [methods](https://github.com/siznax/wptools/wiki/Methods) can populate them.
 
-Page (en)
+Page (en) data
 {
   [cache](#pagecache),
   [categories](#pagecategories),
@@ -40,7 +40,7 @@ Page (en)
 }
 
 
-### page.cache
+### page.data['cache']
 
     <dict> HTTP request, response, info cache
 
@@ -61,7 +61,7 @@ Example:
 Methods: _get_claims(), get_imageinfo(), get_parse(), get_query(), get_rest(), get_wikidata()_
 
 
-### page.categories
+### page.data['categories']
 
     <list> all categories page belongs to
 
@@ -75,7 +75,7 @@ gandhi.categories: <list(66)>
 Methods: _get_query()_
 
 
-### page.claims
+### page.data['claims']
 
     <dict> Q entity claims that resolve to wikidata labels
 
@@ -92,7 +92,7 @@ Example:
 
 Methods: _get_claims()_
 
-### page.contributors
+### page.data['contributors']
 
     <int> total number of contributors to this page
 
@@ -106,7 +106,7 @@ gandhi.contributors: 2118
 Methods: _get_query()_
 
 
-### page.description
+### page.data['description']
 
     <str> short description
 
@@ -120,7 +120,7 @@ ghandi.description: pre-eminent leader of Indian nationalism during British-rule
 Methods: _get_query(), get_wikidata()_
 
 
-### page.endpoint
+### page.data['endpoint']
 
     <str> RESTBase entry point requested
 
@@ -134,11 +134,11 @@ gandhi.endpoint: /page/summary/Mahatma_Gandhi
 Methods: _get_rest()_
 
 
-### page.exhtml
+### page.data['exhtml']
 
     <str> RESTBase page extract in HTML
 
-This is the RESTBase "extract_html" (summary) in limited HTML. It does not contain interwiki links, citations or infoboxes. It is basically a _trunctated_ version of ``page.extract``.
+This is the RESTBase "extract_html" (summary) in limited HTML. It does not contain interwiki links, citations or infoboxes. It is basically a _trunctated_ version of ``page.data['extract']``.
 
 Example:
 ```
@@ -148,11 +148,11 @@ gandhi.exhtml: <str(1036)> <p><b>Mohandas Karamchand Gandhi</b> (<span></...
 Methods: _get_rest('/page/summary')_
 
 
-### page.exrest
+### page.data['exrest']
 
     <str> RESTBase page extract in plain text
 
-This is the RESTBase "extract" (summary) in plain text. It is basically a truncated version of ``page.extext``.
+This is the RESTBase "extract" (summary) in plain text. It is basically a truncated version of ``page.data['extext']``.
 
 Example:
 ```
@@ -162,7 +162,7 @@ gandhi.exrest: <str(889)> Mohandas Karamchand Gandhi (; Hindustani: [ˈmoː...
 Methods: _get_rest('/page/summary')_
 
 
-### page.extext
+### page.data['extext']
 
     <str> page extract in plain text
 
@@ -176,7 +176,7 @@ gandhi.extext: <str(2987)> **Mohandas Karamchand Gandhi** (; Hindustani: ...
 Methods: _get_query()_
 
 
-### page.extract
+### page.data['extract']
 
     <str> page extract in limited HTML
 
@@ -190,7 +190,7 @@ gandhi.extract: <str(3192)> <p><b>Mohandas Karamchand Gandhi</b> (<span><...
 Methods: _get_query()_
 
 
-### page.files
+### page.data['files']
 
     <list> list of files embedded in this page
 
@@ -213,7 +213,7 @@ gandhi.files: <list(53)>
 Methods: _get_query()_
 
 
-### page.html
+### page.data['html']
 
     <str> page content in full HTML
 
@@ -227,11 +227,11 @@ Example:
 Methods: _get_rest('/page/html')_
 
 
-### page.image
+### page.data['image']
 
     <list> representative image(s) for this page
 
-The _epitome_  ("single most appropriate") image data contained in each API response is stored in this attribute with a ``kind`` label. They are often all the same image file. These are NOT all the images/files contained in a page—that would be ``page.files``—, only the so-called [PageImage](https://www.mediawiki.org/wiki/Extension:PageImages) that aims to be a representative image for the page. See the [Images](https://github.com/siznax/wptools/wiki/Images) documentation for more details.
+The _epitome_  ("single most appropriate") image data contained in each API response is stored in this attribute with a ``kind`` label. They are often all the same image file. These are NOT all the images/files contained in a page—that would be ``page.data['files']``—, only the so-called [PageImage](https://www.mediawiki.org/wiki/Extension:PageImages) that aims to be a representative image for the page. See the [Images](https://github.com/siznax/wptools/wiki/Images) documentation for more details.
 
 Example:
 > ```python
@@ -254,7 +254,7 @@ Example:
 Methods: _get_imageinfo(), get_parse(), get_query(), get_rest(), get_wikidata()_
 
 
-### page.infobox
+### page.data['infobox']
 
     <dict> parsed infobox data
 
@@ -290,7 +290,7 @@ Example:
 Methods: _get_parse()_
 
 
-### page.label
+### page.data['label']
 
     <str> Wikidata label
 
@@ -304,7 +304,7 @@ gandhi.label: Mahatma Gandhi
 Methods: _get_query(), get_wikidata()_
 
 
-### page.lang
+### page.data['lang']
 
     <str> language code of this page
 
@@ -318,7 +318,7 @@ gandhi.lang: en
 Methods: _\_\_init\_\__
 
 
-### page.languages
+### page.data['languages']
 
     <list> languages available
 
@@ -341,7 +341,7 @@ gandhi.languages: <list(167)>
 Methods: _get_query()_
 
 
-### page.lead
+### page.data['lead']
 
     <str> lead section full HTML
 
@@ -355,7 +355,7 @@ gandhi.lead: <str(15770)> <span><p><b>Mohandas Karamchand Gandhi</b> (<sp...
 Methods: _get_rest('/page/mobile-sections-lead')_
 
 
-### page.length
+### page.data['length']
 
     <int> page length in bytes
 
@@ -369,7 +369,7 @@ gandhi.length: 264260
 Methods: _get_query()_
 
 
-### page.links
+### page.data['links']
 
     <list> list of interwiki links
 
@@ -393,7 +393,7 @@ Example:
 Methods: _get_parse()_
 
 
-### page.modified
+### page.data['modified']
 
     <dict> last modified dates
 
@@ -407,7 +407,7 @@ Example:
 
 Methods: _get_query(), get_rest(), get_wikidata()_
 
-### page.pageid
+### page.data['pageid']
 
     <int> Wikipedia database ID
 
@@ -421,7 +421,7 @@ gandhi.pageid: 19379
 Methods: _get_query(), get_parse()_
 
 
-### page.parsetree
+### page.data['parsetree']
 
     <str> page parsetree XML
 
@@ -435,7 +435,7 @@ gandhi.parsetree: <str(333213)> <root><template><title>Redirect</title><p...
 Methods: _get_parse()_
 
 
-### page.props
+### page.data['props']
 
     <dict> page wikidata properties
 
@@ -470,7 +470,7 @@ gandhi.random: Elfcon
 Methods: _get_query()_
 
 
-### page.title
+### page.data['title']
 
     <str> the page's normalized title
 
@@ -484,7 +484,7 @@ gandhi.title: Mahatma_Gandhi
 Methods: _get_parse(), get_query(), get_random(), get_rest(), get_wikidata()_
 
 
-### page.url
+### page.data['url']
 
     <str> canonical URL
 
@@ -498,7 +498,7 @@ gandhi.url: https://en.wikipedia.org/wiki/Mahatma_Gandhi
 Methods: _get_query(), get_rest()_
 
 
-### page.url_raw
+### page.data['url_raw']
 
     <str> raw wikitext URL
 
@@ -512,7 +512,7 @@ gandhi.url_raw: https://en.wikipedia.org/wiki/Mahatma_Gandhi?action=raw
 Methods: _get_query(), get_rest()_
 
 
-### page.views
+### page.data['views']
 
     <int> average daily page views for last 60 days
 
@@ -526,7 +526,7 @@ gand.views: 21479
 Methods: _get_query()_
 
 
-### page.watchers
+### page.data['watchers']
 
     <int> number of page watchers
 
@@ -540,7 +540,7 @@ gandhi.watchers: 1724
 Methods: _get_query()_
 
 
-### page.what
+### page.data['what']
 
     <str> wikidata classification
 
@@ -554,7 +554,7 @@ gandhi.what: human
 Methods: _get_wikidata()_
 
 
-### page.wikibase
+### page.data['wikibase']
 
     <str> wikibase item ID
 
@@ -568,11 +568,11 @@ gandhi.wikibase: Q1001
 Methods: _get_wikidata()_
 
 
-### page.wikidata
+### page.data['wikidata']
 
     <dict> the actual wikidata for a page
 
-This is the collection of wikidata that wptools has managed to gather for a page. Claim labels and properties that have claim values have been resolved into this attribute. As the Wikidata project matures, it will come closer to what we get with ``page.infobox``, but much better because it will have a standardized structure!
+This is the collection of wikidata that wptools has managed to gather for a page. Claim labels and properties that have claim values have been resolved into this attribute. As the Wikidata project matures, it will come closer to what we get with ``page.data['infobox']``, but much better because it will have a standardized structure!
 
 Example:
 > ```python
@@ -589,7 +589,7 @@ Example:
 Methods: _get_claims(), get_wikidata()_
 
 
-### page.wikidata_url
+### page.data['wikidata_url']
 
     <str> wikidata URL
 
@@ -603,7 +603,7 @@ gandhi.wikidata_url: https://www.wikidata.org/wiki/Q1001
 Methods: _get_parse(), get_query(), get_rest(), get_wikidata()_
 
 
-### page.wikitext
+### page.data['wikitext']
 
     <str> page wikitext
 
