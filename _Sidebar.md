@@ -4,6 +4,9 @@ Basics
 
 * [Install](Install)
 * [Usage](Usage)
+   * Pages
+   * Categories
+   * Sites
 * [Examples](Examples)
 * [Attributes](Attributes)
 * [Methods](Methods)
