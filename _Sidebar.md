@@ -1,7 +1,5 @@
 [wptools Wiki](Home)
 
-Basics
-
 * [Install](Install)
 * [Usage](Usage)
     * [Page object](Page-object)
@@ -20,7 +18,7 @@ Basics
 * [CLI](CLI)
 * [Contributing](https://github.com/siznax/wptools/blob/master/CONTRIBUTING.md)
 
-Details
+Knowledge base
 
 * [Categories](Categories)
 * [DBPedia](DBPedia)
