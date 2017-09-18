@@ -1,0 +1,1 @@
+The [Parsoid API](https://www.mediawiki.org/wiki/Parsoid/API) provides two-way conversion between wikitext and HTML in GET and POST mode, as well as a wikitext linter. It is used by Wikipedia sites to provide fast and stable article editing, and to help make [Wikipedia Books](https://en.wikipedia.org/wiki/Wikipedia:Books).
