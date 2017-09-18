@@ -159,6 +159,3 @@ The ``wptools`` user-agent_ will look like this:
     wptools/<version> (https://github.com/siznax/wptools) <libs>
 
 .. _user-agent: https://meta.wikimedia.org/wiki/User-Agent_policy
-
-
-
