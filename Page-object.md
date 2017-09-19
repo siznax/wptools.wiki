@@ -3,11 +3,11 @@
 Returns a wptools.page object
 
 - ``None``: `<NoneType>`
-- ``lang``: <str> MediaWiki [language code](https://github.com/siznax/wptools/wiki/Language-Codes) (default='en')
-- ``pageid``: <int> a MediaWiki Page ID
-- ``title``: <str> a MediaWiki article title
-- ``wiki``: <str> any MediaWiki site
-- ``wikibase``: <str> Wikidata item [entity ID](https://www.wikidata.org/wiki/Wikidata:Glossary#Entities.2C_items.2C_properties_and_queries)
+- ``lang``: `<str>` MediaWiki [language code](https://github.com/siznax/wptools/wiki/Language-Codes) (default='en')
+- ``pageid``: `<int>` a MediaWiki Page ID
+- ``title``: `<str>` a MediaWiki article title
+- ``wiki``: `<str>` any MediaWiki site
+- ``wikibase``: `<str>` Wikidata item [entity ID](https://www.wikidata.org/wiki/Wikidata:Glossary#Entities.2C_items.2C_properties_and_queries)
 
 
 The simplest way to begin is with a title:
