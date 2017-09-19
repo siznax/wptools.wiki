@@ -1,4 +1,5 @@
-## wptools.page()
+wptools.page()
+~~~~~~~~~~~~~~
 
 Returns a wptools.page object
 
