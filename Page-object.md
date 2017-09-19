@@ -2,7 +2,7 @@
 
 Returns a wptools.page object
 
-- ``None``: <NoneType>
+- ``None``: `<NoneType>`
 - ``lang``: <str> MediaWiki [language code](https://github.com/siznax/wptools/wiki/Language-Codes) (default='en')
 - ``pageid``: <int> a MediaWiki Page ID
 - ``title``: <str> a MediaWiki article title
