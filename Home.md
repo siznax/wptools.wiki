@@ -2,7 +2,7 @@
 [![travis](https://api.travis-ci.org/siznax/wptools.svg?branch=master)](https://travis-ci.org/siznax/wptools)
 [![coveralls](https://coveralls.io/repos/github/siznax/wptools/badge.svg?branch=master)](https://coveralls.io/github/siznax/wptools)
 
-### Welcome to the wptools wiki! 
+## Welcome to the wptools wiki! 
 
 If you are in a hurry, take a look at our fine [examples](https://github.com/siznax/wptools/wiki/Examples), and then browse the menu on the right for more details.
 
