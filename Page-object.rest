@@ -1,6 +1,6 @@
-A page can be initialized by:
+## wptools.page()
 
-**wptools.page()**
+Returns a wptools.page object
 
 - ``None``: <NoneType>
 - ``lang``: <str> MediaWiki `language code`_ (default='en')
