@@ -30,7 +30,7 @@ All entry points support setting ``proxy`` and ``timeout`` (in seconds):
 >>> page.get(proxy='http://example.com:80', timeout=5)
 ```
 
-You can skip requests using the ``skip`` attribute:
+You can skip [request actions](Request-actions) using ``skip``:
 
 ```python
 >>> wptools.page(skip=['claims', 'imageinfo'])
