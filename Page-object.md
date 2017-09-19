@@ -4,7 +4,7 @@ Returns a wptools.page object
 
 Optional positional args:
 
-- `[title]`: `<str>` a MediaWiki article title
+- `[title]`: `<str>` Mediawiki page title, file, category, etc.
 
 Optional keyword args:
 
