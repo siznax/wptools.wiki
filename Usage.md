@@ -33,7 +33,7 @@ All entry points support setting ``proxy`` and ``timeout`` (in seconds):
 You can skip requests using the ``skip`` attribute:
 
 ```python
->>> wptools.page(skip=['claims', 'imageinfo']
+>>> wptools.page(skip=['claims', 'imageinfo'])
 ```
 
 All [request actions](Request-actions) are cached:
