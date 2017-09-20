@@ -10,8 +10,6 @@ You can instantiate one of the following:
 * [Category object](Category-object) to get info about Mediawiki categories
 * [Site object](Site-object) to get Wikimedia site info
 
-The following apply to all wptools objects...
-
 Object data echoes automatically. You can turn that off with ``silent=True``:
 
 ```python
@@ -34,38 +32,4 @@ You can skip [request actions](Request-actions) using ``skip``:
 
 ```python
 >>> page = wptools.page(skip=['claims', 'imageinfo'])
-```
-
-All [request actions](Request-actions) are cached:
-
-```
-page.cache
-{
-  claims:       {query, response, info},
-  imageinfo:    {query, response, info},
-  parse:        {query, response, info},
-  query:        {query, response, info},
-  rest:         {query, response, info},
-  wikidata:     {query, response, info}
-}
-```
-```
-category.cache
-{
-  category:     {query, response, info},
-}
-```
-```
-site.cache
-{
-  siteinfo:     {query, response, info},
-  sitematrix:   {query, response, info},
-  sitevisitors: {query, response, info}
-}
-```
-
-The ``wptools`` [user-agent](https://meta.wikimedia.org/wiki/User-Agent_policy) will look like this:
-
-```
-wptools/<version> (https://github.com/siznax/wptools) <libs>
 ```
