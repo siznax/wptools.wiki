@@ -102,28 +102,9 @@ page.**get_wikidata**(self, show=True, proxy=None, timeout=0)
 > - wikidata: <dict> resolved Wikidata properties
 > - wikidata_url: <str> Wikidata URL
 
-page.**image**(self, token)
+page.**pageimage**(self, token)
 
 > returns first image info with kind containing token (e.g. 'thumb')
-
-page.**info**(self, action=None)
-
-> returns cached query info for given action,
-> or list of cached actions
-
-page.**query**(self, action=None)
-
-> returns cached query (without &format=json) for given action,
-> or list of cached actions
-
-page.**response**(self, action=None)
-
-> returns cached query response (as dict) for given action,
-> or list of cached actions
-
-page.**show**(self)
-
-> pretty-print instance attributes
 
 page.**update_wikiprops**(self, props)
 
