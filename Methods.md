@@ -30,7 +30,7 @@ show(self)
 
 ```python
 >>> cat.query('category')
->>> 'https://en.wikipedia.org/w/api.php?action=query&formatversion=2&list=categorymembers&cmlimit=500&cmtitle=Category%3AWikipedia_information_pages'
+'https://en.wikipedia.org/w/api.php?action=query&formatversion=2&list=categorymembers&cmlimit=500&cmtitle=Category%3AWikipedia_information_pages'
 ```
 
 ```python
