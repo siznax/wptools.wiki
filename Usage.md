@@ -48,12 +48,14 @@ page.cache
   rest:         {query, response, info},
   wikidata:     {query, response, info}
 }
-
+```
+```
 category.cache
 {
   category:     {query, response, info},
 }
-
+```
+```
 site.cache
 {
   siteinfo:     {query, response, info},
