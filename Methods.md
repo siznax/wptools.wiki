@@ -29,14 +29,8 @@ show(self)
 ```
 
 ```python
->>> cat.info('category')
-{'bytes': 323.0,
- 'content': 'application/json; charset=utf-8',
- 'kB/s': '1.1',
- 'seconds': '0.301',
- 'status': 200,
- 'url': 'https://en.wikipedia.org/w/api.php?action=query&list=categorymembers&cmlimit=500&cmpageid=12600913',
- 'user-agent': 'wptools/0.3 (https://github.com/siznax/wptools) PycURL/7.43.0 libcurl/7.54.0 SecureTransport zlib/1.2.8'}
+>>> cat.query('category')
+>>> 'https://en.wikipedia.org/w/api.php?action=query&formatversion=2&list=categorymembers&cmlimit=500&cmtitle=Category%3AWikipedia_information_pages'
 ```
 
 ```python
