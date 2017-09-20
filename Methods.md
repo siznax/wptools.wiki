@@ -2,7 +2,7 @@
 * [Category methods](Category-methods)
 * [Site methods](Site-methods)
 
-`WPTools` (core) which provides the following methods:
+`WPTools` (core) provides the following methods:
 
 ```
 info(self, action=None)
