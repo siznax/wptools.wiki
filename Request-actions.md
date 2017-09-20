@@ -1,4 +1,4 @@
-Getting data in wptools centers on request "actions". We make API requests to get data, and then we assign values from the data to select [data members](Data-captured). Most actions map to a ``get_{action}`` method that attempts to get as much information as possible through that API entry point.
+Getting data in wptools centers on request "actions". We make API requests to get data, and then we assign values from the data to select [data members](Data-captured). Most actions map to a ``get_{action}`` method.
 
 ### Page actions
 
