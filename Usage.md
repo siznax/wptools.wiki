@@ -24,7 +24,7 @@ Request details echo to _stderr_ with ``verbose=True``:
 >>> page = wptools.page(verbose=True)
 ```
 
-All entry points support setting ``proxy`` and ``timeout`` (in seconds):
+All [request actions](Request-actions) support setting ``proxy`` and ``timeout`` (in seconds):
 
 ```python
 >>> page.get(proxy='http://example.com:80', timeout=5)
