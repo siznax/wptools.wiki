@@ -1,12 +1,8 @@
-Get help on instance methods like this:
+Get help on page methods like this:
 
 ```python
 >>> help(wptools.page)
->>> help(wptools.page.get), etc.
 ```
-
-The methods below are available to the ``page`` object.
-
 page.**get**(self, show=True, proxy=None, timeout=0)
 
 > make all requests necessary to populate most the things.
