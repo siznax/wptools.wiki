@@ -27,5 +27,3 @@ Getting data in wptools centers on request "actions". We make API requests to ge
 | siteinfo   | get_info  | Mediawiki [API:Siteinfo](https://www.mediawiki.org/wiki/API:Siteinfo) and [Extension:PageViewInfo](https://www.mediawiki.org/wiki/Extension:PageViewInfo) for site info |
 | sitematrix | get_sites | Wikimedia Commons [Extension:SiteMatrix](https://www.mediawiki.org/wiki/Extension:SiteMatrix) for sitematrix |
 | siteviews  | get_info  | Mediawiki [Extension:PageViewInfo](https://www.mediawiki.org/wiki/Extension:PageViewInfo) for sitewide unique visitors |
-
-We cache the end-to-end query data (``request`` URL, HTTP response metadata or ``info``, and the full ``response``) in the ``cache`` attribute of each object. There is typically far more information in the cached response than what is exposed by listing page data with the core ``show()`` method.
