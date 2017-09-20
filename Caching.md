@@ -1,4 +1,4 @@
-All [request actions](Request-actions) are cached:
+All [request actions](Request-actions) are cached except `random`:
 
 ```
 page.cache
