@@ -8,7 +8,7 @@
 | parse     | get_parse     | MediaWiki:API [action=parse](https://en.wikipedia.org/w/api.php?action=help&modules=parse) request for parsetree/infobox data |
 | query     | get_query     | MediaWiki:API [action=query](https://en.wikipedia.org/w/api.php?action=help&modules=query) request for extracts, image files, etc. |
 | random    | get_random    | Mediawiki [API:Random](https://www.mediawiki.org/wiki/API:Random) for random page |
-| rest      | get_restbase  | RESTBase [/page/](https://en.wikipedia.org/api/rest_v1/) requests for page content |
+| restbase  | get_restbase  | RESTBase [/page/](https://en.wikipedia.org/api/rest_v1/) requests for page content |
 | wikidata  | get_wikidata  | Wikidata:API [action=wbgetentities](https://www.wikidata.org/w/api.php?action=help&modules=wbgetentities) for page wikidata |
 
 ### Category actions
