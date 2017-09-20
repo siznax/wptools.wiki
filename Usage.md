@@ -18,7 +18,7 @@ Object data echoes automatically. You can turn that off with ``silent=True``:
 >>> page = wptools.page(silent=True)
 ```
 
-Request details echo to _stderr_ with ``verbose=True``:
+HTTP request/response details echo to _stderr_ with ``verbose=True``:
 
 ```python
 >>> page = wptools.page(verbose=True)
