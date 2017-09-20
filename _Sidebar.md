@@ -14,6 +14,7 @@
     * [Page methods](Page-methods)
     * [Category methods](Category-methods)
     * Site methods
+* [Caching](Caching)
 * [Request actions](Request-actions)
 * [CLI](CLI)
 * [Contributing](https://github.com/siznax/wptools/blob/master/CONTRIBUTING.md)
