@@ -10,7 +10,7 @@
     * [Page data](page-data)
     * Category data
     * Site data
-* Methods
+* [Methods](Methods)
     * [Page methods](Page-methods)
     * [Category methods](Category-methods)
     * Site methods
