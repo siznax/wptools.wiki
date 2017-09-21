@@ -16,6 +16,7 @@ The `get_query()` method gets (light) HTML and (Markdown) text extracts.
 
 ```python
 >>> page = wptools.page('Ella Fitzgerald')
+
 >>> page.get_query()
 en.wikipedia.org (query) Ella Fitzgerald
 en.wikipedia.org (imageinfo) File:Ella Fitzgerald (Gottlieb 02871...
@@ -30,7 +31,6 @@ Ella Fitzgerald (en) data
 Compare to [RESTBase](RESTBase) extracts:
 
 ```python
->>> page = wptools.page('Ella Fitzgerald')
 >>> page.get_restbase('summary')
 en.wikipedia.org (restbase) /page/summary/Ella Fitzgerald
 Ella Fitzgerald (en) data
