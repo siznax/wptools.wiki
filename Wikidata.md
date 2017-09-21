@@ -130,11 +130,11 @@ Our `get_wikidata()` query returned many properties which we did not resolve:
 
 That is expected because we do not listen for all possible properties, as mentioned above.
 
-You can listen for additional Wikidata properties by extending `_WIKIPROPS`:
+You can listen for additional Wikidata properties by extending `wptools.wikidata.LABELS`:
 
 ```python
->>> art = wptools.page('Art Blakey', props={'P19': 'birthplace'})
-
+>>> art = wptools.page('Art Blakey')
+>>> art.update_labels({'P19': 'birthplace'})
 >>> art.get_wikidata()
 www.wikidata.org (wikidata) Art_Blakey
 www.wikidata.org (claims) Q8341|Q30|Q5|Q1342|Q9048913
