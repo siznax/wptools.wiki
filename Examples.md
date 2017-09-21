@@ -89,7 +89,7 @@ Buddha (en) data
 
 ## Get Infobox data
 
-Getting data from [Infoboxes](https://en.wikipedia.org/wiki/Template:Infobox) may be unavoidable, but getting [Wikidata](https://www.wikidata.org/wiki/Wikidata:Data_access) (via `page.get_wikidata()`) is preferred. Wikidata is [structured](https://www.wikidata.org/wiki/Wikidata:Introduction) but sometimes data poor, while Infoboxen are unstructured and frequently data rich. Please consider [updating](https://www.wikidata.org/wiki/Wikidata:Contribute) Wikidata if the information you want is only available in a MediaWiki instance so that others may benefit from open [linked data](https://en.wikipedia.org/wiki/Linked_data).
+Getting data from [Infoboxes](https://en.wikipedia.org/wiki/Template:Infobox) may be unavoidable, but getting [Wikidata](https://www.wikidata.org/wiki/Wikidata:Data_access) (via `get_wikidata()`) is preferred. Wikidata is [structured](https://www.wikidata.org/wiki/Wikidata:Introduction) but sometimes data poor, while Infoboxen are unstructured and frequently data rich. Please consider [updating](https://www.wikidata.org/wiki/Wikidata:Contribute) Wikidata if the information you want is only available in a MediaWiki instance so that others may benefit from open [linked data](https://en.wikipedia.org/wiki/Linked_data).
 
 ```python
 >>> page = wptools.page('Fela Kuti')
