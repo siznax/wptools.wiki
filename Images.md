@@ -4,13 +4,13 @@ All images are stored in the `images` attribute:
 
 ```python
 images = [
-  {'kind': 'parse-image', <imageinfo>},      # infobox['image']
-  {'kind': 'parse-cover', <imageinfo>},      # infobox['Cover']
-  {'kind': 'query-pageimage', <imageinfo>},  # query['page'][i]['pageimage']
-  {'kind': 'query-thumbnail', <imageinfo>},  # query['page'][i]['thumbnail']
-  {'kind': 'rest-image', <imageinfo>},       # rest['image']
-  {'kind': 'rest-thumb', <imageinfo>},       # rest['thumb']
-  {'kind': 'wikidata-image', <imageinfo>},   # wikidata['image']
+  {'kind': 'parse-image',     <imageinfo>},  # get_parse()
+  {'kind': 'parse-cover',     <imageinfo>},  # get_parse()
+  {'kind': 'query-pageimage', <imageinfo>},  # get_query()
+  {'kind': 'query-thumbnail', <imageinfo>},  # get_query()
+  {'kind': 'restbase-image',  <imageinfo>},  # get_restbase('/page/summary/{title}')
+  {'kind': 'restbase-thumb',  <imageinfo>},  # get_restbase('/page/summary/{title}')
+  {'kind': 'wikidata-image',  <imageinfo>},  # get_wikidata()
 ]
 ```
 
