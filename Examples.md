@@ -44,7 +44,7 @@ Ella Fitzgerald (en) data
 
 ## Get a representative image
 
-A representative image for a page can come from the ``pageimage`` or ``thumbnail`` (via ``get_query()``), from an [Infobox](https://en.wikipedia.org/wiki/Template:Infobox) (via ``get_parse()``), from Wikidata [Property:P18](https://www.wikidata.org/wiki/Property:P18) (via ``get_wikidata()``), or from the [RESTBase](https://www.mediawiki.org/wiki/RESTBase) ``image``, ``originalimage`` or ``thumbnail`` (via ``get_rest()``). See the [Images](Images) wiki page for details.
+A representative image for a page can come from the Wikimedia:API, from an [Infobox](https://en.wikipedia.org/wiki/Template:Infobox), from Wikidata [Property:P18](https://www.wikidata.org/wiki/Property:P18), or from the [RESTBase](https://www.mediawiki.org/wiki/RESTBase). See the [Images](Images) wiki page for details.
 
 ```python
 >>> page = wptools.page('Frida Kahlo')
