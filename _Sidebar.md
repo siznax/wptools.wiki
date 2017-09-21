@@ -2,9 +2,6 @@
 
 * [Install](Install)
 * [Usage](Usage)
-    * [Page object](Page-object)
-    * Category object
-    * Site object
 * [Examples](Examples)
 * Data captured
     * [Page data](page-data)
