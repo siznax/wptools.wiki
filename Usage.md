@@ -10,6 +10,9 @@ You can instantiate one of the following:
 * [Category object](Category-object) to get info about Mediawiki categories
 * [Site object](Site-object) to get Wikimedia site info
 
+
+The optional flags and arguments below work for `page`, `category`, and `site` objects.
+
 Object data echoes automatically. You can turn that off with ``silent=True``:
 
 ```python
