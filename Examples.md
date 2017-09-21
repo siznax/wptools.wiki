@@ -12,7 +12,7 @@ Here are some examples of how wptools is being used.
 
 ## Get an article extract
 
-The `get_query()` method gets HTML and text extracts. This is a *light HTML* version of the `lead section`_ without any infoboxes. Nice!
+The `get_query()` method gets (light) HTML and (Markdown) text extracts.
 
 ```python
 >>> page = wptools.page('Ella Fitzgerald')
@@ -27,7 +27,7 @@ Ella Fitzgerald (en) data
 }
 ```
 
-Compare to [RESTBase](RESTBase) result:
+Compare to [RESTBase](RESTBase) extracts:
 
 ```python
 >>> page = wptools.page('Ella Fitzgerald')
