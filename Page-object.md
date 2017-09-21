@@ -95,3 +95,27 @@ Malala_Yousafzai (en)
   wiki: en.wikiquote.org
 }
 ```
+
+Object data echoes automatically. You can turn that off with ``silent=True``:
+
+```python
+>>> page = wptools.page(silent=True)
+```
+
+HTTP request/response details echo to _stderr_ with ``verbose=True``:
+
+```python
+>>> page = wptools.page(verbose=True)
+```
+
+All [request actions](Request-actions) support setting ``proxy`` and ``timeout`` (in seconds):
+
+```python
+>>> page.get(proxy='http://example.com:80', timeout=5)
+```
+
+You can skip [request actions](Request-actions) using ``skip``:
+
+```python
+>>> page = wptools.page(skip=['claims', 'imageinfo'])
+```
