@@ -3,109 +3,217 @@ Get help on page methods like this:
 ```python
 >>> help(wptools.page)
 ```
-page.**get**(self, show=True, proxy=None, timeout=0)
+```
+get(self, show=True, proxy=None, timeout=0)
+    Make Mediawiki, RESTBase, and Wikidata requests for page data
+    some sequence of:
+    - get_parse()
+    - get_query()
+    - get_restbase()
+    - get_wikidata()
 
-> make all requests necessary to populate most the things.
-> some sequence of:
-> 
-> - get_query()
-> - get_parse()
-> - get_wikidata()
+get_imageinfo(self, show=True, proxy=None, timeout=0)
+    GET MediaWiki request for API:Imageinfo
 
-page.**get_claims**(self, show=True, proxy=None, timeout=0)
+    https://www.mediawiki.org/wiki/API:Imageinfo
 
-> Wikidata:API [action=wbgetentities](https://www.wikidata.org/w/api.php?action=help&modules=wbgetentities) for labels of claims
-> 
-> - e.g. {'Q298': 'country'} resolves to {'country': 'Chile'}
-> - use get_wikidata() to populate claims
+    Required {data}:
+    - image: <list> member (<dict>) with 'file' and not 'url'
 
-page.**get_imageinfo**(self, show=True, proxy=None, timeout=0)
+    Optional arguments:
+    - [show]: <bool> echo page data if true
+    - [proxy]: <str> use this HTTP proxy
+    - [timeout]: <int> timeout in seconds (0=wait forever)
 
-> MediaWiki request for [API:Imageinfo](https://www.mediawiki.org/wiki/API:Imageinfo)
-> 
-> - images: <dict> updates image URLs, sizes, etc.
+    Data captured:
+    - image: <list> member (<dict>) image URLs, sizes, etc.
 
-page.**get_parse**(self, show=True, proxy=None, timeout=0)
+get_more(self, show=True, proxy=None, timeout=0)
+    Calls get_querymore() Is for convenience. You like.
 
-> MediaWiki:API [action=parse](https://en.wikipedia.org/w/api.php?action=help&modules=parse) request for:
-> 
-> - images: <dict> {parse-image, parse-cover}
-> - infobox: <dict> Infobox_ data as python dictionary
-> - links: <list> interwiki links ([iwlinks](https://www.mediawiki.org/wiki/API:Iwlinks))
-> - pageid: <int> MediaWiki database ID
-> - parsetree: <str> [XML parse tree](https://www.mediawiki.org/wiki/User:Kephir/XML_parse_tree)
-> - wikibase: <str> Wikidata [entity ID](https://www.wikidata.org/wiki/Wikidata:Glossary#Entities.2C_items.2C_properties_and_queries) or wikidata URL
-> - wikitext: <str> raw wikitext URL
+get_parse(self, show=True, proxy=None, timeout=0)
+    GET MediaWiki:API action=parse request
 
-page.**get_query**(self, show=True, proxy=None, timeout=0)
+    https://en.wikipedia.org/w/api.php?action=help&modules=parse
 
-> MediaWiki:API [action=query](https://en.wikipedia.org/w/api.php?action=help&modules=query) request for:
-> 
-> - description: <str> Wikidata description (via pageterms)
-> - extext: <str> plain text ([Markdown](https://en.wikipedia.org/wiki/Markdown)) extract
-> - extract: <str> HTML extract via [Extension:TextExtract](https://www.mediawiki.org/wiki/Extension:TextExtracts)
-> - images: <dict> {query-pageimage, query-thumbnail}
-> - label: <str> Wikidata label (via pageterms)
-> - modified (page): <str> ISO8601 date and time
-> - pageid: <int> MediaWiki database ID
-> - random: <str> a random article title with every request!
-> - url: <str> the canonical wiki URL
-> - url_raw: <str> ostensible raw wikitext URL
+    Required {params}: title OR pageid
+    - title: <str> article title
+    - pageid: <int> Wikipedia database ID
 
-page.**get_random**(self, show=True, proxy=None, timeout=0)
+    Optional arguments:
+    - [show]: <bool> echo page data if true
+    - [proxy]: <str> use this HTTP proxy
+    - [timeout]: <int> timeout in seconds (0=wait forever)
 
-> MediaWiki:API `action=query`_ request for:
-> 
-> - pageid: <int> MediaWiki database ID
-> - title: <str> article title
+    Data captured:
+    - image: <dict> {parse-image, parse-cover}
+    - infobox: <dict> Infobox data as python dictionary
+    - links: <list> interwiki links (iwlinks)
+    - pageid: <int> Wikipedia database ID
+    - parsetree: <str> XML parse tree
+    - wikibase: <str> Wikidata entity ID or wikidata URL
+    - wikitext: <str> raw wikitext URL
 
-page.**get_rest**(self, endpoint=None, show=True, proxy=None, timeout=0)
+get_query(self, show=True, proxy=None, timeout=0)
+    GET MediaWiki:API action=query selected data
 
-> [RESTBase](https://www.mediawiki.org/wiki/RESTBase) /page endpoints needing only {title}    
-> for example:    
-> - /page/html    
-> - /page/summary    
-> - /page/mobile-sections-lead    
-> 
-> Arguments:
-> - endpoint: the RESTBase entry point
-> 
-> Without arguments, lists RESTBase /page/ entry points
-> 
-> Attributes affected:
-> - exhtml: <str> "extract_html" from /page/summary
-> - exrest: <str> "extract" from /page/summary
-> - html: <str> from /page/html
-> - images: <dict> {rest-image, rest-thumb}
-> - lead: <str> section[0] from /page/mobile-sections-lead
-> - modified (page): <str> ISO8601 date and time
-> - title: <str> the article title
-> - url: <str> the canonical wiki URL
-> - url_raw: <str> probable raw wikitext URL
-> - wikibase: <str> Wikidata item ID
-> - wikidata_url: <str> Wikidata URL
-> 
-> See https://en.wikipedia.org/api/rest_v1/
+    https://en.wikipedia.org/w/api.php?action=help&modules=query
 
-page.**get_wikidata**(self, show=True, proxy=None, timeout=0)
+    Required {params}: title OR pageid
+    - title: <str> article title
+    - pageid: <int> Wikipedia database ID
 
-> Wikidata:API [action=wbgetentities](https://www.wikidata.org/w/api.php?action=help&modules=wbgetentities) request for:
-> 
-> - claims: <dict> Wikidata claims (to be resolved)
-> - description: <str> Wikidata description
-> - images: <dict> {wikidata-image} Wikidata [Property:P18](https://www.wikidata.org/wiki/Property:P18)
-> - label: <str> Wikidata label
-> - modified (wikidata): <str> ISO8601 date and time
-> - props: <dict> Wikidata properties
-> - what: <str> Wikidata [Property:P31](https://www.wikidata.org/wiki/Property:P31) "instance of"
-> - wikibase: <str> Wikidata item ID
-> - wikidata: <dict> resolved Wikidata properties
-> - wikidata_url: <str> Wikidata URL
+    Optional arguments:
+    - [show]: <bool> echo page data if true
+    - [proxy]: <str> use this HTTP proxy
+    - [timeout]: <int> timeout in seconds (0=wait forever)
 
-page.**pageimage**(self, token)
+    Data captured:
+    - description: <str> Wikidata description (via pageterms)
+    - extext: <str> plain text (Markdown) extract
+    - extract: <str> HTML extract from Extension:TextExtract
+    - image: <dict> {query-pageimage, query-thumbnail}
+    - label: <str> Wikidata label (via pageterms)
+    - modified (page): <str> ISO8601 date and time
+    - pageid: <int> Wikipedia database ID
+    - random: <str> a random article title with every request!
+    - url: <str> the canonical wiki URL
+    - url_raw: <str> ostensible raw wikitext URL
+    - watchers: <int> number of people watching this page
 
-> returns first image info with kind containing token (e.g. 'thumb')
+get_querymore(self, show=True, proxy=None, timeout=0)
+    GET MediaWiki:API action=query for MORE data
+    A much more expensive (slower!) query for popular pages
 
-page.**update_wikiprops**(self, props)
+    https://en.wikipedia.org/w/api.php?action=help&modules=query
 
->updates WIKIPROPS dict with props <dict>
+    Required {params}: title OR pageid
+    - title: <str> article title
+    - pageid: <int> Wikipedia database ID
+
+    Optional arguments:
+    - [show]: <bool> echo page data if true
+    - [proxy]: <str> use this HTTP proxy
+    - [timeout]: <int> timeout in seconds (0=wait forever)
+
+    Data captured:
+    - categories: <list> list of categories used on the page
+    - contributors: <int> total number of contributors
+    - files: <list> list of files contained in the page
+    - languages: <int> number of wiki languages having this page
+    - views: <int> average daily page views over past 60 days
+
+get_random(self, show=True, proxy=None, timeout=0)
+    GET MediaWiki:API (action=query) list=random
+
+    https://www.mediawiki.org/wiki/API:Random
+
+    Required {params}: None
+
+    Optional arguments:
+    - [show]: <bool> echo page data if true
+    - [proxy]: <str> use this HTTP proxy
+    - [timeout]: <int> timeout in seconds (0=wait forever)
+
+    Data captured:
+    - pageid: <int> Wikipedia database ID
+    - title: <str> article title
+
+pageimage(self, token=None)
+    returns first pageimage info with kind containing token
+    or list of pageimage kinds
+```
+
+Methods inherited from `wptools.restbase`:
+
+
+get_restbase(self, endpoint=None, show=True, proxy=None, timeout=0)
+    GET RESTBase /page/ endpoints needing only {title}
+
+    https://en.wikipedia.org/api/rest_v1/
+
+    for example:
+        /page/html/{title}
+        /page/summary/{title}
+        /page/mobile-sections-lead/{title}
+
+    Required {params}: None
+    Without arguments, lists RESTBase /page/ entry points
+
+    Optional {params}:
+    - [title]: <str> Mediawiki page title, file, category, etc.
+    - [endpoint]: the RESTBase entry point (default=/page/)
+    - [lang]: <str> Mediawiki language code (default=en)
+
+    Optional arguments:
+    - [endpoint]: the RESTBase entry point (default=/page/)
+    - [show]: <bool> echo page data if true
+    - [proxy]: <str> use this HTTP proxy
+    - [timeout]: <int> timeout in seconds (0=wait forever)
+
+    Data captured:
+    - exhtml: <str> "extract_html" from /page/summary
+    - exrest: <str> "extract" from /page/summary
+    - html: <str> from /page/html
+    - image: <dict> {rest-image, rest-thumb}
+    - lead: <str> section[0] from /page/mobile-sections-lead
+    - modified (page): <str> ISO8601 date and time
+    - title: <str> the article title
+    - url: <str> the canonical wiki URL
+    - url_raw: <str> probable raw wikitext URL
+    - wikibase: <str> Wikidata item ID
+    - wikidata_url: <str> Wikidata URL
+```
+
+Methods inherited from `wptools.wikidata`:
+
+```
+get_claims(self, show=True, proxy=None, timeout=0)
+    GET Wikidata:API (action=wbgetentities) claims labels
+
+    https://www.wikidata.org/w/api.php?action=help&modules=wbgetentities
+
+    Required {data}: claims
+    e.g. claims: {'Q298': 'country'}
+
+    Data captured:
+    e.g. wikidata: {'country': 'Chile'}
+
+    Use wikidata.get_wikidata() to populate data['claims']
+
+get_wikidata(self, show=True, proxy=None, timeout=0)
+    GET Wikidata:API (action=wbgetentities) wikidata
+
+    https://www.wikidata.org/w/api.php?action=help&modules=wbgetentities
+
+    Required {params}: title OR wikibase
+    - title: <str> Mediawiki page title, file, category, etc.
+    - wikibase: <str> Wikidata item ID
+
+    Optional {params}:
+    - [lang]: <str> Mediawiki language code (default='en')
+    - [variant]: <str> Mediawiki language variant
+
+    Optional arguments:
+    - [show]: <bool> echo page data if true
+    - [proxy]: <str> use this HTTP proxy
+    - [timeout]: <int> timeout in seconds (0=wait forever)
+
+    Data captured:
+    - aliases: <list> list of "also known as"
+    - claims: <dict> Wikidata claims (see get_claims())
+    - description: <str> Wikidata description
+    - image: <dict> {wikidata-image} Wikidata Property:P18
+    - label: <str> Wikidata label
+    - modified (wikidata): <str> ISO8601 date and time
+    - pageid: <int> Wikipedia database ID
+    - properties: <dict> Wikidata properties
+    - title: <str> article title
+    - what: <str> Wikidata Property:P31 "instance of"
+    - wikibase: <str> Wikidata item ID
+    - wikidata: <dict> resolved Wikidata properties
+    - wikidata_url: <str> Wikidata URL
+
+update_labels(self, labels)
+    Update wikidata property labels to capture
+```
