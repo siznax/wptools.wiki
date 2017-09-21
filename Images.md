@@ -17,16 +17,16 @@ images = [
 Image info is supplied by `get_imageinfo()` automatically:
 
 ```python
->>> p = wptools.page().get_parse()
+>>> page = wptools.page().get_parse()
 en.wikipedia.org (parse) Let_It_Be
 en.wikipedia.org (imageinfo) File:LetItBe.jpg
 ...
 ```
 
-and can be queried with the `image(~kind)` method:
+and can be queried with the `pageimage(~kind)` method:
 
 ```python
->>> p.image('cover')['url']
+>>> page.pageimage('cover')['url']
 u'https://upload.wikimedia.org/wikipedia/en/2/25/LetItBe.jpg'
 ```
 
