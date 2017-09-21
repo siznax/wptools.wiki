@@ -126,7 +126,7 @@ pageimage(self, token=None)
 
 Methods inherited from `wptools.restbase`:
 
-
+```
 get_restbase(self, endpoint=None, show=True, proxy=None, timeout=0)
     GET RESTBase /page/ endpoints needing only {title}
 
