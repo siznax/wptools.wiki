@@ -30,7 +30,7 @@ Art_Blakey (en)
 Here are the properties and values we found for [Art Blakey](https://www.wikidata.org/w/api.php?action=wbgetentities&formatversion=2&ids=&languages=en&props=info|claims|descriptions|labels|sitelinks&redirects=yes&sites=enwiki&titles=Art_Blakey) with `get_wikidata()`:
 
 ```python
->>> art.props
+>>> art.data['properties']
 {u'P136': [u'Q8341'],
  u'P18': [u'Art Blakey08.JPG'],
  u'P27': [u'Q30'],
@@ -45,7 +45,7 @@ Here are the properties and values we found for [Art Blakey](https://www.wikidat
 And here are the properties and labels we listened for:
 
 ```python
->>> sorted([{x:art._WIKIPROPS[x]} for x in art._WIKIPROPS if x in art.props])
+>>> sorted([{x:art.LABELS[x]} for x in art.LABELS if x in art.data['properties']])
 [{'P136': 'genre'},
  {'P18': 'image'},
  {'P27': 'citizenship'},
@@ -63,10 +63,10 @@ Some property values are useful right away:
 P856: website = http://www.artblakey.com
 ```
 
-So that gets put in `wikidata` with the meaningful label we defined in `_WIKIPROPS`:
+So that gets put in `wikidata` with the meaningful label we defined in `wptools.wikidata.LABELS`:
 
 ```python
->>> art.wikidata['website']
+>>> art.data['wikidata']['website']
 u'http://www.artblakey.com'
 ```
 
@@ -77,6 +77,7 @@ P136: genre = Q8341
 ```
 
 Property values that start with "Q" get put into `claims`:
+
 ```python
 >>> art.claims
 {u'Q30': 'citizenship',
@@ -93,10 +94,10 @@ When we get unresolved claims, the tool will call `get_claims()` (from above):
 www.wikidata.org (claims) Q8341|Q30|Q5|Q9048913
 ```
 
-You can find the [claims query](https://www.wikidata.org/w/api.php?action=wbgetentities&formatversion=2&ids=Q8341|Q30|Q5|Q9048913&languages=en&props=labels&redirects=yes&sites=&titles=) in the `cache` attribute:
+You can find the [claims query](https://www.wikidata.org/w/api.php?action=wbgetentities&formatversion=2&ids=Q8341|Q30|Q5|Q9048913&languages=en&props=labels&redirects=yes&sites=&titles=) in the cache
 
 ```python
->>> art.cache['claims']['query']
+>>> art.query('claims')
 u'https://www.wikidata.org/w/api.php?action=wbgetentities&formatversion=2&ids=Q8341|Q30|Q5|Q9048913&languages=en&props=labels&redirects=yes&sites=&titles='
 ```
 
@@ -105,7 +106,7 @@ We reuse the `action=wbgetentities` query with no title, and "Q values" or items
 We then update the `wikidata` attribute with the fully determined value for each claim:
 
 ```python
->>> art.wikidata
+>>> art.data['wikidata']
 {'IMDB': u'nm0086845',
  'birth': u'+1919-10-11T00:00:00Z',
  'category': None,
@@ -120,7 +121,7 @@ We then update the `wikidata` attribute with the fully determined value for each
 Our `get_wikidata()` query returned many properties which we did not resolve:
 
 ```python
->>> len(art.wikidata)
+>>> len(art.data['wikidata'])
 9
 
 >>> j = json.loads(art.cache['wikidata']['response'])
@@ -133,8 +134,10 @@ That is expected because we do not listen for all possible properties, as mentio
 You can listen for additional Wikidata properties by extending `wptools.wikidata.LABELS`:
 
 ```python
->>> art = wptools.page('Art Blakey')
+>>> art = wptools.page('Art Blakey')  # flush cache
+
 >>> art.update_labels({'P19': 'birthplace'})
+
 >>> art.get_wikidata()
 www.wikidata.org (wikidata) Art_Blakey
 www.wikidata.org (claims) Q8341|Q30|Q5|Q1342|Q9048913
@@ -154,6 +157,7 @@ u'Pittsburgh'
 
 Now we know that Art Blakey's birthplace ("Pittsburgh") is Wikidata item [Q1342](https://www.wikidata.org/wiki/Q1342), but we only needed to ask for property [P19](https://www.wikidata.org/wiki/Property:P19) ("place of birth") and we assigned 
 that property a convenient label, `birthplace`.
+
 
 Further reading
 ---------------
