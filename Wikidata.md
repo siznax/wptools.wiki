@@ -6,23 +6,23 @@ Let's look at an example:
 
 ```python
 >>> art = wptools.page('Art Blakey').get_wikidata()
-www.wikidata.org (wikidata) Art_Blakey
-www.wikidata.org (claims) Q8341|Q30|Q5|Q9048913
+www.wikidata.org (wikidata) Art Blakey
+www.wikidata.org (claims) Q6581097|Q8341|Q30|Q5|Q9048913
 en.wikipedia.org (imageinfo) File:Art Blakey08.JPG
-Art_Blakey (en)
+Art Blakey (en) data
 {
-  cache: <dict(3)> {claims, imageinfo, wikidata}
-  claims: <dict(4)> {Q30, Q5, Q8341, Q9048913}
+  aliases: <list(2)> Abdullah Ibn Buhaina, Arthur Blakey
+  claims: <dict(5)> Q6581097, Q8341, Q30, Q5, Q9048913
   description: American jazz drummer and bandleader
-  images: <list(1)>
+  image: <list(1)> {'kind': 'wikidata-image', u'descriptionshortur...
   label: Art Blakey
-  lang: en
-  modified: <dict(1)> {wikidata}
-  props: <dict(9)> {P136, P18, P27, P31, P345, P569, P570, P856, P91...
+  modified: <dict(1)> wikidata
+  pageid: 299895
+  properties: <dict(10)> P136, P345, P910, P27, P21, P856, P569, P...
   title: Art_Blakey
   what: human
   wikibase: Q311715
-  wikidata: <dict(9)> {IMDB, birth, category, citizenship, death, ge...
+  wikidata: <dict(10)> website, category, death, citizenship, gend...
   wikidata_url: https://www.wikidata.org/wiki/Q311715
 }
 ```
