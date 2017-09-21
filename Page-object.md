@@ -6,7 +6,7 @@ Optional positional args:
 
 - `[title]`: `<str>` Mediawiki page title, file, category, etc.
 
-Optional keyword args:
+Optional keyword {params}:
 
 - `[endpoint]`: `<str>` RESTBase entry point (default=summary)
 - `[lang]`: `<str>` MediaWiki [language code](https://github.com/siznax/wptools/wiki/Language-Codes) (default='en')
