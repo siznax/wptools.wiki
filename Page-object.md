@@ -20,9 +20,6 @@ Optional keyword {flags}:
 - `[skip]`: `<list>` skip actions in this list
 - `[verbose]`: `<bool>` verbose output to stderr if True
 
-
-### Examples
-
 The simplest way to begin is with a title:
 
 ```python
