@@ -21,7 +21,7 @@ show(self)
     Pretty-print instance data
 ```
 
-### Examples
+Inherited method examples:
 
 ```python
 >>> page.info()
