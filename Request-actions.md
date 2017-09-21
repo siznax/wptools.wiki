@@ -21,6 +21,7 @@ page.cache
   imageinfo:    {query, response, info},
   parse:        {query, response, info},
   query:        {query, response, info},
+  querymore:    {query, response, info},
   rest:         {query, response, info},
   wikidata:     {query, response, info}
 }
