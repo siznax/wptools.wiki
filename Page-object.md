@@ -15,6 +15,12 @@ Optional keyword args:
 - `[wiki]`: `<str>` any MediaWiki site
 - `[wikibase]`: `<str>` Wikidata item [entity ID](https://www.wikidata.org/wiki/Wikidata:Glossary#Entities.2C_items.2C_properties_and_queries)
 
+Optional keyword {flags}:
+- `[silent]`: `<bool>` do not echo page data if True
+- `[skip]`: `<list>` skip actions in this list
+- `[verbose]`: `<bool>` verbose output to stderr if True
+
+
 ### Examples
 
 The simplest way to begin is with a title:
