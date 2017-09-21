@@ -1,3 +1,0 @@
-```python
->>> help(wptools.category)
-```
