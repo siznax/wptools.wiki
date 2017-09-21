@@ -1,5 +1,3 @@
-Get help on page methods like this:
-
 ```python
 >>> help(wptools.page)
 ```
