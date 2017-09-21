@@ -2,12 +2,12 @@ Here are some examples of how wptools is being used.
 
 * [Get an article extract](#get-an-article-extract)
 * [Get a representative image](#get-a-representative-image)
-* [Get page HTML](get-page-HTML)
-* [Get Infobox data](get-infobox-data)
-* [Get cover images](get-cover-images)
-* [Get Wikidata](get-wikidata)
-* [Extend Wikidata claims](extend-wikidata-claims)
-* [Get all the page info](get-all-the-page-info)
+* [Get page HTML](#get-page-HTML)
+* [Get Infobox data](#get-infobox-data)
+* [Get cover images](#get-cover-images)
+* [Get Wikidata](#get-wikidata)
+* [Extend Wikidata claims](#extend-wikidata-claims)
+* [Get all the page info](#get-all-the-page-info)
 
 
 ## Get an article extract
