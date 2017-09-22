@@ -8,6 +8,9 @@ Here are some examples of how wptools is being used.
 * [Get Wikidata](#get-wikidata)
 * [Extend Wikidata claims](#extend-wikidata-claims)
 * [Get all the page info](#get-all-the-page-info)
+* Get category members
+* Get site info
+* List most popular articles
 
 
 ## Get an article extract
