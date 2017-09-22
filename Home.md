@@ -2,7 +2,7 @@
 [![travis](https://api.travis-ci.org/siznax/wptools.svg?branch=master)](https://travis-ci.org/siznax/wptools)
 [![coveralls](https://coveralls.io/repos/github/siznax/wptools/badge.svg?branch=master)](https://coveralls.io/github/siznax/wptools)
 
-# Welcome to the wptools wiki 😁
+# Welcome to the wptools wiki
 
 If you are in a hurry, take a look at our fine [examples](https://github.com/siznax/wptools/wiki/Examples), or the menu on the right to dive in.
 
@@ -10,9 +10,9 @@ Wptools makes [read-only](https://www.mediawiki.org/wiki/API:Query) access to th
 
 This project was built to help us understand how to easily and reliably get all kinds of information out of Wikipedia and make sense of the overwhelming scale of what is becoming [the world's de facto encyclopedia](https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_records)—from a representative page image, to Infobox data, article summaries, and common Wikidata info. While [Wikipedia dumps](https://dumps.wikimedia.org/), and [DBPedia](https://en.wikipedia.org/wiki/DBpedia) provide scalable paths to extracting large data sets from Wikimedia projects, wptools aims to provide a mechanism for exploring a small number of pages, categories, or sites based on your personal interests, or to help you get familiar with Wikimedia data. We hope you find it helpful and will consider [contributing](https://github.com/siznax/wptools/blob/master/CONTRIBUTING.md).
 
-Happy Hacking!
+Happy Hacking! 😁
 
-@siznax 👹
+@siznax
 
 P.S. This project is listed in: 
 
