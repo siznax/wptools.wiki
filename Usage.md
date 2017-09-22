@@ -4,9 +4,9 @@ Simply import wptools to get started.
 >>> import wptools
 ```
 
-* [page usage](page-usage)
-* [category usage](category-usage)
-* [site usage](site-usage)
+* [page usage](#page-usage)
+* [category usage](#category-usage)
+* [site usage](#site-usage)
 
 ## page usage
 
