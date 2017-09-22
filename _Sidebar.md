@@ -4,9 +4,7 @@
 * [Usage](Usage)
 * [Examples](Examples)
 * [Request actions](Request-actions)
-* [Page data](page-data)
-* Category data
-* Site data
+* [Data captured](Data-captured)
 * [CLI](CLI)
 * [Contributing](https://github.com/siznax/wptools/blob/master/CONTRIBUTING.md)
 
