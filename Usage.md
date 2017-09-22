@@ -13,10 +13,10 @@ Simply import wptools to get started.
 Use `wptools.page()` to get a page object.
 
 ```python
->>> jill = wptools.page('Jill Lepore')
+>>> flannery = wptools.page("Flannery O'Connor")
 ```
 
-Leaving off arguments invokes a [random lookup](https://www.mediawiki.org/wiki/API:Random) in English:
+Leaving off the title invokes a [random lookup](https://www.mediawiki.org/wiki/API:Random) in English:
 
 ```python
 >>> page = wptools.page()
@@ -25,17 +25,6 @@ Sylvia_Rivera (en) data
 {
   pageid: 3296309
   title: Sylvia_Rivera
-}
-```
-
-The simplest way to begin is with a title:
-
-```python
->>> flannery = wptools.page("Flannery O'Connor")
-Flannery_O'Connor (en) data
-{
-  lang: en
-  title: Flannery_O'Connor
 }
 ```
 
@@ -53,11 +42,10 @@ The default [language](https://github.com/siznax/wptools/wiki/Language-Codes) is
 If you specify only *lang*, you get a random article in that language:
 
 ```python
->>> tubman = wptools.page(lang='zh')
+>>> page = wptools.page(lang='zh')
 zh.wikipedia.org (random) 🍰
 哈莉特·塔布曼 (zh) data
 {
-  lang: zh
   pageid: 211070
   title: 哈莉特·塔布曼
 }
@@ -67,11 +55,6 @@ You can also start with a [wikibase item](https://www.mediawiki.org/wiki/Wikibas
 
 ```python
 >>> malcolmx = wptools.page(wikibase='Q43303')
-Q43303 (en)
-{
-  lang: en
-  wikibase: Q43303
-}
 ```
 
 Or, another [wiki site](https://en.wikipedia.org/wiki/List_of_wikis):
@@ -81,10 +64,8 @@ Or, another [wiki site](https://en.wikipedia.org/wiki/List_of_wikis):
 en.wikiquote.org (random) 🍪
 Malala_Yousafzai (en)
 {
-  lang: en
   pageid: 146817
   title: Malala_Yousafzai
-  wiki: en.wikiquote.org
 }
 ```
 
@@ -117,7 +98,13 @@ See `help(wptools.page)` for more details.
 
 ## category usage
 
-Use `wptools.category()` to get a category object. Leaving off arguments invokes a random _cateogory_ lookup in English:
+Use `wptools.category()` to get a category object.
+
+```python
+>>> cat = wptools.category('Category:Humanities')
+```
+
+Leaving off the title invokes a random _category_ lookup in English:
 
 ```python
 >>> cat = wptools.category()
@@ -148,7 +135,7 @@ See `help(wptools.category)` for more details.
 Use `wptools.site()` to get a site object:
 
 ```python
->>> site = wptools.site()
+>>> site = wptools.site('de.wikisource.org')
 ```
 
 Get a list of Wikimedia sites (the [sitematrix](https://www.mediawiki.org/wiki/Special:SiteMatrix)) with `get_sites()`:
