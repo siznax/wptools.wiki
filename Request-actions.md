@@ -59,6 +59,7 @@ site.cache
 }
 ```
 
+## User-agent
 
 The ``wptools`` [user-agent](https://meta.wikimedia.org/wiki/User-Agent_policy) will look like this:
 
