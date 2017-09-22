@@ -46,7 +46,7 @@ Each API query [action](https://github.com/siznax/wptools/wiki/Actions) is cache
 
 Example:
 > ```python
-> >>> gandhi.cache['query']['info']
+> >>> gandhi.info('query')
 > {'bytes': 4988.0,
 >  'content': 'application/json; charset=utf-8',
 >  'kB/s': '15.0',
