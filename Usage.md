@@ -4,7 +4,7 @@ Simply import wptools to get started.
 >>> import wptools
 ```
 
-## Get a page
+## page
 
 The simplest way to begin is with a title:
 
