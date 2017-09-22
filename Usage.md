@@ -10,7 +10,7 @@ Simply import wptools to get started.
 
 ## page usage
 
-Use `wptools.page()` to get a page object.
+Use `wptools.page()` to get a page object:
 
 ```python
 >>> flannery = wptools.page("Flannery O'Connor")
