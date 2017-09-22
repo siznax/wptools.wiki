@@ -51,7 +51,7 @@ zh.wikipedia.org (random) 🍰
 }
 ```
 
-You can also start with a [wikibase item](https://www.mediawiki.org/wiki/Wikibase):
+You can also start with a Wikidata item:
 
 ```python
 >>> malcolmx = wptools.page(wikibase='Q43303')
