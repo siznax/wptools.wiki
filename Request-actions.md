@@ -47,7 +47,7 @@ category.cache
 | Action     | Method      | Description |
 | ---------- | ----------- | ----------- |
 | siteinfo   | get_info()  | Mediawiki [API:Siteinfo](https://www.mediawiki.org/wiki/API:Siteinfo) and [Extension:PageViewInfo](https://www.mediawiki.org/wiki/Extension:PageViewInfo) for site info |
-| sitematrix | get_sites() | Wikimedia Commons [Extension:SiteMatrix](https://www.mediawiki.org/wiki/Extension:SiteMatrix) for sitematrix |
+| sitematrix | get_sites() | Wikimedia Commons [Extension:SiteMatrix](https://www.mediawiki.org/wiki/Extension:SiteMatrix) for sitematrix and a randomly selected site |
 | siteviews  | get_info()  | Mediawiki [Extension:PageViewInfo](https://www.mediawiki.org/wiki/Extension:PageViewInfo) for sitewide unique visitors |
 
 ```
