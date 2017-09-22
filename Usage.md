@@ -16,7 +16,7 @@ Use `wptools.page()` to get a page object:
 >>> flannery = wptools.page("Flannery O'Connor")
 ```
 
-Leaving off the title invokes a [random lookup](https://www.mediawiki.org/wiki/API:Random) in English:
+Leaving off the title invokes a random lookup in English:
 
 ```python
 >>> page = wptools.page()
