@@ -249,7 +249,7 @@ Mahatma Gandhi (en) data
 }
 ```
 
-You can also call `get_more()` to get further page data that results in a more expensive (slower) query, like page files, categories, languages, contributors, and average daily views:
+You can also call `get_more()` to get further page data—like page files, categories, languages, contributors, and average daily views. This results in a more expensive (slower) query:
 
 ```python
 >>> page.get_more()
