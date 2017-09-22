@@ -138,7 +138,7 @@ u'https://upload.wikimedia.org/wikipedia/en/6/68/John_Coltrane_-_Blue_Train.jpg'
 
 ## Get wikidata
 
-Resolved [properties](https://www.wikidata.org/wiki/Wikidata:Glossary#Property) and [claims](https://www.wikidata.org/wiki/Wikidata:Glossary#Claims_and_statements) are stored in the `wikidata` attribute. Wikidata properties are selected by `wptools.wikidata.LABELS`.  Properties (e.g. [P17]( https://www.wikidata.org/wiki/Property:P17) "country") are stored in `properties`, and those properties that have Wikidata items for values (e.g. [Q142](https://www.wikidata.org/wiki/Q142) "France") are stored in `claims` and resolved by another Wikidata API call. See the [Wikidata](Wikidata) page in our wiki for more details.
+Resolved [properties](https://www.wikidata.org/wiki/Wikidata:Glossary#Property) and [claims](https://www.wikidata.org/wiki/Wikidata:Glossary#Claims_and_statements) are stored in the `wikidata` attribute. Wikidata properties are selected by `wptools.wikidata.LABELS`.  Properties (e.g. [P17]( https://www.wikidata.org/wiki/Property:P17) "country") are stored in `data['properties']`, and those properties that have Wikidata items for values (e.g. [Q142](https://www.wikidata.org/wiki/Q142) "France") are stored in `data['claims']` and resolved by another Wikidata API call. See the [Wikidata](Wikidata) page in our wiki for more details.
 
 ```python
 >>> page = wptools.page('Stephen Fry')
