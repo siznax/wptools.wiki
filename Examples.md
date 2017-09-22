@@ -17,7 +17,9 @@ The `get_query()` method gets (light) HTML and (Markdown) text extracts.
 
 ```python
 >>> page = wptools.page('Ella Fitzgerald')
+```
 
+```python
 >>> page.get_query()
 en.wikipedia.org (query) Ella Fitzgerald
 en.wikipedia.org (imageinfo) File:Ella Fitzgerald (Gottlieb 02871...
@@ -49,7 +51,8 @@ A representative image for a page can come from the Wikimedia:API, from an [Info
 
 ```python
 >>> page = wptools.page('Frida Kahlo')
-
+```
+```python
 >>> page.get_query()
 en.wikipedia.org (query) Frida Kahlo
 en.wikipedia.org (imageinfo) File:Frida Kahlo, by Guillermo Kahlo...
@@ -58,13 +61,16 @@ Frida Kahlo (en) data
   image: <list(2)> {'kind': 'query-pageimage', u'descriptionshortu...
   ...
 }
-
+```
+```python
 >>> page.pageimage()
 ['query-pageimage', 'query-thumbnail']
-
+```
+```python
 >>> page.pageimage('page')['url']
 u'https://upload.wikimedia.org/wikipedia/commons/0/06/Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg'
-
+```
+```python
 >>> page.pageimage('thumb')['url']
 u'https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg/160px-Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg'
 ```
@@ -78,7 +84,8 @@ The most performant way to get article HTML is via [RESTBase](RESTBase).
 
 ```python
 >>> page = wptools.page('Buddha')
-
+```
+```python
 >>> page.get_restbase('html')
 en.wikipedia.org (restbase) /page/html/Buddha
 Buddha (en) data
