@@ -1,4 +1,4 @@
-Getting data in wptools centers on request "actions". We make API requests to get data, and then we assign values from the data to select [data members](Data-captured). Most actions map to a ``get_{action}`` method. All [request actions](Request-actions) are cached except `random`. The ``wptools`` [user-agent](https://meta.wikimedia.org/wiki/User-Agent_policy) will look like this:
+Getting data in wptools centers on request "actions". We make API requests to get data, and then we assign values from the data to select [data members](Data-captured). Most actions map to a ``get_{action}`` method. All [request actions](Request-actions) are cached except `random` requests, which are repeatable. The ``wptools`` [user-agent](https://meta.wikimedia.org/wiki/User-Agent_policy) will look like this:
 
 ```
 wptools/<version> (https://github.com/siznax/wptools) <libs>
