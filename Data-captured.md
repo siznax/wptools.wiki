@@ -30,7 +30,7 @@ Page (en) data
   [modified](#pagedatamodified),
   [pageid](#pagedatapageid),
   [parsetree](#pagedataparsetree),
-  [props](#pagedataprops),
+  [properties](#pagedataproperties),
   [random](#pagedatarandom),
   [title](#pagedatatitle),
   [url](#pagedataurl),
@@ -440,7 +440,7 @@ gandhi.parsetree: <str(333213)> <root><template><title>Redirect</title><p...
 Methods: _get_parse()_
 
 
-### page.data['props']
+### page.data['properties']
 
     <dict> page wikidata properties
 
