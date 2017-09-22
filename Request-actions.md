@@ -1,6 +1,15 @@
-Getting data in wptools centers on request "actions". We make API requests to get data, and then we assign values from the data to select [data members](Data-captured). Most actions map to a ``get_{action}`` method. All [request actions](Request-actions) are cached except `random`.
+Getting data in wptools centers on request "actions". We make API requests to get data, and then we assign values from the data to select [data members](Data-captured). Most actions map to a ``get_{action}`` method. All [request actions](Request-actions) are cached except `random`. The ``wptools`` [user-agent](https://meta.wikimedia.org/wiki/User-Agent_policy) will look like this:
 
-### Page actions
+```
+wptools/<version> (https://github.com/siznax/wptools) <libs>
+```
+
+* [page actions](#page-actions)
+* [category actions](#category-actions)
+* [site actions](#site-actions)
+
+
+## page actions
 
 | Action    | Method          | Description |
 | --------- | --------------- | ----------- |
@@ -27,7 +36,7 @@ page.cache
 }
 ```
 
-### Category actions
+## category actions
 
 | Action          | Method        | Description |
 | --------------- | ------------- | ----------- |
@@ -42,7 +51,7 @@ category.cache
 ```
 
 
-### Site actions
+## site actions
 
 | Action     | Method      | Description |
 | ---------- | ----------- | ----------- |
@@ -57,12 +66,4 @@ site.cache
   sitematrix:   {query, response, info},
   sitevisitors: {query, response, info}
 }
-```
-
-## User-agent
-
-The ``wptools`` [user-agent](https://meta.wikimedia.org/wiki/User-Agent_policy) will look like this:
-
-```
-wptools/<version> (https://github.com/siznax/wptools) <libs>
 ```
