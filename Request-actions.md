@@ -31,7 +31,7 @@ page.cache
   parse:     {query, response, info},
   query:     {query, response, info},
   querymore: {query, response, info},
-  rest:      {query, response, info},
+  restbase:  {query, response, info},
   wikidata:  {query, response, info}
 }
 ```
