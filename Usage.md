@@ -15,7 +15,7 @@ Flannery_O'Connor (en)
   lang: en
   title: Flannery_O'Connor
 }
-
+```
 
 The default [language](https://github.com/siznax/wptools/wiki/Language-Codes) is 'en' (English):
 
@@ -28,8 +28,7 @@ The default [language](https://github.com/siznax/wptools/wiki/Language-Codes) is
 }
 ```
 
-
-If you specify only *lang*, you get a random_ article in that language:
+If you specify only *lang*, you get a random article in that language:
 
 ```python
 >>> tubman = wptools.page(lang='zh')
@@ -55,7 +54,6 @@ Sylvia_Rivera (en)
 }
 ```
 
-
 You can also start with a [wikibase item](https://www.mediawiki.org/wiki/Wikibase):
 
 ```python
@@ -66,7 +64,6 @@ Q43303 (en)
   wikibase: Q43303
 }
 ```
-
 
 Or, another [wiki site](https://en.wikipedia.org/wiki/List_of_wikis):
 
@@ -104,4 +101,29 @@ You can skip [request actions](Request-actions) using ``skip``:
 
 ```python
 >>> page = wptools.page(skip=['claims', 'imageinfo'])
+```
+
+## category
+
+Calling `wptools.category()` with no arguments envokes a random _cateogory_ lookup.
+
+```python
+>>> cat = wptools.category()
+en.wikipedia.org (random:14) 🍕
+Category:Jazz Messengers (en) data
+{
+  pageid: 44375025
+  title: Category:Jazz Messengers
+}
+```
+
+Get category members with `get_members()`:
+
+```python
+>>> cat.get_members()
+en.wikipedia.org (categorymembers) Category:Jazz Messengers
+Category:Jazz Messengers (en) data
+{
+  members: <list(56)> {u'ns': 0, u'pageid': 43686772, u'title': u'...
+}
 ```
