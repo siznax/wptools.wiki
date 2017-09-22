@@ -148,6 +148,7 @@ Use `wptools.site()` to get a site object:
 Get a list of Wikimedia sites (the [sitematrix](https://www.mediawiki.org/wiki/Special:SiteMatrix)) with `get_sites()`:
 
 ```python
+>>> site.get_sites()
 commons.wikimedia.org (sitematrix) all
 commons.wikimedia.org (en) data
 {
