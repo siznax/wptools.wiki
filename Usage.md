@@ -57,7 +57,7 @@ You can also start with a [wikibase item](https://www.mediawiki.org/wiki/Wikibas
 >>> malcolmx = wptools.page(wikibase='Q43303')
 ```
 
-Or, another [wiki site](https://en.wikipedia.org/wiki/List_of_wikis):
+Or, another wiki site:
 
 ```python
 >>> page = wptools.page(wiki='en.wikiquote.org')
