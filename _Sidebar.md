@@ -3,11 +3,11 @@
 * [Install](Install)
 * [Usage](Usage)
 * [Examples](Examples)
+* [Request actions](Request-actions)
 * Data captured
     * [Page data](page-data)
     * Category data
     * Site data
-* [Request actions](Request-actions)
 * [CLI](CLI)
 * [Contributing](https://github.com/siznax/wptools/blob/master/CONTRIBUTING.md)
 
