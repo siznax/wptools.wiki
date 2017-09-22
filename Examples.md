@@ -101,7 +101,8 @@ Getting data from [Infoboxes](https://en.wikipedia.org/wiki/Template:Infobox) ma
 
 ```python
 >>> page = wptools.page('Fela Kuti')
-
+```
+```python
 >>> page.get_parse()
 en.wikipedia.org (parse) Fela Kuti
 en.wikipedia.org (imageinfo) File:Fela Kuti.jpg
@@ -110,7 +111,8 @@ Fela Kuti (en) data
   infobox: <dict(17)> website, associated_acts, death_place, image...
   ...
 }
-
+```
+```python
 >>> page.data['infobox']['instrument']
 'Saxophone, vocals, keyboards, trumpet, guitar, drums'
 ```
@@ -122,7 +124,8 @@ Most media (album, book, film, etc.) cover images on Wikipedia appear in an [Inf
 
 ```python
 >>> page = wptools.page('Blue Train (album)')
-
+```
+```python
 >>> page.get_parse()
 en.wikipedia.org (parse) Blue Train (album)
 en.wikipedia.org (imageinfo) File:John Coltrane - Blue Train.jpg
@@ -132,10 +135,12 @@ Blue Train (album) (en) data
   infobox: <dict(16)> Name, Language, Artist, Cover, Recorded, Lab...
   ...
 }
-
+```
+```python
 >>> page.pageimage()
 ['parse-cover']
-
+```
+```python
 >>> page.pageimage('cover')['url']
 u'https://upload.wikimedia.org/wikipedia/en/6/68/John_Coltrane_-_Blue_Train.jpg'
 ```
@@ -149,7 +154,8 @@ Resolved [properties](https://www.wikidata.org/wiki/Wikidata:Glossary#Property) 
 
 ```python
 >>> page = wptools.page('Stephen Fry')
-
+```
+```python
 >>> page.get_wikidata()
 www.wikidata.org (wikidata) Stephen Fry
 www.wikidata.org (claims) Q8817795|Q5|Q7066|Q145
@@ -179,9 +185,11 @@ If the predefined `wptools.wikidata.LABELS` do not include something you want re
 
 ```python
 >>> page = wptools.page('Simone de Beauvoir')
-
+```
+```python
 >>> page.update_labels({'P21': 'gender'})
-
+```
+```python
 >>> page.get_wikidata()
 www.wikidata.org (wikidata) Simone de Beauvoir
 www.wikidata.org (claims) Q142|Q5|Q3411417|Q859773|Q38066|Q151578...
@@ -191,7 +199,8 @@ Simone de Beauvoir (en) data
   wikidata: <dict(10)> category, death, citizenship, gender, image...
   ...
 }
-
+```
+```python
 >>> page.data['wikidata']['gender']
 u'female'
 ```
