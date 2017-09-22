@@ -1,5 +1,3 @@
-Here we describe `page` data and which [methods](https://github.com/siznax/wptools/wiki/Methods) get it.
-
 Page (en) data
 {
   [cache](#pagecache),
