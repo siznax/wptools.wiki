@@ -185,8 +185,8 @@ Simone de Beauvoir (en) data
   ...
 }
 
-In [29]: page.data['wikidata']['gender']
-Out[29]: u'female'
+>>> page.data['wikidata']['gender']
+u'female'
 ```
 
 
