@@ -28,7 +28,7 @@ Sylvia_Rivera (en) data
 }
 ```
 
-The default [language](https://github.com/siznax/wptools/wiki/Language-Codes) is 'en' (English):
+The default language is 'en' (English):
 
 ```python
 >>> toshiko = wptools.page('穐吉敏子')
@@ -39,7 +39,7 @@ The default [language](https://github.com/siznax/wptools/wiki/Language-Codes) is
 }
 ```
 
-If you specify only *lang*, you get a random article in that language:
+If you specify only a language, you get a random page in that language:
 
 ```python
 >>> page = wptools.page(lang='zh')
@@ -81,13 +81,13 @@ HTTP request/response details echo to _stderr_ with ``verbose=True``:
 >>> page = wptools.page(verbose=True)
 ```
 
-All [request actions](Request-actions) support setting ``proxy`` and ``timeout`` (in seconds):
+All [request actions](Request-actions) support setting `proxy` and `timeout` (in seconds):
 
 ```python
 >>> page.get(proxy='http://example.com:80', timeout=5)
 ```
 
-You can skip [request actions](Request-actions) using ``skip``:
+You can skip [request actions](Request-actions) using `skip`:
 
 ```python
 >>> page = wptools.page(skip=['claims', 'imageinfo'])
@@ -98,7 +98,7 @@ See `help(wptools.page)` for more details.
 
 ## category usage
 
-Use `wptools.category()` to get a category object.
+Use `wptools.category()` to get a category object:
 
 ```python
 >>> cat = wptools.category('Category:Humanities')
@@ -138,7 +138,7 @@ Use `wptools.site()` to get a site object:
 >>> site = wptools.site('de.wikisource.org')
 ```
 
-Get a list of Wikimedia sites (the [sitematrix](https://www.mediawiki.org/wiki/Special:SiteMatrix)) with `get_sites()`:
+Get a list of [Wikimedia sites](https://www.mediawiki.org/wiki/Special:SiteMatrix)) with `get_sites()`:
 
 ```python
 >>> site.get_sites()
@@ -175,7 +175,7 @@ Wikisource (de) data
 }
 ```
 
-Leaving off arguments gets info about English Wikipedia:
+Leaving off a wiki site gets info about English Wikipedia:
 
 ```python
 >>> site.get_info()
@@ -200,7 +200,7 @@ Wikipedia (en) data
 }
 ```
 
-Use `top()` to show the most popular pages on the selected site (requires `data[':
+Use `top()` to show the most popular pages:
 
 ```python
 >>> site.top('ja.wikipedia.org')
