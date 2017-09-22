@@ -1,4 +1,4 @@
-Here we describe the various ``page`` data members and point out which [methods](https://github.com/siznax/wptools/wiki/Methods) can populate them.
+Here we describe `page` data and which [methods](https://github.com/siznax/wptools/wiki/Methods) get it.
 
 Page (en) data
 {
