@@ -51,13 +51,7 @@ zh.wikipedia.org (random) 🍰
 }
 ```
 
-You can also start with a Wikidata item:
-
-```python
->>> malcolmx = wptools.page(wikibase='Q43303')
-```
-
-Or, another wiki site:
+If you specify only a wiki site, you get a random lookup in English:
 
 ```python
 >>> page = wptools.page(wiki='en.wikiquote.org')
@@ -67,6 +61,12 @@ Malala_Yousafzai (en)
   pageid: 146817
   title: Malala_Yousafzai
 }
+```
+
+You can also start with a Wikidata item:
+
+```python
+>>> malcolmx = wptools.page(wikibase='Q43303')
 ```
 
 Object data echoes automatically. You can turn that off with ``silent=True``:
