@@ -1,4 +1,4 @@
-Simply import wptools to get started.
+Simply import wptools to get started:
 
 ```python
 >>> import wptools
