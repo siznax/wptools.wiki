@@ -56,7 +56,7 @@ Example:
 >  'user-agent': 'wptools/0.2.3 (https://github.com/siznax/wptools) PycURL/7.43.0 libcurl/7.54.0 SecureTransport zlib/1.2.8'}
 > ```
 
-Methods: _get_claims(), get_imageinfo(), get_parse(), get_query(), get_rest(), get_wikidata()_
+Methods: _get_claims(), get_imageinfo(), get_parse(), get_query(), get_restbase(), get_wikidata()_
 
 
 ### page.data['categories']
@@ -129,7 +129,7 @@ Example:
 gandhi.endpoint: /page/summary/Mahatma_Gandhi
 ```
 
-Methods: _get_rest()_
+Methods: _get_restbase()_
 
 
 ### page.data['exhtml']
@@ -143,7 +143,7 @@ Example:
 gandhi.exhtml: <str(1036)> <p><b>Mohandas Karamchand Gandhi</b> (<span></...
 ```
 
-Methods: _get_rest('/page/summary')_
+Methods: _get_restbase('/page/summary')_
 
 
 ### page.data['exrest']
@@ -157,7 +157,7 @@ Example:
 gandhi.exrest: <str(889)> Mohandas Karamchand Gandhi (; Hindustani: [ˈmoː...
 ```
 
-Methods: _get_rest('/page/summary')_
+Methods: _get_restbase('/page/summary')_
 
 
 ### page.data['extext']
@@ -222,7 +222,7 @@ Example:
 > gandhi.html: <str(1394338)> <!DOCTYPE html><html prefix="dc: http://purl....
 ```
 
-Methods: _get_rest('/page/html')_
+Methods: _get_restbase('/page/html')_
 
 
 ### page.data['image']
@@ -249,7 +249,7 @@ Example:
 >  u'width': 160}
 > ```
 
-Methods: _get_imageinfo(), get_parse(), get_query(), get_rest(), get_wikidata()_
+Methods: _get_imageinfo(), get_parse(), get_query(), get_restbase(), get_wikidata()_
 
 
 ### page.data['infobox']
@@ -350,7 +350,7 @@ Example:
 gandhi.lead: <str(15770)> <span><p><b>Mohandas Karamchand Gandhi</b> (<sp...
 ```
 
-Methods: _get_rest('/page/mobile-sections-lead')_
+Methods: _get_restbase('/page/mobile-sections-lead')_
 
 
 ### page.data['length']
@@ -403,7 +403,7 @@ Example:
 > {'page': u'2017-08-13T10:14:17Z', 'wikidata': u'2017-08-13T04:30:27Z'}
 > ```
 
-Methods: _get_query(), get_rest(), get_wikidata()_
+Methods: _get_query(), get_restbase(), get_wikidata()_
 
 ### page.data['pageid']
 
@@ -479,7 +479,7 @@ Example:
 gandhi.title: Mahatma_Gandhi
 ```
 
-Methods: _get_parse(), get_query(), get_random(), get_rest(), get_wikidata()_
+Methods: _get_parse(), get_query(), get_random(), get_restbase(), get_wikidata()_
 
 
 ### page.data['url']
@@ -493,7 +493,7 @@ Example:
 gandhi.url: https://en.wikipedia.org/wiki/Mahatma_Gandhi
 ```
 
-Methods: _get_query(), get_rest()_
+Methods: _get_query(), get_restbase()_
 
 
 ### page.data['url_raw']
@@ -507,7 +507,7 @@ Example:
 gandhi.url_raw: https://en.wikipedia.org/wiki/Mahatma_Gandhi?action=raw
 ```
 
-Methods: _get_query(), get_rest()_
+Methods: _get_query(), get_restbase()_
 
 
 ### page.data['views']
@@ -598,7 +598,7 @@ Example:
 gandhi.wikidata_url: https://www.wikidata.org/wiki/Q1001
 ```
 
-Methods: _get_parse(), get_query(), get_rest(), get_wikidata()_
+Methods: _get_parse(), get_query(), get_restbase(), get_wikidata()_
 
 
 ### page.data['wikitext']
