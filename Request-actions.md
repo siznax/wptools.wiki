@@ -26,13 +26,13 @@ wptools/<version> (https://github.com/siznax/wptools) <libs>
 ```
 page.cache
 {
-  claims:       {query, response, info},
-  imageinfo:    {query, response, info},
-  parse:        {query, response, info},
-  query:        {query, response, info},
-  querymore:    {query, response, info},
-  rest:         {query, response, info},
-  wikidata:     {query, response, info}
+  claims:    {query, response, info},
+  imageinfo: {query, response, info},
+  parse:     {query, response, info},
+  query:     {query, response, info},
+  querymore: {query, response, info},
+  rest:      {query, response, info},
+  wikidata:  {query, response, info}
 }
 ```
 
@@ -46,7 +46,7 @@ page.cache
 ```
 category.cache
 {
-  category:     {query, response, info},
+  category: {query, response, info},
 }
 ```
 
