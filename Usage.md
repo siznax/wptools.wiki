@@ -10,7 +10,13 @@ Simply import wptools to get started.
 
 ## page usage
 
-Use `wptools.page()` to get a page object. Leaving off arguments invokes a [random lookup](https://www.mediawiki.org/wiki/API:Random) in English:
+Use `wptools.page()` to get a page object.
+
+```python
+>>> jill = wptools.page('Jill Lepore')
+```
+
+Leaving off arguments invokes a [random lookup](https://www.mediawiki.org/wiki/API:Random) in English:
 
 ```python
 >>> page = wptools.page()
@@ -240,3 +246,5 @@ jawiki mostviewed articles:
 24. 七つの大罪 (漫画) (18,378)
 25. 豊田真由子 (17,459)
 ```
+
+See `help(wptools.site)` for more details.
