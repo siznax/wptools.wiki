@@ -5,7 +5,7 @@
 
 ## Page data
 
-[aliases](#pagedataaliases)
+[aliases](#pagedataaliases),
 [categories](#pagedatacategories),
 [claims](#pagedataclaims),
 [contributors](#pagedatacontributors),
@@ -65,7 +65,8 @@ Methods: _get_wikidata()_
 This is a list of all categories that appear on the page and which the page belongs to. We get this from the Mediawiki [API:Categories](https://www.mediawiki.org/wiki/API:Categories) module.
 
 Example:
-```
+
+```python
 >>> gandhi.data['categories'][:3]
 [u'Category:1869 births',
  u'Category:1948 deaths',
@@ -82,13 +83,14 @@ Methods: _get_query()_
 Claims are Q entities that have labels in different languages. For example [Q1](https://www.wikidata.org/wiki/Q1) is "universe" in English. Claims are collected when fetching wikidata. They are later resolved into labels for the specified language to populate the ``wikidata`` page attribute.
 
 Example:
-> ```python
-> >>> gandhi.claims
-> {u'Q129286': 'citizenship',
->  u'Q5': 'instance',
->  u'Q6512732': 'category',
->  u'Q668': 'citizenship'}
-> ```
+
+```python
+>>> gandhi.data['claims']
+{u'Q129286': 'citizenship',
+ u'Q5': 'instance',
+ u'Q6512732': 'category',
+ u'Q668': 'citizenship'}
+```
 
 Methods: _get_claims()_
 
@@ -99,8 +101,10 @@ Methods: _get_claims()_
 This is the total of logged-in AND anonymous contributors from Mediawiki [API:Contributors](https://www.mediawiki.org/wiki/API:Contributors). Fascinating!
 
 Example:
-```
-gandhi.contributors: 2118
+
+```python
+>>> gandhi.data['contributors']
+2608
 ```
 
 Methods: _get_query()_
@@ -113,8 +117,10 @@ Methods: _get_query()_
 This is a short description of the page from Mediawiki or Wikidata. When it is available it is often very enlightening.
 
 Example:
-```
-ghandi.description: pre-eminent leader of Indian nationalism during British-ruled India
+
+```python
+>>> gandhi.data['description']
+u'pre-eminent leader of Indian nationalism during British-ruled India'
 ```
 
 Methods: _get_query(), get_wikidata()_
@@ -127,8 +133,10 @@ Methods: _get_query(), get_wikidata()_
 This is the RESTBase "extract_html" (summary) in limited HTML. It does not contain interwiki links, citations or infoboxes. It is basically a _trunctated_ version of ``page.data['extract']``.
 
 Example:
-```
-gandhi.exhtml: <str(1036)> <p><b>Mohandas Karamchand Gandhi</b> (<span></...
+
+```python
+>>> gandhi.data['exhtml'][:80]
+<p>Mahātmā <b>Mohandas Karamchand Gandhi</b> (<span></span>; <small>Hindustani:
 ```
 
 Methods: _get_restbase('/page/summary')_
@@ -141,8 +149,10 @@ Methods: _get_restbase('/page/summary')_
 This is the RESTBase "extract" (summary) in plain text. It is basically a truncated version of ``page.data['extext']``.
 
 Example:
-```
-gandhi.exrest: <str(889)> Mohandas Karamchand Gandhi (; Hindustani: [ˈmoː...
+
+```python
+>>> gandhi.data['exrest'][:80]
+Mahātmā Mohandas Karamchand Gandhi (; Hindustani: [ˈmoːɦənd̪aːs ˈkərəmtʃənd̪ ˈɡa
 ```
 
 Methods: _get_restbase('/page/summary')_
@@ -155,8 +165,11 @@ Methods: _get_restbase('/page/summary')_
 This is the [lead section](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Lead_section), or summary, of the page in plain text. It does not include infoboxes, and some data is removed by the API.
 
 Example:
-```
-gandhi.extext: <str(2987)> **Mohandas Karamchand Gandhi** (; Hindustani: ...
+
+```python
+>>> gandhi.data['extext'][:80]
+Mahātmā **Mohandas Karamchand Gandhi** (; Hindustani: [ˈmoːɦənd̪aːs
+ˈkərəmtʃənd̪
 ```
 
 Methods: _get_query()_
@@ -169,8 +182,10 @@ Methods: _get_query()_
 This is the [lead section](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Lead_section), or summary, of the page in limited HTML. It is simple markup only; no wikilinks, citations, infoboxes, etc.
 
 Example:
-```
-gandhi.extract: <str(3192)> <p><b>Mohandas Karamchand Gandhi</b> (<span><...
+
+```python
+>>> gandhi.data['extract'][:80]
+<p>Mahātmā <b>Mohandas Karamchand Gandhi</b> (<span></span>; <small>Hindustani:
 ```
 
 Methods: _get_query()_
@@ -183,17 +198,12 @@ Methods: _get_query()_
 This is the list of embedded (image, audio, video) files included on this page from Mediawiki [API:Images](https://www.mediawiki.org/wiki/API:Images). Awesome!
 
 Example:
-```
-gandhi.files: <list(53)>
-```
 
 ```python
->>> [x for x in p.files if not x.endswith('jpg') and not x.endswith('svg')]
-[u'File:Mohandas Karamchand Gandhi pronunciation 3.oga',
- u'File:Salt March.ogg',
- u'File:Salt March.ogv',
- u'File:Socrates.png',
- u'File:Young India.png']
+>>> gandhi.data['files'][:3]
+[u'File:Aum Om red.svg',
+ u'File:Commons-logo.svg',
+ u'File:Conscience and law.jpg']
 ```
 
 Methods: _get_query()_
@@ -206,11 +216,13 @@ Methods: _get_query()_
 This is the most performant way to get page HTML outside of running your own Mediawiki instance. It is verbatim what Mediawiki is serving for that page.
 
 Example:
-```
-> gandhi.html: <str(1394338)> <!DOCTYPE html><html prefix="dc: http://purl....
+
+```python
+>>> gandhi.data['html'][:80]
+u'<!DOCTYPE html>\n<html prefix="dc: http://purl.org/dc/terms/ mw: http://mediawiki'
 ```
 
-Methods: _get_restbase('/page/html')_
+Methods: _get_restbase('/page/html/{title}')_
 
 
 ### page.data['image']
@@ -220,15 +232,18 @@ Methods: _get_restbase('/page/html')_
 The _epitome_  ("single most appropriate") image data contained in each API response is stored in this attribute with a `kind` label. They are often all the same image file. These are NOT all the images/files contained in a page—that would be `page.data['files']`—, only the so-called [PageImage](https://www.mediawiki.org/wiki/Extension:PageImages) that aims to be a representative image for the page. See the [Images](Images) documentation for more details.
 
 Example:
+
 ```python
 >>> gandhi.pageimage()
 ['query-pageimage',
  'query-thumbnail',
  'parse-image',
  'wikidata-image',
- 'rest-image',
- 'rest-thumb']
+ 'restbase-image',
+ 'restbase-thumb']
+```
 
+```python
 >>> gandhi.pageimage('thumb')
 {'file': u'Portrait_Gandhi.jpg',
  u'height': 240,
@@ -247,31 +262,35 @@ Methods: _get_imageinfo(), get_parse(), get_query(), get_restbase(), get_wikidat
 This attribute contains [Infobox template](https://en.wikipedia.org/wiki/Template:Infobox) data extracted from a page's [parsetree](https://www.mediawiki.org/wiki/API:Parsing_wikitext). Unfortunately, there is usually more data available from a page's infobox than from wikidata. See the [Infoboxes](https://github.com/siznax/wptools/wiki/Infoboxes) documentation for details.
 
 Example:
-> ```python
-> >>> gandhi.infobox
-> {'alma_mater': '[[University College London]]<ext><name>ref</name><attr/><i...
->  'alt': u'The face of Gandhi in old age\u2014smiling, wearing glasses, and ...
->  'birth_date': '{{Birth date|df|=|yes|1869|10|2}}',
->  'birth_name': 'Mohandas Karamchand Gandhi',
->  'birth_place': '[[Porbandar State]], [[Kathiawar Agency]], [[British India...
->  'children': '{{hlist|[[Harilal Gandhi|Harilal]]|[[Manilal Gandhi|Manilal]]...
->  'death_cause': '[[Assassination of Mahatma Gandhi|Assassination]]',
->  'death_date': '{{Death date and age|df|=|yes|1948|1|30|1869|10|2}}',
->  'death_place': 'New Delhi, [[Delhi]], [Dominion of India] (now India)',
->  'father': '[[Karamchand Uttamchand Gandhi|Karamchand Gandhi]]',
->  'honorific_prefix': '[[Mahatma]]',
->  'image': 'MKGandhi.jpg',
->  'known_for': '[[Indian Independence Movement]],<br>[[Peace movement]]',
->  'mother': 'Putlibai Gandhi',
->  'movement': '[[Indian independence movement]]',
->  'name': 'Mohandas Karamchand Gandhi',
->  'occupation': '{{hlist|Lawyer|Politician|Activist|Writer|Soldier}}',
->  'other_names': 'Mahatma Gandhi, Bapu, Gandhiji',
->  'party': '[[Indian National Congress]]',
->  'resting_place': '[[Raj Ghat and associated memorials|Raj Ghat]], Delhi',
->  'signature': 'Mohandas K. Gandhi signature.svg',
->  'spouse': '{{marriage|[[Kasturba Gandhi]]|1883|1944|end|=|died}}'}
-> ```
+
+```python
+>>> gandhi.data['infobox']
+{'alma_mater': '[[University College London]]<ext><name>ref</name><attr/><inner>{{cite book|author1=Jeffrey M. Shaw |author2=Timothy J. Demy |title=War and Religion: An Encyclopedia of Faith and Conflict |url=https://books.google.com/books?id=KDlFDgAAQBAJ&amp;pg=PA309|year=2017|publisher=ABC-CLIO|isbn=978-1-61069-517-6|pages=309 }}</inner><close>&lt;/ref&gt;</close></ext><br>[[Inner Temple]]',
+ 'alt': u'The face of Gandhi in old age\u2014smiling, wearing glasses, and with a white sash over his right shoulder',
+ 'birth_date': '{{Birth date|df|=|yes|1869|10|2}}',
+ 'birth_name': 'Mohandas Karamchand Gandhi',
+ 'birth_place': '[[Porbandar]], [[Porbandar State]], [[Kathiawar Agency]], [[Bombay Presidency]], [[British Raj|British India]]<ext><name>ref</name><attr> name="Gandhi DOB"</attr><inner>[[#Rajmohan|Gandhi, Rajmohan (2006)]] [https://books.google.com/?id=FauJL7LKXmkC pp. 1&#8211;3].</inner><close>&lt;/ref&gt;</close></ext><br />(present-day [[Gujarat]], [[India]])',
+ 'children': '{{hlist|[[Harilal Gandhi|Harilal]]|[[Manilal Gandhi|Manilal]]|[[Ramdas Gandhi|Ramdas]]|[[Devdas Gandhi|Devdas]]}}',
+ 'death_cause': '[[Assassination of Mahatma Gandhi|Assassination]]',
+ 'death_date': '{{Death date and age|df|=|yes|1948|1|30|1869|10|2}}',
+ 'death_place': '[[New Delhi]], [[Delhi]], [[Dominion of India]] (present-day [[India]])',
+ 'father': '[[Karamchand Uttamchand Gandhi|Karamchand Gandhi]]',
+ 'honorific_prefix': u'[[Mah\u0101tm\u0101]]',
+ 'image': 'MKGandhi.jpg',
+ 'known_for': '[[Indian Independence Movement]],<br>[[Peace movement]]',
+ 'mother': 'Putlibai Gandhi',
+ 'movement': '[[Indian independence movement]]',
+ 'name': 'Mohandas Karamchand Gandhi',
+ 'nationality': '[[Indian people|Indian]]',
+ 'native_name': u'\u0aae\u0acb\u0ab9\u0aa8\u0aa6\u0abe\u0ab8 \u0a95\u0ab0\u0aae\u0a9a\u0a82\u0aa6 \u0a97\u0abe\u0a82\u0aa7\u0ac0',
+ 'native_name_lang': 'Gujarati',
+ 'occupation': '{{hlist|Lawyer|Politician|Activist|Writer|Soldier}}',
+ 'other_names': 'Mahatma Gandhi, Bapu ji, Gandhi ji',
+ 'party': '[[Indian National Congress]]',
+ 'resting_place': '[[Raj Ghat and associated memorials|Raj Ghat]], [[Delhi]], [[India]]',
+ 'signature': 'Mohandas K. Gandhi signature.svg',
+ 'spouse': '{{marriage|[[Kasturba Gandhi]]|1883|1944|end|=|died}}'}
+```
 
 Methods: _get_parse()_
 
@@ -283,8 +302,10 @@ Methods: _get_parse()_
 This is the [Wikidata label](https://www.wikidata.org/wiki/Help:Label) (common name) in the language specified.
 
 Example:
-```
-gandhi.label: Mahatma Gandhi
+
+```python
+>>> gandhi.data['label']
+u'Mahatma Gandhi'
 ```
 
 Methods: _get_query(), get_wikidata()_
@@ -297,6 +318,7 @@ Methods: _get_query(), get_wikidata()_
 This is the list of languages that this page can be found in on other Wikipedias from Mediawiki [API:Langlinks](https://www.mediawiki.org/wiki/API:Langlinks). Each entry contains the [language code](https://github.com/siznax/wptools/wiki/Language-Codes) and _the name of the page rendered in that language_. What a treasure!
 
 Example:
+
 ```python
 >>> gandhi.data['languages'][:3]
 [{u'lang': u'af', u'title': u'Mahatma Gandhi'},
@@ -314,11 +336,13 @@ Methods: _get_more(), get_querymore()_
 This is the page's [lead section](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Lead_section), or summary, in full HTML including references, citations, and infoboxes.
 
 Example:
-```
-gandhi.lead: <str(15770)> <span><p><b>Mohandas Karamchand Gandhi</b> (<sp...
+
+```python
+>>> gandhi.data['lead'][:80]
+u'<span><p><a href="/wiki/Mah\u0101tm\u0101" title="Mah\u0101tm\u0101">Mah\u0101tm\u0101</a> <b>Mohandas Karamch'
 ```
 
-Methods: _get_restbase('/page/mobile-sections-lead')_
+Methods: _get_restbase('/page/mobile-sections-lead/{title}')_
 
 
 ### page.data['length']
@@ -377,6 +401,7 @@ Methods: _get_query(), get_restbase(), get_wikidata()_
 This is the numeric identifier of the page in the Mediawiki database. It is useful as a pivot point for wptools to gather information across APIs.
 
 Example:
+
 ```python
 >>> gandhi.data['pageid']
 19379
@@ -393,10 +418,9 @@ This the full parsetree XML for the page which is used by wptools to parse infob
 
 Example:
 
-```
-Gandhi (en) data {
-  parsetree: <str(333213)> <root><template><title>Redirect</title><p...
-}
+```python
+>>> gandhi.data['parsetree'][:80]
+u'<root><template><title>Redirect</title><part><name index="1"/><value>Gandhi</val'
 ```
 
 Methods: _get_parse()_
@@ -409,6 +433,7 @@ Methods: _get_parse()_
 This attribute contains any properties found in the page's wikidata. These properties are basically wikidata values. In wikibase, entities have claims (labels) and properties (values). Properties can have claims as values.
 
 Example:
+
 ```python
 >>> gandhi.data['properties']
 {u'P18': [u'Portrait Gandhi.jpg'],
@@ -597,11 +622,9 @@ This is the raw wikitext used to render Mediawiki pages. It took me a while to f
 
 Example:
 
-```
-Gandhi (en) data
-{
-  wikitext: <str(262663)> {{Redirect|Gandhi}}{{pp-move-indef}}{{pp...
-}
+```python
+>>> gandhi.data['wikitext'][:80]
+u'{{Redirect|Gandhi}}\n{{pp-move-indef}}\n{{pp-semi-indef|small=yes}}\n{{Use dmy date'
 ```
 
 Methods: _get_parse()_
