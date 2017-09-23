@@ -73,7 +73,7 @@ Example:
  u'Category:19th-century Indian lawyers']
 ```
 
-Methods: _get_query()_
+Methods: _get_more(), get_querymore()_
 
 
 ### page.data['claims']
@@ -107,7 +107,7 @@ Example:
 2608
 ```
 
-Methods: _get_query()_
+Methods: _get_more(), get_querymore()_
 
 
 ### page.data['description']
@@ -206,7 +206,7 @@ Example:
  u'File:Conscience and law.jpg']
 ```
 
-Methods: _get_query()_
+Methods: _get_more(), get_querymore()_
 
 
 ### page.data['html']
