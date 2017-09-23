@@ -4,9 +4,9 @@ Getting data in wptools centers on request "actions". We make API requests to ge
 wptools/<version> (https://github.com/siznax/wptools) <libs>
 ```
 
-* [page actions](#page-actions)
-* [category actions](#category-actions)
-* [site actions](#site-actions)
+* [Page actions](#page-actions)
+* [Category actions](#category-actions)
+* [Site actions](#site-actions)
 
 
 ## page actions
