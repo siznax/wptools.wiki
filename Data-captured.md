@@ -635,12 +635,10 @@ Methods: _get_parse()_
 
 ## Category data
 
-Category (en) data
-{
-  [pageid](#categorydatapageid),
-  [members](#categorydatamembers),
-  [title](#categorydatatitle)
-}
+[pageid](#categorydatapageid),
+[members](#categorydatamembers),
+[title](#categorydatatitle)
+
 
 ### category.data['pageid']
 
@@ -673,6 +671,8 @@ Example:
  {u'ns': 0, u'pageid': 32306397, u'title': u'Mickey Bass'}]
 ```
 
+Methods: _get_members()_
+
 
 ### category.data['title']
 
@@ -699,4 +699,9 @@ Methods: _wptools.category(), get_random()_
 
 ## Site data
 
-TBD
+info,
+mostviewed,
+random, 
+site,
+sites,
+siteviews
