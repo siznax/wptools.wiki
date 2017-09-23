@@ -9,7 +9,7 @@ wptools/<version> (https://github.com/siznax/wptools) <libs>
 * [Site actions](#site-actions)
 
 
-## page actions
+## Page actions
 
 | Action    | Method          | Description |
 | --------- | --------------- | ----------- |
@@ -36,7 +36,7 @@ page.cache
 }
 ```
 
-## category actions
+## Category actions
 
 | Action          | Method        | Description |
 | --------------- | ------------- | ----------- |
@@ -51,7 +51,7 @@ category.cache
 ```
 
 
-## site actions
+## Site actions
 
 | Action       | Method      | Description |
 | ------------ | ----------- | ----------- |
