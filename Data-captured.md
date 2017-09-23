@@ -1,18 +1,16 @@
-* [Page data](#page-data)
-* Category data
-* Site data
+* [Page data](#pagedata)
+* [Category data](#categorydata)
+* [Site data](#sitedata)
 
 
 ## Page data
 
-Page (en) data
 {
-  [cache](#pagedatacache),
+  [aliases](#pagedataaliases)
   [categories](#pagedatacategories),
   [claims](#pagedataclaims),
   [contributors](#pagedatacontributors),
   [description](#pagedatadescription),
-  [endpoint](#pagedataendpoint),
   [exhtml](#pagedataexhtml),
   [exrest](#pagedataexrest),
   [extext](#pagedataextext),
@@ -20,10 +18,10 @@ Page (en) data
   [files](#pagedatafiles),
   [html](#pagedatahtml),
   [image](#pagedataimage),
-  [infobox](#pagedatainfobox),
+  [infobox](#pagedatainfobox)
   [label](#pagedatalabel),
-  [lang](#pagedatalang),
   [languages](#pagedatalanguages),
+  [links](#pagedatalinks),
   [lead](#pagedatalead),
   [length](#pagedatalength),
   [links](#pagedatalinks),
@@ -45,25 +43,21 @@ Page (en) data
 }
 
 
-### page.data['cache']
+### page.data['aliases']
 
-    <dict> HTTP request, response, info cache
+    <list> alternative names for items in Wikidata
 
-Each API query [action](https://github.com/siznax/wptools/wiki/Actions) is cached. The cache prevents duplicate API requests and captures valuable debugging information.
+This is the list of [aliases](https://www.wikidata.org/wiki/Help:Aliases) from Wikidata.
 
 Example:
-> ```python
-> >>> gandhi.info('query')
-> {'bytes': 4988.0,
->  'content': 'application/json; charset=utf-8',
->  'kB/s': '15.0',
->  'seconds': '0.333',
->  'status': 200,
->  'url': 'https://en.wikipedia.org/w/api.php?action=query&exintro&inprop=displaytitle|url&list=random&pithumbsize=240&ppprop=wikibase_item&prop=extracts|images|info|pageimages|pageprops|pageterms&redirects&rnlimit=1&rnnamespace=0&titles=Gandhi',
->  'user-agent': 'wptools/0.2.3 (https://github.com/siznax/wptools) PycURL/7.43.0 libcurl/7.54.0 SecureTransport zlib/1.2.8'}
-> ```
+```python
+>>> gandhi.data['aliases'][:3]
+[u'M K Gandhi',
+ u'Mohandas Gandhi',
+ u'Bapu']
+```
 
-Methods: _get_claims(), get_imageinfo(), get_parse(), get_query(), get_restbase(), get_wikidata()_
+Methods: _get_wikidata()_
 
 
 ### page.data['categories']
@@ -74,7 +68,10 @@ This is a list of all categories that appear on the page and which the page belo
 
 Example:
 ```
-gandhi.categories: <list(66)>
+>>> gandhi.data['categories'][:3]
+[u'Category:1869 births',
+ u'Category:1948 deaths',
+ u'Category:19th-century Indian lawyers']
 ```
 
 Methods: _get_query()_
@@ -123,20 +120,6 @@ ghandi.description: pre-eminent leader of Indian nationalism during British-rule
 ```
 
 Methods: _get_query(), get_wikidata()_
-
-
-### page.data['endpoint']
-
-    <str> RESTBase entry point requested
-
-This attribute contains the endpoint formed by wptools to make a request to a RESTBase /page/ [entry point](https://wikimedia.org/api/rest_v1/).
-
-Example:
-```
-gandhi.endpoint: /page/summary/Mahatma_Gandhi
-```
-
-Methods: _get_restbase()_
 
 
 ### page.data['exhtml']
@@ -236,25 +219,25 @@ Methods: _get_restbase('/page/html')_
 
     <list> representative image(s) for this page
 
-The _epitome_  ("single most appropriate") image data contained in each API response is stored in this attribute with a ``kind`` label. They are often all the same image file. These are NOT all the images/files contained in a page—that would be ``page.data['files']``—, only the so-called [PageImage](https://www.mediawiki.org/wiki/Extension:PageImages) that aims to be a representative image for the page. See the [Images](https://github.com/siznax/wptools/wiki/Images) documentation for more details.
+The _epitome_  ("single most appropriate") image data contained in each API response is stored in this attribute with a `kind` label. They are often all the same image file. These are NOT all the images/files contained in a page—that would be `page.data['files']`—, only the so-called [PageImage](https://www.mediawiki.org/wiki/Extension:PageImages) that aims to be a representative image for the page. See the [Images](Images) documentation for more details.
 
 Example:
-> ```python
-> >>> gandhi.pageimage()
-> ['query-pageimage',
->  'query-thumbnail',
->  'parse-image',
->  'wikidata-image',
->  'rest-image',
->  'rest-thumb']
-> 
-> >>> gandhi.pageimage('thumb')
-> {'file': u'Portrait_Gandhi.jpg',
->  u'height': 240,
->  'kind': 'query-thumbnail',
->  'url': u'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Portrait_Gandhi.jpg/160px-Portrait_Gandhi.jpg',
->  u'width': 160}
-> ```
+```python
+>>> gandhi.pageimage()
+['query-pageimage',
+ 'query-thumbnail',
+ 'parse-image',
+ 'wikidata-image',
+ 'rest-image',
+ 'rest-thumb']
+
+>>> gandhi.pageimage('thumb')
+{'file': u'Portrait_Gandhi.jpg',
+ u'height': 240,
+ 'kind': 'query-thumbnail',
+ 'url': u'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Portrait_Gandhi.jpg/160px-Portrait_Gandhi.jpg',
+ u'width': 160}
+```
 
 Methods: _get_imageinfo(), get_parse(), get_query(), get_restbase(), get_wikidata()_
 
@@ -309,20 +292,6 @@ gandhi.label: Mahatma Gandhi
 Methods: _get_query(), get_wikidata()_
 
 
-### page.data['lang']
-
-    <str> language code of this page
-
-This is the Mediawiki [language code](https://github.com/siznax/wptools/wiki/Language-Codes) of the page requestsed. The default language is "en" (English).
-
-Example:
-```
-gandhi.lang: en
-```
-
-Methods: _\_\_init\_\__
-
-
 ### page.data['languages']
 
     <list> languages available
@@ -330,20 +299,14 @@ Methods: _\_\_init\_\__
 This is the list of languages that this page can be found in on other Wikipedias from Mediawiki [API:Langlinks](https://www.mediawiki.org/wiki/API:Langlinks). Each entry contains the [language code](https://github.com/siznax/wptools/wiki/Language-Codes) and _the name of the page rendered in that language_. What a treasure!
 
 Example:
-```
-gandhi.languages: <list(167)>
-```
-
 ```python
->>> gandhi.languages[5]
-{u'lang': u'ar',
- u'title': u'\u0645\u0647\u0627\u062a\u0645\u0627 \u063a\u0627\u0646\u062f\u064a'}
-
->>> print gandhi.languages[5]['title']
-مهاتما غاندي
+>>> gandhi.data['languages'][:3]
+[{u'lang': u'af', u'title': u'Mahatma Gandhi'},
+ {u'lang': u'als', u'title': u'Mohandas Karamchand Gandhi'},
+ {u'lang': u'am', u'title': u'\u121b\u1205\u1270\u121b \u130b\u1295\u12f2'}]
 ```
 
-Methods: _get_query()_
+Methods: _get_more(), get_querymore()_
 
 
 ### page.data['lead']
@@ -367,8 +330,10 @@ Methods: _get_restbase('/page/mobile-sections-lead')_
 This is the size of the page in bytes from Mediawiki [API:Info](https://www.mediawiki.org/wiki/API:Info).
 
 Example:
-```
-gandhi.length: 264260
+
+```python
+>>> gandhi.data['length']
+264127
 ```
 
 Methods: _get_query()_
@@ -381,19 +346,12 @@ Methods: _get_query()_
 This is the list of [interwiki links](https://en.wikipedia.org/wiki/Help:Interwiki_linking) from the page's parsetree.
 
 Example:
-> ```python
-> >>> pprint(gandhi.links)
-> [u'https://biblio.wiki/wiki/Mohandas_K._Gandhi',
->  u'https://commons.wikimedia.org/wiki/Special:Search/Mohandas_K._Gandhi',
->  u'https://en.wikiquote.org/wiki/Special:Search/Mohandas_K._Gandhi',
->  u'https://en.wikisource.org/wiki/An_Autobiography_or_The_Story_of_my_Experiments_with_Truth',
->  u'https://en.wikisource.org/wiki/Chronology_of_Mahatma_Gandhi%27s_life/India_1918',
->  u'https://en.wikisource.org/wiki/Special:Search/Author:Mohandas_K._Gandhi',
->  u'https://en.wikisource.org/wiki/The_Collected_Works_of_Mahatma_Gandhi',
->  u'https://en.wikisource.org/wiki/The_Collected_Works_of_Mahatma_Gandhi/Volume_II',
->  u'https://en.wikisource.org/wiki/The_Collected_Works_of_Mahatma_Gandhi/Volume_II/March_1897_Memorial',
->  u'https://www.wikidata.org/wiki/Q1001']
-> ```
+```python
+>>> gandhi.data['links'][:3]
+[u'https://biblio.wiki/wiki/Mohandas_K._Gandhi',
+ u'https://commons.wikimedia.org/wiki/Special:Search/Mohandas_K._Gandhi',
+ u'https://en.wikiquote.org/wiki/Special:Search/Mohandas_K._Gandhi']
+```
 
 Methods: _get_parse()_
 
@@ -405,12 +363,14 @@ Methods: _get_parse()_
 This attribute contains the last modified dates of the page and its associated wikidata.
 
 Example:
-> ```python
-> >>> gandhi.modified
-> {'page': u'2017-08-13T10:14:17Z', 'wikidata': u'2017-08-13T04:30:27Z'}
-> ```
+
+```python
+>>> gandhi.data['modified']
+{'page': u'2017-09-23T17:28:59Z', 'wikidata': u'2017-09-23T16:39:57Z'}
+```
 
 Methods: _get_query(), get_restbase(), get_wikidata()_
+
 
 ### page.data['pageid']
 
@@ -419,11 +379,12 @@ Methods: _get_query(), get_restbase(), get_wikidata()_
 This is the numeric identifier of the page in the Mediawiki database. It is useful as a pivot point for wptools to gather information across APIs.
 
 Example:
-```
-gandhi.pageid: 19379
+```python
+>>> gandhi.data['pageid']
+19379
 ```
 
-Methods: _get_query(), get_parse()_
+Methods: _get_query(), get_parse(), get_restbase(), get_wikidata()_
 
 
 ### page.data['parsetree']
@@ -433,8 +394,11 @@ Methods: _get_query(), get_parse()_
 This the full parsetree XML for the page which is used by wptools to parse infoboxes. It is certainly useful for a great many other things too.
 
 Example:
+
 ```
-gandhi.parsetree: <str(333213)> <root><template><title>Redirect</title><p...
+Gandhi (en) data {
+  parsetree: <str(333213)> <root><template><title>Redirect</title><p...
+}
 ```
 
 Methods: _get_parse()_
@@ -447,16 +411,16 @@ Methods: _get_parse()_
 This attribute contains any properties found in the page's wikidata. These properties are basically wikidata values. In wikibase, entities have claims (labels) and properties (values). Properties can have claims as values.
 
 Example:
-> ```python
-> >>>gandhi.props
-> {u'P18': [u'Portrait Gandhi.jpg'],
->  u'P27': [u'Q129286', u'Q668'],
->  u'P31': [u'Q5'],
->  u'P345': [u'nm0003987'],
->  u'P569': [u'+1869-10-02T00:00:00Z'],
->  u'P570': [u'+1948-01-30T00:00:00Z'],
->  u'P910': [u'Q6512732']}
-> ```
+```python
+>>> gandhi.data['properties']
+{u'P18': [u'Portrait Gandhi.jpg'],
+ u'P27': [u'Q129286', u'Q668'],
+ u'P31': [u'Q5'],
+ u'P345': [u'nm0003987'],
+ u'P569': [u'+1869-10-02T00:00:00Z'],
+ u'P570': [u'+1948-01-30T00:00:00Z'],
+ u'P910': [u'Q6512732']}
+```
 
 Methods: _get_wikidata()_
 
@@ -468,8 +432,10 @@ Methods: _get_wikidata()_
 This attribute contains a random title that we get for free with some requests.
 
 Example:
-```
-gandhi.random: Elfcon
+
+```python
+>>> gandhi.data['random']
+u'Elfcon'
 ```
 
 Methods: _get_query()_
@@ -479,11 +445,13 @@ Methods: _get_query()_
 
     <str> the page's normalized title
 
-This is the normalized title of the page with proper case and underscores inserted from the Mediawiki database.
+This is the normalized title of the page from the APIs. Pretty straightforward!
 
 Example:
-```
-gandhi.title: Mahatma_Gandhi
+
+```python
+>>> gandhi.data['title']
+u'Mahatma Gandhi'
 ```
 
 Methods: _get_parse(), get_query(), get_random(), get_restbase(), get_wikidata()_
@@ -496,8 +464,10 @@ Methods: _get_parse(), get_query(), get_random(), get_restbase(), get_wikidata()
 This is the canonical URL formed from Mediawiki convention.
 
 Example:
-```
-gandhi.url: https://en.wikipedia.org/wiki/Mahatma_Gandhi
+
+```python
+>>> gandhi.data['url']
+u'https://en.wikipedia.org/wiki/Mahatma_Gandhi'
 ```
 
 Methods: _get_query(), get_restbase()_
@@ -507,11 +477,13 @@ Methods: _get_query(), get_restbase()_
 
     <str> raw wikitext URL
 
-This is the ostensible direct link to a page's wikitext. However, this link does not resolve correctly in many cases. 
+This is the ostensible direct link to a page's wikitext. However, this link does not always resolve correctly, for instance, if there is a period in the title like 'J.R.R. Tolkien'.
 
 Example:
-```
-gandhi.url_raw: https://en.wikipedia.org/wiki/Mahatma_Gandhi?action=raw
+
+```python
+>>> gandhi.data['url_raw']
+u'https://en.wikipedia.org/wiki/Mahatma_Gandhi?action=raw'
 ```
 
 Methods: _get_query(), get_restbase()_
@@ -519,16 +491,18 @@ Methods: _get_query(), get_restbase()_
 
 ### page.data['views']
 
-    <int> average daily page views for last 60 days
+    <int> average daily page views
 
-We average the daily page views from the last 60 days from [API:Query](https://www.mediawiki.org/wiki/API:Query) [prop=pageviews](https://www.mediawiki.org/w/api.php?action=help&modules=query%2Bpageviews). No way!
+We average the daily page views from the last WEEK from [API:Query](https://www.mediawiki.org/wiki/API:Query) [prop=pageviews](https://www.mediawiki.org/w/api.php?action=help&modules=query%2Bpageviews). No way!
 
 Example:
-```
-gand.views: 21479
+
+```python
+>>> gandhi.data['views']
+21718
 ```
 
-Methods: _get_query()_
+Methods: _get_query(), get_querymore()_
 
 
 ### page.data['watchers']
@@ -538,8 +512,10 @@ Methods: _get_query()_
 This is simply the number of people watching the page from Mediawiki [API:Info](https://www.mediawiki.org/wiki/API:Info). Intriguing!
 
 Example:
-```
-gandhi.watchers: 1724
+
+```python
+>>> gandhi.data['watchers']
+1733
 ```
 
 Methods: _get_query()_
@@ -552,8 +528,10 @@ Methods: _get_query()_
 This is Wikidata [Property:P31 "instance of"](https://www.wikidata.org/wiki/Property:P31), which basically tells us something about what this page is. Incredibly useful if you're not familiar with the title and want to know what kind of data you are looking at.
 
 Example:
-```
-gandhi.what: human
+
+```python
+>>> gandhi.data['what']
+u'human'
 ```
 
 Methods: _get_wikidata()_
@@ -566,8 +544,10 @@ Methods: _get_wikidata()_
 This is the wikibase [item](https://www.wikidata.org/wiki/Wikidata:Glossary#Item) identifier that represents an object, concept, or event in Wikidata.
 
 Example:
-```
-gandhi.wikibase: Q1001
+
+```python
+>>> gandhi.data['wikibase']
+u'Q1001'
 ```
 
 Methods: _get_wikidata()_
@@ -577,21 +557,22 @@ Methods: _get_wikidata()_
 
     <dict> the actual wikidata for a page
 
-This is the collection of wikidata that wptools has managed to gather for a page. Claim labels and properties that have claim values have been resolved into this attribute. As the Wikidata project matures, it will come closer to what we get with ``page.data['infobox']``, but much better because it will have a standardized structure!
+This is the collection of wikidata that wptools has managed to gather for a page. Claim labels and properties that have claim values have been resolved into this attribute. As the Wikidata project matures, it will come closer to what we get with `page.data['infobox']`, but much better because it will have a standardized structure!
 
 Example:
-> ```python
-> >>> gandhi.wikidata
-> {'IMDB': u'nm0003987',
->  'birth': u'+1869-10-02T00:00:00Z',
->  'category': u'Category:Mahatma Gandhi',
->  'citizenship': [u'British Raj', u'India'],
->  'death': u'+1948-01-30T00:00:00Z',
->  'image': u'Portrait Gandhi.jpg',
->  'instance': u'human'}
-> ```
 
-Methods: _get_claims(), get_wikidata()_
+```python
+>>> gandhi.data['wikidata']
+{'IMDB': u'nm0003987',
+ 'birth': u'+1869-10-02T00:00:00Z',
+ 'category': u'Category:Mahatma Gandhi',
+ 'citizenship': [u'British Raj', u'India'],
+ 'death': u'+1948-01-30T00:00:00Z',
+ 'image': u'Portrait Gandhi.jpg',
+ 'instance': u'human'}
+```
+
+Methods: _get_wikidata()_
 
 
 ### page.data['wikidata_url']
@@ -601,8 +582,10 @@ Methods: _get_claims(), get_wikidata()_
 This is simply the URL to a page's Wikidata page.
 
 Example:
-```
-gandhi.wikidata_url: https://www.wikidata.org/wiki/Q1001
+
+```python
+>>> gandhi.data['wikidata_url']
+u'https://www.wikidata.org/wiki/Q1001'
 ```
 
 Methods: _get_parse(), get_query(), get_restbase(), get_wikidata()_
@@ -612,11 +595,87 @@ Methods: _get_parse(), get_query(), get_restbase(), get_wikidata()_
 
     <str> page wikitext
 
-This is the raw wikitext used to render Mediawiki pages. It took me a while to figure out that there is absolutely no hope of reproducing the HTML that results from Mediawiki and its vast ecosystem of templates and add-ons from the raw wikitext. Phenomenal!
+This is the raw wikitext used to render Mediawiki pages. It took me a while to figure out that there is absolutely no hope of reproducing the HTML that results from Mediawiki and its vast ecosystem of templates and add-ons from the raw wikitext yourself (see [Parsoid](https://www.mediawiki.org/wiki/Parsoid)). Phenomenal!
 
 Example:
+
 ```
-gandhi.wikitext: <str(262702)> {{Redirect|Gandhi}}{{pp-move-indef}}{{pp-s...
+Gandhi (en) data
+{
+  wikitext: <str(262663)> {{Redirect|Gandhi}}{{pp-move-indef}}{{pp...
+}
 ```
 
 Methods: _get_parse()_
+
+
+----
+
+
+## Category data
+
+Category (en) data
+{
+  [pageid](#categorydatapageid),
+  [members](#categorydatamembers),
+  [title](#categorydatatitle)
+}
+
+### category.data['pageid']
+
+    <int> category page ID
+
+The category page ID from [API:Random](https://www.mediawiki.org/wiki/API:Random).
+
+Example:
+
+```python
+>>> cat.data['pageid']
+44375025
+```
+
+Methods: _wptools.category(), get_random()_
+
+
+### category.data['members']
+
+    <list> list of category members
+
+This is the list of category members from [API:Categorymembers](https://www.mediawiki.org/wiki/API:Categorymembers).
+
+Example:
+
+```python
+>>> cat.data['members'][:3]
+[{u'ns': 0, u'pageid': 43686772, u'title': u'The Jazz Messengers'},
+ {u'ns': 0, u'pageid': 10932853, u'title': u'Dale Barlow'},
+ {u'ns': 0, u'pageid': 32306397, u'title': u'Mickey Bass'}]
+```
+
+
+### category.data['title']
+
+    <str> the category title
+
+If you do not supply a title, a random category lookup will supply a title.
+
+Example:
+
+```python
+>>> cat = wptools.category()
+en.wikipedia.org (random:14) 🍭
+Category:Jazz Messengers (en) data
+{
+  pageid: 44375025
+  title: Category:Jazz Messengers
+}
+```
+
+Methods: _wptools.category(), get_random()_
+
+
+----
+
+## Site data
+
+TBD
