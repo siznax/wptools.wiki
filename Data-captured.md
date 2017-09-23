@@ -1,46 +1,44 @@
-* [Page data](#pagedata)
-* [Category data](#categorydata)
-* [Site data](#sitedata)
+* [Page data](#page-data)
+* [Category data](#category-data)
+* [Site data](#site-data)
 
 
 ## Page data
 
-{
-  [aliases](#pagedataaliases)
-  [categories](#pagedatacategories),
-  [claims](#pagedataclaims),
-  [contributors](#pagedatacontributors),
-  [description](#pagedatadescription),
-  [exhtml](#pagedataexhtml),
-  [exrest](#pagedataexrest),
-  [extext](#pagedataextext),
-  [extract](#pagedataextract),
-  [files](#pagedatafiles),
-  [html](#pagedatahtml),
-  [image](#pagedataimage),
-  [infobox](#pagedatainfobox)
-  [label](#pagedatalabel),
-  [languages](#pagedatalanguages),
-  [links](#pagedatalinks),
-  [lead](#pagedatalead),
-  [length](#pagedatalength),
-  [links](#pagedatalinks),
-  [modified](#pagedatamodified),
-  [pageid](#pagedatapageid),
-  [parsetree](#pagedataparsetree),
-  [properties](#pagedataproperties),
-  [random](#pagedatarandom),
-  [title](#pagedatatitle),
-  [url](#pagedataurl),
-  [url_raw](#pagedataurl_raw),
-  [views](#pagedataviews),
-  [watchers](#pagedatawatchers),
-  [what](#pagedatawhat),
-  [wikibase](#pagedatawikibase),
-  [wikidata](#pagedatawikidata),
-  [wikidata_url](#pagedatawikidata_url),
-  [wikitext](#pagedatawikitext)
-}
+[aliases](#pagedataaliases)
+[categories](#pagedatacategories),
+[claims](#pagedataclaims),
+[contributors](#pagedatacontributors),
+[description](#pagedatadescription),
+[exhtml](#pagedataexhtml),
+[exrest](#pagedataexrest),
+[extext](#pagedataextext),
+[extract](#pagedataextract),
+[files](#pagedatafiles),
+[html](#pagedatahtml),
+[image](#pagedataimage),
+[infobox](#pagedatainfobox)
+[label](#pagedatalabel),
+[languages](#pagedatalanguages),
+[links](#pagedatalinks),
+[lead](#pagedatalead),
+[length](#pagedatalength),
+[links](#pagedatalinks),
+[modified](#pagedatamodified),
+[pageid](#pagedatapageid),
+[parsetree](#pagedataparsetree),
+[properties](#pagedataproperties),
+[random](#pagedatarandom),
+[title](#pagedatatitle),
+[url](#pagedataurl),
+[url_raw](#pagedataurl_raw),
+[views](#pagedataviews),
+[watchers](#pagedatawatchers),
+[what](#pagedatawhat),
+[wikibase](#pagedatawikibase),
+[wikidata](#pagedatawikidata),
+[wikidata_url](#pagedatawikidata_url),
+[wikitext](#pagedatawikitext)
 
 
 ### page.data['aliases']
