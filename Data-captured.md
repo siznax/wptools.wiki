@@ -179,7 +179,7 @@ Methods: _get_query()_
 
     <str> page extract in limited HTML
 
-This is the [lead section](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Lead_section), or summary, of the page in limited HTML. It is simple markup only; no wikilinks, citations, infoboxes, etc.
+This is the [lead section](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Lead_section), or summary, of the page in limited HTML from [Extension:TextExtracts](https://www.mediawiki.org/wiki/Extension:TextExtracts). It is simple markup only; no wikilinks, citations, infoboxes, etc.
 
 Example:
 
