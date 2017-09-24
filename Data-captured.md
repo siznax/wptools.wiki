@@ -804,7 +804,7 @@ Methods: _get_sites()_
 
     <int> sitewide page views
 
-This is the sitewide pageview data (daily pageview totals for each of the last WEEK) from [Extension:PageViewInfo](https://www.mediawiki.org/wiki/Extension:PageViewInfo) for the wiki site given to `category.get_info(SITE)`.
+This is the sitewide pageviews averaged over the last WEEK from [Extension:PageViewInfo](https://www.mediawiki.org/wiki/Extension:PageViewInfo).
 
 Example:
 
