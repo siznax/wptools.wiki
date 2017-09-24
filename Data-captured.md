@@ -699,9 +699,118 @@ Methods: _wptools.category(), get_random()_
 
 ## Site data
 
-info,
-mostviewed,
-random, 
-site,
-sites,
-siteviews
+[info](#sitedatainfo),
+[mostviewed](#sitedatamostviewed),
+[site](#sitedatasite),
+[sites](#sitedatasites),
+[siteviews](#sitedatasiteviews)
+
+
+### site.data['info']
+
+    <dict> general site info
+
+This is the "general" site info from [API:Siteinfo](https://www.mediawiki.org/wiki/API:Siteinfo) which includes mostly Mediawiki instance parameters like namespaces, magicwords, etc.
+
+Example:
+
+```python
+>>> site.data['info'].keys()[:10]
+[u'invalidusernamechars',
+ u'phpversion',
+ u'imagewhitelistenabled',
+ u'legaltitlechars',
+ u'servername',
+ u'thumblimits',
+ u'linktrail',
+ u'hhvmversion',
+ u'favicon',
+ u'maxarticlesize']
+```
+
+Methods: _get_info()_
+
+
+### site.data['mostviewed']
+
+    <list> the mostviewed pages for this site
+
+This is the list of "mostviewed" pages from [Extension:PageViewInfo](https://www.mediawiki.org/wiki/Extension:PageViewInfo) based on the last day's pageview count. Compare to [The Top 25 Report](https://en.wikipedia.org/wiki/Wikipedia:Top_25_Report).
+
+Example:
+
+```python
+In [12]: site.data['mostviewed'][:10]
+Out[12]:
+[{u'count': 16600645, u'ns': 0, u'title': u'Main Page'},
+ {u'count': 2144801, u'ns': -1, u'title': u'Special:Search'},
+ {u'count': 1980547, u'ns': 0, u'title': u'Curse, Inc.'},
+ {u'count': 523215, u'ns': 0, u'title': u'Antoine-Augustin Parmentier'},
+ {u'count': 330018, u'ns': 0, u'title': u'XHamster'},
+ {u'count': 211041, u'ns': 0, u'title': u'Logical conjunction'},
+ {u'count': 201357,
+  u'ns': 0,
+  u'title': u'Concerns and controversies at the 2008 Summer Olympics'},
+ {u'count': 184652, u'ns': 0, u'title': u'It (2017 film)'},
+ {u'count': 157837, u'ns': -1, u'title': u'Special:Book'},
+ {u'count': 150453, u'ns': 0, u'title': u'Rosh Hashanah'}]
+```
+
+Methods: _get_info()_
+
+
+### site.data['site']
+
+    <str> site ID
+
+This the Wikimedia site ID from [API:Siteinfo](https://www.mediawiki.org/wiki/API:Siteinfo) general info `wikiid` item. 
+
+Example:
+
+```python
+>>> site.data['site']
+u'enwiki'
+```
+
+Methods: _get_info()_
+
+
+### site.data['sites']
+
+    <list> list of Mediawiki sites
+
+This is the comprehensive list of Mediawiki sites hosted by the [Wikimedia foundation](https://wikimediafoundation.org/wiki/Our_projects) (currently 741) from [Extension:SiteMatrix](https://www.mediawiki.org/wiki/Extension:SiteMatrix).
+
+Example:
+
+```python
+>>> sorted(site.data['sites'])[:10]
+[u'https://ab.wikipedia.org',
+ u'https://ace.wikipedia.org',
+ u'https://ady.wikipedia.org',
+ u'https://af.wikibooks.org',
+ u'https://af.wikipedia.org',
+ u'https://af.wikiquote.org',
+ u'https://af.wiktionary.org',
+ u'https://ak.wikipedia.org',
+ u'https://als.wikipedia.org',
+ u'https://am.wikipedia.org']
+```
+
+Methods: _get_sites()_
+
+
+### site.data['siteviews']
+
+    <int> sitewide page views
+
+This is the sitewide pageview data (daily pageview totals for each of the last WEEK) from [Extension:PageViewInfo](https://www.mediawiki.org/wiki/Extension:PageViewInfo) for the wiki site given to `category.get_info(SITE)`.
+
+Example:
+
+```python
+>>> site.data['siteviews']
+240896573
+```
+
+Methods: _get_info()_
