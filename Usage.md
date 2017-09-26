@@ -104,7 +104,7 @@ Use `wptools.category()` to get a category object:
 >>> cat = wptools.category('Category:Humanities')
 ```
 
-Leaving off the title invokes a random _category_ lookup in English:
+Leaving off the title invokes a random _category_ lookup (ns=14) in English:
 
 ```python
 >>> cat = wptools.category()
