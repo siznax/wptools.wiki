@@ -138,7 +138,7 @@ Use `wptools.site()` to get a site object:
 >>> site = wptools.site('de.wikisource.org')
 ```
 
-Get a list of [Wikimedia sites](https://www.mediawiki.org/wiki/Special:SiteMatrix)) with `get_sites()`:
+Get a list of [Wikimedia sites](https://www.mediawiki.org/wiki/Special:SiteMatrix) with `get_sites()`:
 
 ```python
 >>> site.get_sites()
