@@ -175,7 +175,7 @@ Wikisource (de) data
 }
 ```
 
-Leaving off a wiki site gets info about English Wikipedia:
+Leaving off the wiki title gets info about English Wikipedia:
 
 ```python
 >>> site.get_info()
