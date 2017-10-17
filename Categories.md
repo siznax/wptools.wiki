@@ -3,7 +3,7 @@ We get category members via Mediawiki ``API:Categorymembers``:
 * https://www.mediawiki.org/wiki/API:Categorymembers
 * https://www.mediawiki.org/wiki/Manual:Namespace
 
-You can enumerate category members via ``wptools.cat()`` with a category title or pageid, and filter by namespace (0=article, 14=category). You can still get page attributes _for a category_ via ``wptools.page()``.
+You can enumerate category members via ``wptools.category()`` with a category title or pageid, and filter by namespace (0=article, 14=category). You can still get page attributes _for a category_ via ``wptools.page()``.
 
 ```python
 >>> import wptools
