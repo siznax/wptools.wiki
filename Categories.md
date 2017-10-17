@@ -7,13 +7,15 @@ You can enumerate category members via ``wptools.cat()`` with a category title o
 
 ```python
 >>> import wptools
->>> cat = wptools.cat('Category:Book censorship')
+>>> cat = wptools.category('Category:Book censorship')
 Category:Book_censorship (en)
 {
   lang: en
   title: Category:Book_censorship
 }
+```
 
+```python
 >>> cat.get_members()
 en.wikipedia.org (category) Category:Book_censorship
 Category:Book_censorship (en)
@@ -24,7 +26,9 @@ Category:Book_censorship (en)
   title: Category:Book_censorship
 }
 <wptools.category.WPToolsCategory object at 0x10b7069d0>
+```
 
+```python
 >>> cat.members
 [{u'ns': 0, u'pageid': 34848597, u'title': u'Book censorship'},
  {u'ns': 0, u'pageid': 2152, u'title': u'All Quiet on the Western Front'},
