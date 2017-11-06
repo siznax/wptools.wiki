@@ -7,6 +7,7 @@
 * [Data captured](Data-captured)
 * [CLI](CLI)
 * [Contributing](https://github.com/siznax/wptools/blob/master/CONTRIBUTING.md)
+* [Testing](Testing-in-python-2-and-3)
 
 Knowledge base
 
