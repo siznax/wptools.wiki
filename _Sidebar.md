@@ -1,4 +1,4 @@
-[wptools wiki Home](Home)
+[wptools](Home)
 
 * [Install](Install)
 * [Usage](Usage)
