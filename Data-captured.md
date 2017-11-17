@@ -10,6 +10,7 @@
 [claims](#pagedataclaims),
 [contributors](#pagedatacontributors),
 [description](#pagedatadescription),
+[disambiguation](#pagedatadisambiguation),
 [exhtml](#pagedataexhtml),
 [exrest](#pagedataexrest),
 [extext](#pagedataextext),
@@ -124,6 +125,28 @@ u'pre-eminent leader of Indian nationalism during British-ruled India'
 ```
 
 Methods: _get_query(), get_wikidata()_
+
+
+### page.data['disambiguation']
+
+    <int> count of disambiguation links
+
+This indicates that the resulting page is a [disambiguation](https://en.wikipedia.org/wiki/Help:Disambiguation) page. The list of pages that the disambiguation page links to can be found in [page.data['links']](#pagedatalinks).
+
+Example:
+
+```python
+>>> page = wptools.page('Gandhi (disambiguation)').get()
+...
+
+>>> page.data['disambiguation']
+29
+
+>>> pprint(page.data['links'][:3])
+[u'Anne McCue', u'Gandhi (American band)', u'Gandhi (Costa Rican band)']
+```
+
+Methods: _get_query()_
 
 
 ### page.data['exhtml']
