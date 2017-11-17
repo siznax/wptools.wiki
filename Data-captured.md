@@ -30,6 +30,8 @@
 [parsetree](#pagedataparsetree),
 [properties](#pagedataproperties),
 [random](#pagedatarandom),
+[redirected](#pagedataredirected),
+[redirects](#pagedataredirects),
 [title](#pagedatatitle),
 [url](#pagedataurl),
 [url_raw](#pagedataurl_raw),
@@ -142,7 +144,7 @@ Example:
 >>> page.data['disambiguation']
 29
 
->>> pprint(page.data['links'][:3])
+>>> page.data['links'][:3]
 [u'Anne McCue', u'Gandhi (American band)', u'Gandhi (Costa Rican band)']
 ```
 
@@ -410,7 +412,6 @@ This is the list of links found in this page from [API:Links](https://www.mediaw
 Example:
 ```python
 >>> gandhi.data['links'][:3]
->>> pprint(page.data['links'][:3])
 [u'10 Janpath', u'14th Dalai Lama', u'1915 Singapore Mutiny']
 ```
 
@@ -487,7 +488,7 @@ Example:
 Methods: _get_wikidata()_
 
 
-### random
+### page.data['random']
 
     <str> a random Mediawiki title
 
@@ -498,6 +499,43 @@ Example:
 ```python
 >>> gandhi.data['random']
 u'Elfcon'
+```
+
+Methods: _get_query()_
+
+
+### page.data['redirected']
+
+    <list> list of redirects
+
+This is the list of redirects that your query went through to get to the resulting page from [API:Redirects](API:Redirects). 
+
+Example:
+
+```python
+>>> gandhi.data['redirected']
+[{u'from': u'Gandhi', u'to': u'Mahatma Gandhi'}]
+```
+
+Methods: _get_query()_
+
+
+### page.data['redirects']
+
+    <list> list of redirect titles
+
+This is the list of titles that redirect to this page from [API:Redirects]().
+
+Example:
+```python
+
+>>> len(gandhi.data['redirects'])
+53
+
+>>> gandhi.data['redirects'][:3]
+[{u'ns': 0, u'pageid': 55342, u'title': u'Mahatma Ghandi'},
+ {u'ns': 0, u'pageid': 55343, u'title': u'Ghandi'},
+ {u'ns': 0, u'pageid': 155811, u'title': u'Mohandas K. Gandhi'}]
 ```
 
 Methods: _get_query()_
