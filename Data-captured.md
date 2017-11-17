@@ -18,9 +18,9 @@
 [html](#pagedatahtml),
 [image](#pagedataimage),
 [infobox](#pagedatainfobox)
+[iwlinks](#pagedataiwlinks)
 [label](#pagedatalabel),
 [languages](#pagedatalanguages),
-[links](#pagedatalinks),
 [lead](#pagedatalead),
 [length](#pagedatalength),
 [links](#pagedatalinks),
@@ -295,6 +295,23 @@ Example:
 Methods: _get_parse()_
 
 
+### page.data['iwlinks']
+
+    <list> list of interwiki links
+
+This is the list of [interwiki links](https://en.wikipedia.org/wiki/Help:Interwiki_linking) from the page's parsetree.
+
+Example:
+```python
+>>> gandhi.data['links'][:3]
+[u'https://biblio.wiki/wiki/Mohandas_K._Gandhi',
+ u'https://commons.wikimedia.org/wiki/Special:Search/Mohandas_K._Gandhi',
+ u'https://en.wikiquote.org/wiki/Special:Search/Mohandas_K._Gandhi']
+```
+
+Methods: _get_parse()_
+
+
 ### page.data['label']
 
     <str> Wikidata label
@@ -363,16 +380,15 @@ Methods: _get_query()_
 
 ### page.data['links']
 
-    <list> list of interwiki links
+    <list> list of page links
 
-This is the list of [interwiki links](https://en.wikipedia.org/wiki/Help:Interwiki_linking) from the page's parsetree.
+This is the list of links found in this page from [API:Links](https://www.mediawiki.org/wiki/API:Links). This turns out to be super helpful if you've been redirected to a [disambiguation page](https://en.wikipedia.org/wiki/Help:Disambiguation); the page you want is probably in this list.
 
 Example:
 ```python
 >>> gandhi.data['links'][:3]
-[u'https://biblio.wiki/wiki/Mohandas_K._Gandhi',
- u'https://commons.wikimedia.org/wiki/Special:Search/Mohandas_K._Gandhi',
- u'https://en.wikiquote.org/wiki/Special:Search/Mohandas_K._Gandhi']
+>>> pprint(page.data['links'][:3])
+[u'10 Janpath', u'14th Dalai Lama', u'1915 Singapore Mutiny']
 ```
 
 Methods: _get_parse()_
