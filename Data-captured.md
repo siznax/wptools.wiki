@@ -17,8 +17,8 @@
 [files](#pagedatafiles),
 [html](#pagedatahtml),
 [image](#pagedataimage),
-[infobox](#pagedatainfobox)
-[iwlinks](#pagedataiwlinks)
+[infobox](#pagedatainfobox),
+[iwlinks](#pagedataiwlinks),
 [label](#pagedatalabel),
 [languages](#pagedatalanguages),
 [lead](#pagedatalead),
@@ -391,7 +391,7 @@ Example:
 [u'10 Janpath', u'14th Dalai Lama', u'1915 Singapore Mutiny']
 ```
 
-Methods: _get_parse()_
+Methods: _get_query()_
 
 
 ### page.data['modified']
