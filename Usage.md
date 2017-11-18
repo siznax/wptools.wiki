@@ -4,11 +4,11 @@ Simply import wptools to get started:
 >>> import wptools
 ```
 
-* [page usage](#page-usage)
-* [category usage](#category-usage)
-* [site usage](#site-usage)
+* [Page usage](#page-usage)
+* [Category usage](#category-usage)
+* [Site usage](#site-usage)
 
-## page usage
+## Page usage
 
 Use `wptools.page()` to get a page object:
 
@@ -96,7 +96,7 @@ You can skip [request actions](Request-actions) using `skip`:
 See `help(wptools.page)` for more details.
 
 
-## category usage
+## Category usage
 
 Use `wptools.category()` to get a category object:
 
@@ -130,7 +130,7 @@ Category:Jazz Messengers (en) data
 See `help(wptools.category)` for more details.
 
 
-## site usage
+## Site usage
 
 Use `wptools.site()` to get a site object:
 
