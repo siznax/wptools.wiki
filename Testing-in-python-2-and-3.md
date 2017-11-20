@@ -42,12 +42,13 @@ $ python tests/test_advanced.py
 
 **Stress testing**
 
-New features should be [stress tested](https://en.wikipedia.org/wiki/Stress_testing). We get a random language (from over 100 choices) and get a random title from the Wikipedia of that language and do a ``get()``, forever.
+New features should be [stress tested](https://en.wikipedia.org/wiki/Stress_testing). 
 
 ```shell
 python tests/stress.py
 ```
-sample output
+
+We get a random language (from over 100 choices) and get a random title from the Wikipedia of that language and do a ``get()``, forever...
 
 ```shell
 [13](55) https://new.wikipedia.org/wiki/एदि_धर्मं_एदि_न्यायं_(सन्_१९८२या_संकिपा)
