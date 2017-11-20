@@ -31,3 +31,19 @@ Ran 58 tests in 0.507s
 
 OK
 ```
+
+**Advanced tests**
+
+A small number of tests with random lang, title input.
+
+```shell
+$ python tests/test_advanced.py
+```
+
+**Stress testing**
+
+New features should be [stress tested](https://en.wikipedia.org/wiki/Stress_testing). 
+
+```shell
+python tests/stress.py
+```
