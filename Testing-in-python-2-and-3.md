@@ -42,7 +42,7 @@ $ python tests/test_advanced.py
 
 **Stress testing**
 
-New features should be [stress tested](https://en.wikipedia.org/wiki/Stress_testing). We get a random language (from over 100 choices) and get a random title from the Wikipedia at that language and do a ``get()``, forever.
+New features should be [stress tested](https://en.wikipedia.org/wiki/Stress_testing). We get a random language (from over 100 choices) and get a random title from the Wikipedia of that language and do a ``get()``, forever.
 
 ```shell
 python tests/stress.py
