@@ -684,19 +684,20 @@ Methods: _get_wikidata()_
 
     <dict> the actual wikidata for a page
 
-This is the collection of wikidata that wptools has managed to gather for a page. Claim labels and properties that have claim values have been resolved into this attribute. As the Wikidata project matures, it will come closer to what we get with `page.data['infobox']`, but much better because it will have a standardized structure!
+This is the collection of Wikidata for a page presented with labels. As the Wikidata project matures, it will come closer to what we get with `page.data['infobox']`, but much better because it will have a standardized structure!
 
 Example:
 
 ```python
->>> gandhi.data['wikidata']
-{'IMDB': u'nm0003987',
- 'birth': u'+1869-10-02T00:00:00Z',
- 'category': u'Category:Mahatma Gandhi',
- 'citizenship': [u'British Raj', u'India'],
- 'death': u'+1948-01-30T00:00:00Z',
- 'image': u'Portrait Gandhi.jpg',
- 'instance': u'human'}
+>>> len(gandhi.data['wikidata'])
+105
+
+>>> gandhi.data['wikidata'] # snippetd
+...
+u'country of citizenship (P27)': [u'British Raj (Q129286)', u'India (Q668)'],
+ u'date of birth (P569)': u'+1869-10-02T00:00:00Z',
+ u'date of death (P570)': u'+1948-01-30T00:00:00Z',
+...
 ```
 
 Methods: _get_wikidata()_
