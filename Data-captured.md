@@ -692,7 +692,7 @@ Example:
 >>> len(gandhi.data['wikidata'])
 105
 
->>> gandhi.data['wikidata'] # snippetd
+>>> gandhi.data['wikidata'] # snippet
 ...
 u'country of citizenship (P27)': [u'British Raj (Q129286)', u'India (Q668)'],
  u'date of birth (P569)': u'+1869-10-02T00:00:00Z',
