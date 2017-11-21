@@ -81,21 +81,26 @@ Methods: _get_more(), get_querymore()_
 
 ### page.data['claims']
 
-    <dict> Q entity claims that resolve to wikidata labels
+    <dict> Wikidata statements
 
-Claims are Q entities that have labels in different languages. For example [Q1](https://www.wikidata.org/wiki/Q1) is "universe" in English. Claims are collected when fetching wikidata. They are later resolved into labels for the specified language to populate the ``wikidata`` page attribute.
+These are Wikidata page statements reduced to just the entity ("P" property or "Q" item) [claims](https://www.wikidata.org/wiki/Wikidata:Glossary#Claim). Entities are stored in ``page.data['labels']`` and rewritten with labels into ``page.data['wikidata']``
 
 Example:
 
 ```python
 >>> gandhi.data['claims']
-{u'Q129286': 'citizenship',
- u'Q5': 'instance',
- u'Q6512732': 'category',
- u'Q668': 'citizenship'}
+{u'P1003': [u'RUNLRAUTH77108557', u'RUNLRAUTH777162'],
+ u'P1005': [u'29946'],
+ u'P1006': [u'068712030', u'352073632'],
+ u'P1015': [u'90687101'],
+ u'P1017': [u'ADV10274916'],
+ u'P102': [u'Q10225'],
+ u'P103': [u'Q5137'],
+ u'P106': [u'Q82955',
+...
 ```
 
-Methods: _get_claims()_
+Methods: _get_wikidata()_
 
 ### page.data['contributors']
 
