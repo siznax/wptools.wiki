@@ -1,166 +1,243 @@
-We get [Wikidata](https://www.wikidata.org/) from the Wikidata API via [wbgetentities](https://www.wikidata.org/w/api.php?action=help&modules=wbgetentities). Our `data['properties']` are all the Wikidata [properties](https://www.wikidata.org/wiki/Wikidata:Glossary#Entities.2C_items.2C_properties_and_queries) that we listen for (via `wptools.wikidata.LABELS`) when we call `get_wikidata()`. Some of these properties will have a value that we can use immediately. Some of them have [claims](Claims) ("Q values" or "items") which must be [parsed](https://www.mediawiki.org/wiki/API:Presenting_Wikidata_knowledge#Parsing_claims) with another API call (`get_claims()`). 
+We get [Wikidata](https://www.wikidata.org/) from the Wikidata API via [wbgetentities](https://www.wikidata.org/w/api.php?action=help&modules=wbgetentities). We put Wikidata item [statements](https://www.wikidata.org/wiki/Help:Statements) in ``data['claims']`` and put all the entity (either "P" property, or "Q" item) identifiers in ``data['labels']``. We resolve each of the entity [labels](https://www.wikidata.org/wiki/Help:Label) by a series of Wikidata API calls in order to populate ``data['wikidata']``.
 
-We call them "claims" because that is how properties are presented by the Wikidata API (`entities[<item>][claims][<property>]`). We define a selection of properties to capture because the [list of all properties](https://www.wikidata.org/wiki/Wikidata:List_of_properties) is enormous, and growing!
+You can start with an unambiguous title, or a Wikidata item (wikibase ID):
 
-Let's look at an example:
+```pyton
+>>> page = wptools.page('Art Blakey')
 
-```python
->>> art = wptools.page('Art Blakey').get_wikidata()
+>>> page.get_wikidata()
 www.wikidata.org (wikidata) Art Blakey
-www.wikidata.org (claims) Q6581097|Q8341|Q30|Q5|Q9048913
+www.wikidata.org (labels) P646|Q5|P535|P4491|P358|Q15981151|Q8227...
+www.wikidata.org (labels) P3430|P1417|P569|P1977|Q432|P2163|P1266...
 en.wikipedia.org (imageinfo) File:Art Blakey08.JPG
 Art Blakey (en) data
 {
   aliases: <list(2)> Abdullah Ibn Buhaina, Arthur Blakey
-  claims: <dict(5)> Q6581097, Q8341, Q30, Q5, Q9048913
+  claims: <dict(53)> P646, P535, P4491, P358, P434, P166, P2605, P...
   description: American jazz drummer and bandleader
   image: <list(1)> {'kind': 'wikidata-image', u'descriptionshortur...
   label: Art Blakey
+  labels: <dict(77)> P646, Q5, P535, P4491, P358, Q15981151, Q8227...
   modified: <dict(1)> wikidata
   pageid: 299895
-  properties: <dict(10)> P136, P345, P910, P27, P21, P856, P569, P...
+  requests: <list(4)> wikidata, labels, labels, imageinfo
   title: Art_Blakey
   what: human
   wikibase: Q311715
-  wikidata: <dict(10)> website, category, death, citizenship, gend...
+  wikidata: <dict(52)> Discogs artist ID (P1953), award received (...
   wikidata_url: https://www.wikidata.org/wiki/Q311715
 }
 ```
 
-Here are the properties and values we found for [Art Blakey](https://www.wikidata.org/w/api.php?action=wbgetentities&formatversion=2&ids=&languages=en&props=info|claims|descriptions|labels|sitelinks&redirects=yes&sites=enwiki&titles=Art_Blakey) with `get_wikidata()`:
+The Wikidata page claims:
 
 ```python
->>> art.data['properties']
-{u'P136': [u'Q8341'],
+>>> page.data['claims']
+{u'P1006': [u'07522058X'],
+ u'P106': [u'Q386854', u'Q806349', u'Q158852', u'Q36834', u'Q15981151'],
+ u'P1196': [u'Q3739104'],
+ u'P1263': [u'544/000048400'],
+ u'P1266': [u'573917'],
+ u'P1303': [u'Q128309'],
+ u'P1315': [u'1067262'],
+ u'P136': [u'Q8341'],
+ u'P140': [u'Q432'],
+ u'P1412': [u'Q1860'],
+ u'P1417': [u'biography/Art-Blakey'],
+ u'P166': [u'Q935843', u'Q865039'],
+ u'P172': [u'Q49085'],
+ u'P1728': [u'mn0000928942'],
+ u'P1741': [u'82472'],
  u'P18': [u'Art Blakey08.JPG'],
+ u'P19': [u'Q1342'],
+ u'P1953': [u'29977'],
+ u'P1977': [u'82592'],
+ u'P20': [u'Q60'],
+ u'P2019': [u'p6629'],
+ u'P21': [u'Q6581097'],
+ u'P213': [u'0000 0003 6854 5392', u'0000 0001 0869 405X'],
+ u'P214': [u'10032579'],
+ u'P2163': [u'68759'],
+ u'P2168': [u'240740'],
+ u'P227': [u'119053462'],
+ u'P244': [u'n81023040'],
+ u'P2604': [u'532504'],
+ u'P2605': [u'119790'],
+ u'P2639': [u'd8cecd47a76948088a952bb8282c517b'],
+ u'P264': [u'Q885833', u'Q287177', u'Q183387'],
+ u'P268': [u'13891566c'],
+ u'P269': [u'130152145'],
  u'P27': [u'Q30'],
  u'P31': [u'Q5'],
+ u'P3192': [u'Art+Blakey'],
+ u'P3430': [u'w6474h5f'],
  u'P345': [u'nm0086845'],
+ u'P3569': [u'jazz/art-blakey'],
+ u'P358': [u'Q3029867'],
+ u'P373': [u'Art Blakey'],
+ u'P4104': [u'26442'],
+ u'P434': [u'601e7466-eaf5-4a91-9909-ffd770b7e04a'],
+ u'P4491': [u'blakey_art_batterie'],
+ u'P535': [u'6449072'],
  u'P569': [u'+1919-10-11T00:00:00Z'],
  u'P570': [u'+1990-10-16T00:00:00Z'],
+ u'P646': [u'/m/01k9wl'],
+ u'P735': [u'Q8227356'],
  u'P856': [u'http://www.artblakey.com'],
- u'P910': [u'Q9048913']}
+ u'P910': [u'Q9048913'],
+ u'P950': [u'XX854145']}
 ```
 
-And here are the properties and labels we listened for:
+Labels are automatically resolved by ``get_labels()`` (see above status lines). If there are more than fifty (50) labels to resolve, then more calls will be made, that's the API limit. You can minimize the number of requests by specifying just the labels you want with ``wanted_labels()``.
 
 ```python
->>> sorted([{x:art.LABELS[x]} for x in art.LABELS if x in art.data['properties']])
-[{'P136': 'genre'},
- {'P18': 'image'},
- {'P27': 'citizenship'},
- {'P31': 'instance'},
- {'P345': 'IMDB'},
- {'P569': 'birth'},
- {'P570': 'death'},
- {'P856': 'website'},
- {'P910': 'category'}]
+>>> page.data['labels']
+{u'P1006': u'National Thesaurus for Author Names ID',
+ u'P106': u'occupation',
+ u'P1196': u'manner of death',
+ u'P1263': u'NNDB people ID',
+ u'P1266': u'AlloCin\xe9 person ID',
+ u'P1303': u'instrument',
+ u'P1315': u'People Australia ID',
+ u'P136': u'genre',
+ u'P140': u'religion',
+ u'P1412': u'languages spoken, written or signed',
+ u'P1417': u'Encyclop\xe6dia Britannica Online ID',
+ u'P166': u'award received',
+ u'P172': u'ethnic group',
+ u'P1728': u'AllMusic artist ID',
+ u'P1741': u'GTAA ID',
+ u'P18': u'image',
+ u'P19': u'place of birth',
+ u'P1953': u'Discogs artist ID',
+ u'P1977': u'Les Archives du Spectacle ID',
+ u'P20': u'place of death',
+ u'P2019': u'AllMovie artist ID',
+ u'P21': u'sex or gender',
+ u'P213': u'ISNI',
+ u'P214': u'VIAF ID',
+ u'P2163': u'FAST ID',
+ u'P2168': u'SFDb person ID',
+ u'P227': u'GND ID',
+ u'P244': u'Library of Congress authority ID',
+ u'P2604': u'Kinopoisk person ID',
+ u'P2605': u'\u010cSFD person ID',
+ u'P2639': u'Filmportal ID',
+ u'P264': u'record label',
+ u'P268': u'BnF ID',
+ u'P269': u'SUDOC authorities',
+ u'P27': u'country of citizenship',
+ u'P31': u'instance of',
+ u'P3192': u'Last.fm music ID',
+ u'P3430': u'SNAC Ark ID',
+ u'P345': u'IMDb ID',
+ u'P3569': u'Cultureel Woordenboek identifier',
+ u'P358': u'discography',
+ u'P373': u'Commons category',
+ u'P4104': u'Carnegie Hall agent ID',
+ u'P434': u'MusicBrainz artist ID',
+ u'P4491': u'Isidore ID',
+ u'P535': u'Find a Grave grave ID',
+ u'P569': u'date of birth',
+ u'P570': u'date of death',
+ u'P646': u'Freebase ID',
+ u'P735': u'given name',
+ u'P856': u'official website',
+ u'P910': u"topic's main category",
+ u'P950': u'BNE ID',
+ u'Q128309': u'drum kit',
+ u'Q1342': u'Pittsburgh',
+ u'Q158852': u'conductor',
+ u'Q15981151': u'jazz musician',
+ u'Q183387': u'Columbia Records',
+ u'Q1860': u'English',
+ u'Q287177': u'ABC Records',
+ u'Q30': u'United States of America',
+ u'Q3029867': u'Art Blakey discography',
+ u'Q36834': u'composer',
+ u'Q3739104': u'natural causes',
+ u'Q386854': u'drummer',
+ u'Q432': u'Islam',
+ u'Q49085': u'African Americans',
+ u'Q5': u'human',
+ u'Q60': u'New York City',
+ u'Q6581097': u'male',
+ u'Q806349': u'bandleader',
+ u'Q8227356': u'Art',
+ u'Q8341': u'jazz',
+ u'Q865039': u'Bird Award',
+ u'Q885833': u'Blue Note Records',
+ u'Q9048913': None,
+ u'Q935843': u'Grammy Lifetime Achievement Award'}
 ```
 
-Some property values are useful right away:
-
-```
-P856: website = http://www.artblakey.com
-```
-
-So that gets put in `wikidata` with the meaningful label we defined in `wptools.wikidata.LABELS`:
+Finally, we rewrite all of the Wikidata page statements (claims) with the labels we've found, and put it all together in ``data['wikidata']``:
 
 ```python
->>> art.data['wikidata']['website']
-u'http://www.artblakey.com'
+>>> page.data['wikidata']
+{u'AllMovie artist ID (P2019)': u'p6629',
+ u'AllMusic artist ID (P1728)': u'mn0000928942',
+ u'AlloCin\xe9 person ID (P1266)': u'573917',
+ u'BNE ID (P950)': u'XX854145',
+ u'BnF ID (P268)': u'13891566c',
+ u'Carnegie Hall agent ID (P4104)': u'26442',
+ u'Commons category (P373)': u'Art Blakey',
+ u'Cultureel Woordenboek identifier (P3569)': u'jazz/art-blakey',
+ u'Discogs artist ID (P1953)': u'29977',
+ u'Encyclop\xe6dia Britannica Online ID (P1417)': u'biography/Art-Blakey',
+ u'FAST ID (P2163)': u'68759',
+ u'Filmportal ID (P2639)': u'd8cecd47a76948088a952bb8282c517b',
+ u'Find a Grave grave ID (P535)': u'6449072',
+ u'Freebase ID (P646)': u'/m/01k9wl',
+ u'GND ID (P227)': u'119053462',
+ u'GTAA ID (P1741)': u'82472',
+ u'IMDb ID (P345)': u'nm0086845',
+ u'ISNI (P213)': [u'0000 0003 6854 5392', u'0000 0001 0869 405X'],
+ u'Isidore ID (P4491)': u'blakey_art_batterie',
+ u'Kinopoisk person ID (P2604)': u'532504',
+ u'Last.fm music ID (P3192)': u'Art+Blakey',
+ u'Les Archives du Spectacle ID (P1977)': u'82592',
+ u'Library of Congress authority ID (P244)': u'n81023040',
+ u'MusicBrainz artist ID (P434)': u'601e7466-eaf5-4a91-9909-ffd770b7e04a',
+ u'NNDB people ID (P1263)': u'544/000048400',
+ u'National Thesaurus for Author Names ID (P1006)': u'07522058X',
+ u'People Australia ID (P1315)': u'1067262',
+ u'SFDb person ID (P2168)': u'240740',
+ u'SNAC Ark ID (P3430)': u'w6474h5f',
+ u'SUDOC authorities (P269)': u'130152145',
+ u'VIAF ID (P214)': u'10032579',
+ u'award received (P166)': [u'Grammy Lifetime Achievement Award (Q935843)',
+  u'Bird Award (Q865039)'],
+ u'country of citizenship (P27)': u'United States of America (Q30)',
+ u'date of birth (P569)': u'+1919-10-11T00:00:00Z',
+ u'date of death (P570)': u'+1990-10-16T00:00:00Z',
+ u'discography (P358)': u'Art Blakey discography (Q3029867)',
+ u'ethnic group (P172)': u'African Americans (Q49085)',
+ u'genre (P136)': u'jazz (Q8341)',
+ u'given name (P735)': u'Art (Q8227356)',
+ u'image (P18)': u'Art Blakey08.JPG',
+ u'instance of (P31)': u'human (Q5)',
+ u'instrument (P1303)': u'drum kit (Q128309)',
+ u'languages spoken, written or signed (P1412)': u'English (Q1860)',
+ u'manner of death (P1196)': u'natural causes (Q3739104)',
+ u'occupation (P106)': [u'drummer (Q386854)',
+  u'bandleader (Q806349)',
+  u'conductor (Q158852)',
+  u'composer (Q36834)',
+  u'jazz musician (Q15981151)'],
+ u'official website (P856)': u'http://www.artblakey.com',
+ u'place of birth (P19)': u'Pittsburgh (Q1342)',
+ u'place of death (P20)': u'New York City (Q60)',
+ u'record label (P264)': [u'Blue Note Records (Q885833)',
+  u'ABC Records (Q287177)',
+  u'Columbia Records (Q183387)'],
+ u'religion (P140)': u'Islam (Q432)',
+ u'sex or gender (P21)': u'male (Q6581097)',
+ u'\u010cSFD person ID (P2605)': u'119790'}
 ```
 
-But other property values are "claims" that need to be resolved:
+## Further reading
 
-```
-P136: genre = Q8341
-```
-
-Property values that start with "Q" get put into `claims`:
-
-```python
->>> art.claims
-{u'Q30': 'citizenship',
- u'Q5': 'instance',
- u'Q8341': 'genre',
- u'Q9048913': 'category'}
-```
-
-That says that `art` has the Wikidata item [Q8341](https://www.wikidata.org/wiki/Q8341) (jazz) for his _genre_.
-
-When we get unresolved claims, the tool will call `get_claims()` (from above):
-
-```
-www.wikidata.org (claims) Q8341|Q30|Q5|Q9048913
-```
-
-You can find the [claims query](https://www.wikidata.org/w/api.php?action=wbgetentities&formatversion=2&ids=Q8341|Q30|Q5|Q9048913&languages=en&props=labels&redirects=yes&sites=&titles=) in the cache
-
-```python
->>> art.query('claims')
-u'https://www.wikidata.org/w/api.php?action=wbgetentities&formatversion=2&ids=Q8341|Q30|Q5|Q9048913&languages=en&props=labels&redirects=yes&sites=&titles='
-```
-
-We reuse the `action=wbgetentities` query with no title, and "Q values" or items for the `ids` parameter.
-
-We then update the `wikidata` attribute with the fully determined value for each claim:
-
-```python
->>> art.data['wikidata']
-{'IMDB': u'nm0086845',
- 'birth': u'+1919-10-11T00:00:00Z',
- 'category': None,
- 'citizenship': u'United States of America',
- 'death': u'+1990-10-16T00:00:00Z',
- 'genre': u'jazz',
- 'image': u'Art Blakey08.JPG',
- 'instance': u'human',
- 'website': u'http://www.artblakey.com'}
-```
-
-Our `get_wikidata()` query returned many properties which we did not resolve:
-
-```python
->>> len(art.data['wikidata'])
-9
-
->>> j = json.loads(art.cache['wikidata']['response'])
->>> len((j['entities']['Q311715']['claims']))
-46
-```
-
-That is expected because we do not listen for all possible properties, as mentioned above.
-
-You can listen for additional Wikidata properties by extending `wptools.wikidata.LABELS`:
-
-```python
->>> art = wptools.page('Art Blakey')  # flush cache
-
->>> art.update_labels({'P19': 'birthplace'})
-
->>> art.get_wikidata()
-www.wikidata.org (wikidata) Art_Blakey
-www.wikidata.org (claims) Q8341|Q30|Q5|Q1342|Q9048913
-en.wikipedia.org (imageinfo) File:Art Blakey08.JPG
-Art_Blakey (en)
-{
-  claims: <dict(5)> {Q1342, Q30, Q5, Q8341, Q9048913}
-  properties: <dict(10)> {P136, P18, P19, P27, P31, P345, P569, P570, P85...
-  wikidata: <dict(10)> {IMDB, birth, birthplace, category, citizensh...
-  wikidata_url: https://www.wikidata.org/wiki/Q311715
-  ...
-}
-
->>> art.wikidata['birthplace']
-u'Pittsburgh'
-```
-
-Now we know that Art Blakey's birthplace ("Pittsburgh") is Wikidata item [Q1342](https://www.wikidata.org/wiki/Q1342), but we only needed to ask for property [P19](https://www.wikidata.org/wiki/Property:P19) ("place of birth") and we assigned 
-that property a convenient label, `birthplace`.
-
-
-Further reading
----------------
 
 * https://www.mediawiki.org/wiki/Wikibase/DataModel#Overview_of_the_data_model
 * https://www.wikidata.org/wiki/Help:Wikidata_datamodel
@@ -173,3 +250,5 @@ Properties
 * https://www.wikidata.org/wiki/Wikidata:List_of_properties/Generic
 * https://www.wikidata.org/wiki/Wikidata:List_of_properties/Person
 * https://www.wikidata.org/wiki/Wikidata:WikiProject_Taxonomy#Properties_each_item_.28that_deals_with_a_taxon.29_should_have
+
+You can view the [old version of this page](Wikidata-old) too, before we got ALL Wikidata.
