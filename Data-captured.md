@@ -21,6 +21,7 @@
 [infobox](#pagedatainfobox),
 [iwlinks](#pagedataiwlinks),
 [label](#pagedatalabel),
+[labels](#pagedatalabels),
 [languages](#pagedatalanguages),
 [lead](#pagedatalead),
 [length](#pagedatalength),
@@ -348,7 +349,7 @@ Methods: _get_parse()_
 
 This is the [Wikidata label](https://www.wikidata.org/wiki/Help:Label) (common name) in the language specified.
 
-Example:
+Example:d
 
 ```python
 >>> gandhi.data['label']
@@ -356,6 +357,27 @@ u'Mahatma Gandhi'
 ```
 
 Methods: _get_query(), get_wikidata()_
+
+
+### page.data['labels']
+
+    <str> Wikidata entity labels
+
+These are [Wikidata labels](https://www.wikidata.org/wiki/Help:Label), or common names for Wikidata page entities in the language specified needed to present Wikidata claims in ``page.data['wikidata']``.
+
+Example:
+
+```python
+>>> gandhi.data['labels']
+{u'Q808967': u'barrister',
+ u'Q82955': u'politician',
+ u'Q84': u'London',
+ u'Q9089': u'Hinduism',
+ u'Q9441': u'Gautama Buddha',
+...
+```
+
+Methods: _get_labels()_
 
 
 ### page.data['languages']
