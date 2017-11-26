@@ -319,6 +319,7 @@ All the original claims are still there, but we've reduced the labels and wikida
 Simply calling `get()` on a page will automagically fetch extracts, images, infobox data, wikidata, and other metadata via the MediaWiki, Wikidata, and RESTBase APIs.
 
 ```python
+>>> page = wptools.page('Gandhi')
 >>> page.get()
 en.wikipedia.org (query) Gandhi
 en.wikipedia.org (parse) 19379
