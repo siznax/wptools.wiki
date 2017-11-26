@@ -8,7 +8,7 @@
 * [Get all the page info](#get-all-the-page-info)
 * [Get page info in many languages](#get-page-info-in-many-languages)
 * [Get category members](#get-category-members)
-* Get site info
+* [Get site info](#get-site-info)
 * List most popular articles
 
 
@@ -603,3 +603,64 @@ Category:Music (en) data
  {u'ns': 14, u'pageid': 29156321, u'title': u'Category:Music by theme'},
  {u'ns': 14, u'pageid': 1520543, u'title': u'Category:Music-related lists'}]
 ```
+
+### Get site info
+
+Get information about a Mediawiki site:
+
+```python
+>>> site = wptools.site()
+>>> site.get_info('ja.wikipedia.org')
+ja.wikipedia.org (query) siteinfo|siteviews|mostviewed
+ja.wikipedia.org (query) siteviews:uniques
+Wikipedia (ja) data
+{
+  activeusers: 12,838
+  admins: 46
+  articles: 1,085,297
+  edits: 67,419,719
+  images: 84,389
+  info: <dict(50)> invalidusernamechars, phpversion, imagewhitelis...
+  jobs: 13
+  mostviewed: <list(500)> {u'count': 424335, u'ns': 0, u'title': u...
+  pages: 3,197,229
+  queued-massmessages: 0
+  requests: <list(2)> siteinfo, sitevisitors
+  site: jawiki
+  siteviews: 32,197,661
+  users: 1,271,721
+  visitors: 9,777,018
+}
+```
+
+Get top articles:
+
+```python
+>>> site.top()
+jawiki mostviewed articles:
+1. メインページ (424,335)
+2. ブラックフライデー (買い物) (152,257)
+3. 江口のりこ (99,304)
+4. 三島由紀夫 (81,164)
+5. ALWAYS 三丁目の夕日 (57,658)
+6. 坂井真紀 (50,483)
+7. 安室奈美恵 (48,818)
+8. ALWAYS 三丁目の夕日'64 (47,205)
+9. チャットモンチー (40,085)
+10. 安室奈美恵実母殺害事件 (35,773)
+11. 鈴木保奈美 (33,661)
+12. 真瀬樹里 (31,503)
+13. アキラ100% (26,681)
+14. 三島事件 (25,610)
+15. 藤圭子 (25,594)
+16. 平岡瑤子 (24,532)
+17. 感謝祭 (24,361)
+18. 平岡威一郎 (24,201)
+19. ALWAYS 続・三丁目の夕日 (23,072)
+20. 貴乃花光司 (22,910)
+21. 吉田羊 (21,221)
+22. 真野恵里菜 (21,163)
+23. 渡鹿野島 (21,119)
+24. 風吹ジュン (20,571)
+25. 平岡紀子 (20,561)
+``
