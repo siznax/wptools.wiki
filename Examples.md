@@ -6,7 +6,7 @@
 * [Get Wikidata](#get-wikidata)
 * [Minimize Wikidata requests](#minimize-wikidata-requests)
 * [Get all the page info](#get-all-the-page-info)
-* [Get info in lots of languages]()
+* [Get page info in many languages](#get-page-info-in-many-languages)
 * Get category members
 * Get site info
 * List most popular articles
@@ -381,7 +381,7 @@ Mahatma Gandhi (en) data
 }
 ```
 
-## Get info in lots of languages
+## Get page info in many languages
 
 You can get page info in any language supported. Simply use ``lang=(language code)`` like this:
 
