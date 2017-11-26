@@ -604,7 +604,7 @@ Category:Music (en) data
  {u'ns': 14, u'pageid': 1520543, u'title': u'Category:Music-related lists'}]
 ```
 
-### Get site info
+## Get site info
 
 Get information about a Mediawiki site:
 
