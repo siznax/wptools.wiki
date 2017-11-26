@@ -9,7 +9,7 @@
 * [Get page info in many languages](#get-page-info-in-many-languages)
 * [Get category members](#get-category-members)
 * [Get site info](#get-site-info)
-* List most popular articles
+* [List most popular articles](#list-most-popular-articles)
 
 
 ## Get an article extract
@@ -635,34 +635,37 @@ Wikipedia (ja) data
 }
 ```
 
-Get top articles:
+## List most popular articles
+
+Get the [top articles](https://github.com/siznax/wptools/wiki/Data-captured#sitedatamostviewed) for a site:
 
 ```python
->>> site.top()
-jawiki mostviewed articles:
-1. メインページ (424,335)
-2. ブラックフライデー (買い物) (152,257)
-3. 江口のりこ (99,304)
-4. 三島由紀夫 (81,164)
-5. ALWAYS 三丁目の夕日 (57,658)
-6. 坂井真紀 (50,483)
-7. 安室奈美恵 (48,818)
-8. ALWAYS 三丁目の夕日'64 (47,205)
-9. チャットモンチー (40,085)
-10. 安室奈美恵実母殺害事件 (35,773)
-11. 鈴木保奈美 (33,661)
-12. 真瀬樹里 (31,503)
-13. アキラ100% (26,681)
-14. 三島事件 (25,610)
-15. 藤圭子 (25,594)
-16. 平岡瑤子 (24,532)
-17. 感謝祭 (24,361)
-18. 平岡威一郎 (24,201)
-19. ALWAYS 続・三丁目の夕日 (23,072)
-20. 貴乃花光司 (22,910)
-21. 吉田羊 (21,221)
-22. 真野恵里菜 (21,163)
-23. 渡鹿野島 (21,119)
-24. 風吹ジュン (20,571)
-25. 平岡紀子 (20,561)
-```
+>>> site.top('nl.wikipedia.org')
+nl.wikipedia.org (query) siteinfo|siteviews|mostviewed
+nl.wikipedia.org (query) siteviews:uniques
+nlwiki mostviewed articles:
+1. Hoofdpagina (178,350)
+2. Madonna (zangeres) (39,323)
+3. Black Friday (31,406)
+4. Thanksgiving Day (19,185)
+5. Rik Felderhof (11,403)
+6. Thijs van Leer (7,638)
+7. Staten van de Verenigde Staten (6,754)
+8. Sinterklaas (6,643)
+9. Fred Teeven (5,693)
+10. Axelle Red (5,230)
+11. 24 november (3,776)
+12. Sinterklaasjournaal (3,128)
+13. Julia Roberts (3,085)
+14. Yotam Ottolenghi (3,037)
+15. Robbert Dijkgraaf (3,026)
+16. Anouk (2,897)
+17. René Klijn (2,880)
+18. Aubergine (plant) (2,874)
+19. Victoria van het Verenigd Koninkrijk (2,817)
+20. Soefisme (2,794)
+21. Dolly Parton (2,704)
+22. Groningen (provincie) (2,644)
+23. Lijst van chemische elementen (2,639)
+24. Periodiek systeem (2,549)
+25. Taurine (2,546)```
