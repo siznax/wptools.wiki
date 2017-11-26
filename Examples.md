@@ -7,7 +7,7 @@
 * [Minimize Wikidata requests](#minimize-wikidata-requests)
 * [Get all the page info](#get-all-the-page-info)
 * [Get page info in many languages](#get-page-info-in-many-languages)
-* Get category members
+* [Get category members](#get-category-members)
 * Get site info
 * List most popular articles
 
@@ -575,4 +575,31 @@ zh.wikipedia.org (imageinfo) File:Portrait Gandhi.jpg|File:MKGandhi.jpg
   wikidata_url: https://www.wikidata.org/wiki/Q1001
   wikitext: <str(14070)> {{more footnotes|time=2014-01-09T02:16:42...
 }
+```
+
+## Get category members
+
+```python
+>>> cat = wptools.category('Category:Music')
+>>> cat.get_members()
+en.wikipedia.org (categorymembers) Category:Music
+Category:Music (en) data
+{
+  members: <list(43)> {u'ns': 0, u'pageid': 18839, u'title': u'Mus...
+  requests: <list(1)> category
+}
+```
+
+```python
+>>> cat.data['members'][:10]
+[{u'ns': 0, u'pageid': 18839, u'title': u'Music'},
+ {u'ns': 118, u'pageid': 55885548, u'title': u'Draft:Damian Bos'},
+ {u'ns': 2, u'pageid': 55885620, u'title': u'User:Damian Bos/sandbox'},
+ {u'ns': 100, u'pageid': 1474047, u'title': u'Portal:Music'},
+ {u'ns': 14, u'pageid': 17320591, u'title': u'Category:Music by genre'},
+ {u'ns': 14, u'pageid': 45332038, u'title': u'Category:Music by media franchise'},
+ {u'ns': 14, u'pageid': 43461764, u'title': u'Category:Music by geographical categorization'},
+ {u'ns': 14, u'pageid': 32108655, u'title': u'Category:Music by source'},
+ {u'ns': 14, u'pageid': 29156321, u'title': u'Category:Music by theme'},
+ {u'ns': 14, u'pageid': 1520543, u'title': u'Category:Music-related lists'}]
 ```
