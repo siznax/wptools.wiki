@@ -640,6 +640,7 @@ Wikipedia (ja) data
 Get the [top articles](https://github.com/siznax/wptools/wiki/Data-captured#sitedatamostviewed) for a site:
 
 ```python
+>>> site = wptools.site()
 >>> site.top('nl.wikipedia.org')
 nl.wikipedia.org (query) siteinfo|siteviews|mostviewed
 nl.wikipedia.org (query) siteviews:uniques
