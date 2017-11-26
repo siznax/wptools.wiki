@@ -579,6 +579,8 @@ zh.wikipedia.org (imageinfo) File:Portrait Gandhi.jpg|File:MKGandhi.jpg
 
 ## Get category members
 
+Get the members of a MediaWiki [category](https://www.mediawiki.org/wiki/Help:Categories):
+
 ```python
 >>> cat = wptools.category('Category:Music')
 >>> cat.get_members()
