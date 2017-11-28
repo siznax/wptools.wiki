@@ -1,9 +1,13 @@
 A page's image can come from the _pageimage_ or _thumbnail_ via `get_query()`, from an [Infobox](https://en.wikipedia.org/wiki/Template:Infobox) (via `get_parse()`), from Wikidata [Property:P18](https://www.wikidata.org/wiki/Property:P18) (via `get_wikidata()`), or from the [RESTBase](https://www.mediawiki.org/wiki/RESTBase) image or thumb (via `get_rest()`). 
 
-All images are stored in the `images` attribute:
+Image info is fetched by `get_imageinfo()` automatically, and stored in ``page.data['image']``:
 
 ```python
-images = [
+>>> page = wptools.page()
+>>> page.get()
+en.wikipedia.org (imageinfo) IMAGE_FILES
+>>> page.data['image']
+[
   {'kind': 'parse-image',     <imageinfo>},  # get_parse()
   {'kind': 'parse-cover',     <imageinfo>},  # get_parse()
   {'kind': 'query-pageimage', <imageinfo>},  # get_query()
@@ -14,20 +18,41 @@ images = [
 ]
 ```
 
-Image info is supplied by `get_imageinfo()` automatically:
+You can access image data more easily with ``page.images()``:
 
 ```python
->>> page = wptools.page().get_parse()
-en.wikipedia.org (parse) Let_It_Be
-en.wikipedia.org (imageinfo) File:LetItBe.jpg
-...
+>>> page = wptools.page('Great Wave')
+>>> page.get()
+>>> page.images('kind')
+[{'kind': 'query-pageimage'},
+ {'kind': 'query-thumbnail'},
+ {'kind': 'wikidata-image'},
+ {'kind': 'wikidata-image'},
+ {'kind': 'restbase-original'},
+ {'kind': 'restbase-thumb'}]
 ```
 
-and can be queried with the `pageimage(~kind)` method:
+```python
+>>> page.images(['kind','file'])
+[{'file': u'File:Tsunami by hokusai 19th century.jpg',
+  'kind': 'query-pageimage'},
+ {'file': u'File:Tsunami by hokusai 19th century.jpg',
+  'kind': 'query-thumbnail'},
+ {'file': u'File:Great Wave off Kanagawa2.jpg', 'kind': 'wikidata-image'},
+ {'file': u'File:Katsushika Hokusai - Thirty-Six Views of Mount Fuji- The Great Wave Off the Coast of Kanagawa - Google Art Project.jpg',
+  'kind': 'wikidata-image'},
+ {'file': u'File:Tsunami by hokusai 19th century.jpg',
+  'kind': 'restbase-original'},
+ {'file': u'File:320px-Tsunami by hokusai 19th century.jpg',
+  'kind': 'restbase-thumb'}]
+```
 
 ```python
->>> page.pageimage('cover')['url']
-u'https://upload.wikimedia.org/wikipedia/en/2/25/LetItBe.jpg'
+>>> page.images(['kind','file'], token='wikidata')
+[{'file': u'File:Great Wave off Kanagawa2.jpg', 
+  'kind': 'wikidata-image'},
+ {'file': u'File:Katsushika Hokusai - Thirty-Six Views of Mount Fuji- The Great Wave Off the Coast of Kanagawa - Google Art Project.jpg',
+  'kind': 'wikidata-image'}]
 ```
 
 Further reading
