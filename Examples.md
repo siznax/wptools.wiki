@@ -374,7 +374,7 @@ Mahatma Gandhi (en) data
 
 ## Get page info in many languages
 
-You can get page info in any language supported. Simply use the ``lang=``[language code](Language-Codes) keyword argument like this:
+You can get page info in any language supported by the target MediaWiki site. Simply use the ``lang=``[language code](Language-Codes) keyword argument like this:
 
 ### Arabic page
 
