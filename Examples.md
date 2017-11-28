@@ -133,8 +133,8 @@ Blue Train (album) (en) data
 }
 ```
 ```python
->>> page.images(['url'])
-[{u'url': u'https://upload.wikimedia.org/wikipedia/en/6/68/John_Coltrane_-_Blue_Train.jpg'}]
+>>> page.images()[0]['url']
+u'https://upload.wikimedia.org/wikipedia/en/6/68/John_Coltrane_-_Blue_Train.jpg'
 ```
 
 ![Blue Train](https://upload.wikimedia.org/wikipedia/en/6/68/John_Coltrane_-_Blue_Train.jpg)
