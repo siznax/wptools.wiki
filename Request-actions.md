@@ -11,8 +11,8 @@ Getting data in wptools centers on request "actions". We make API requests to ge
 | Action    | Method          | Description |
 | --------- | --------------- | ----------- |
 | *         | get()           | some mix of all actions below |
-| claims    | get_claims()    | Wikidata:API [action=wbgetentities](https://www.wikidata.org/w/api.php?action=help&modules=wbgetentities) request for Q entity labels |
 | imageinfo | get_imageinfo() | Mediawiki [API:Imageinfo](https://www.mediawiki.org/wiki/API:Imageinfo) request for image info |
+| labels    | get_labels()    | Wikidata:API [action=wbgetentities](https://www.wikidata.org/w/api.php?action=help&modules=wbgetentities) request for entity labels |
 | parse     | get_parse()     | MediaWiki:API [action=parse](https://en.wikipedia.org/w/api.php?action=help&modules=parse) request for parsetree/infobox data |
 | query     | get_query()     | MediaWiki:API [action=query](https://en.wikipedia.org/w/api.php?action=help&modules=query) request for extracts, image, etc. |
 | querymore | get_more()      | MediaWiki:API [action=query](https://en.wikipedia.org/w/api.php?action=help&modules=query) request for files, categories, views, etc. |
@@ -23,8 +23,8 @@ Getting data in wptools centers on request "actions". We make API requests to ge
 ```
 page.cache
 {
-  claims:    {query, response, info},
   imageinfo: {query, response, info},
+  labels:    {query, response, info},
   parse:     {query, response, info},
   query:     {query, response, info},
   querymore: {query, response, info},
