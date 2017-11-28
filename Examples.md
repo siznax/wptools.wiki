@@ -64,16 +64,11 @@ Frida Kahlo (en) data
 }
 ```
 ```python
->>> page.pageimage()
-['query-pageimage', 'query-thumbnail']
-```
-```python
->>> page.pageimage('page')['url']
-u'https://upload.wikimedia.org/wikipedia/commons/0/06/Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg'
-```
-```python
->>> page.pageimage('thumb')['url']
-u'https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg/160px-Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg'
+>>> page.images(['kind','url'])
+[{'kind': 'query-pageimage',
+  u'url': u'https://upload.wikimedia.org/wikipedia/commons/0/06/Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg'},
+ {'kind': 'query-thumbnail',
+  'url': u'https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg/160px-Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg'}]
 ```
 
 ![Frida Kahlo](https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg/160px-Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg)
@@ -138,12 +133,8 @@ Blue Train (album) (en) data
 }
 ```
 ```python
->>> page.pageimage()
-['parse-cover']
-```
-```python
->>> page.pageimage('cover')['url']
-u'https://upload.wikimedia.org/wikipedia/en/6/68/John_Coltrane_-_Blue_Train.jpg'
+>>> page.images(['url'])
+[{u'url': u'https://upload.wikimedia.org/wikipedia/en/6/68/John_Coltrane_-_Blue_Train.jpg'}]
 ```
 
 ![Blue Train](https://upload.wikimedia.org/wikipedia/en/6/68/John_Coltrane_-_Blue_Train.jpg)
