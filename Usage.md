@@ -39,7 +39,7 @@ The default language is 'en' (English):
 }
 ```
 
-If you specify only a language, you get a random page in that language:
+If you specify only a language, you get a random Wikipedia page in that language:
 
 ```python
 >>> page = wptools.page(lang='zh')
@@ -51,7 +51,7 @@ zh.wikipedia.org (random) 🍰
 }
 ```
 
-If you specify only a wiki site, you get a random lookup in English:
+If you specify only a wiki site, you get a random page from that site:
 
 ```python
 >>> page = wptools.page(wiki='en.wikiquote.org')
