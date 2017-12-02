@@ -20,7 +20,7 @@ RESTBase /page/ entry points: [
   u'wikitext']
 ```
 
-RESTBase ``/page`` entry points that require only a title will yield a useful result.For example, ``/page/summary``:
+RESTBase `/page/` entry points that require only a title will yield a useful result. For example, `/page/summary`:
 
 ```python
 >>> page = wptools.page('Mount Everest')
