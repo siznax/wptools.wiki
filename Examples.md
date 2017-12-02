@@ -35,7 +35,7 @@ Ella Fitzgerald (en) data
 Compare to [RESTBase](RESTBase) extracts:
 
 ```python
->>> page.get_restbase('summary')
+>>> page.get_restbase('/page/summary/')
 en.wikipedia.org (restbase) /page/summary/Ella Fitzgerald
 Ella Fitzgerald (en) data
 {
@@ -82,7 +82,7 @@ The most performant way to get article HTML is via [RESTBase](RESTBase).
 >>> page = wptools.page('Buddha')
 ```
 ```python
->>> page.get_restbase('html')
+>>> page.get_restbase('/page/html/')
 en.wikipedia.org (restbase) /page/html/Buddha
 Buddha (en) data
 {
