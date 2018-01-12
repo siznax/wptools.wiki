@@ -14,6 +14,7 @@ Knowledge base
 * [Categories](Categories)
 * [DBPedia](DBPedia)
 * [Extracts](Extracts)
+* [GraphQL](GraphQL)
 * [Hovercards](Hovercards)
 * [Images](Images)
 * [Infoboxes](Infoboxes)
