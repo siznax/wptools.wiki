@@ -1,0 +1,1 @@
+Wikimedia is [exploring](https://phabricator.wikimedia.org/T173214) implementing a [GraphQL](http://graphql.org/) interface by "implement[ing] a simple GraphQL wrapper on top of the Wikibase API in order to see how it could be implemented in practice".
