@@ -1,4 +1,4 @@
-Getting data in wptools centers on request "actions". We make API requests to get data, and then we assign values from the data to select [data members](Data-captured). Most actions map to a ``get_{action}`` method. All request actions are cached except `random` requests, which are repeatable.
+Getting data in wptools centers on request "actions". We make API requests to get data, and then we assign values from the data to select [data members](Data-captured). Most actions map to a ``get_{action}`` method. All request actions are cached to prevent requests for the same data.
 
 * [Page actions](#page-actions)
 * [Category actions](#category-actions)
@@ -20,6 +20,8 @@ Getting data in wptools centers on request "actions". We make API requests to ge
 | restbase  | get_restbase()  | RESTBase [/page/](https://en.wikipedia.org/api/rest_v1/) requests for page content |
 | wikidata  | get_wikidata()  | Wikidata:API [action=wbgetentities](https://www.wikidata.org/w/api.php?action=help&modules=wbgetentities) for page wikidata |
 
+### page.cache
+
 ```
 page.cache
 {
@@ -40,9 +42,12 @@ page.cache
 | categorymembers | get_members() | Mediawiki [API:Categorymembers](https://www.mediawiki.org/wiki/API:Categorymembers) for category members |
 | random:14       | get_random()  | Mediawiki [API:Random](https://www.mediawiki.org/wiki/API:Random) for random category (ns=14) |
 
+### category.cache
+
 ```
 category.cache
 {
+  category: {query, response, info},
   category: {query, response, info},
 }
 ```
@@ -55,6 +60,8 @@ category.cache
 | siteinfo     | get_info()  | Mediawiki [API:Siteinfo](https://www.mediawiki.org/wiki/API:Siteinfo) and [Extension:PageViewInfo](https://www.mediawiki.org/wiki/Extension:PageViewInfo) for site info |
 | sitematrix   | get_sites() | Wikimedia Commons [Extension:SiteMatrix](https://www.mediawiki.org/wiki/Extension:SiteMatrix) for sitematrix and a randomly selected site |
 | sitevisitors | get_info()  | Mediawiki [Extension:PageViewInfo](https://www.mediawiki.org/wiki/Extension:PageViewInfo) for sitewide unique visitors |
+
+### site.cache
 
 ```
 site.cache
