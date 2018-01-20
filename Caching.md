@@ -15,6 +15,9 @@ The cache attribute contains:
 You can access the cache directly (e.g. `page.cache`), or you can use the convenience methods `page.query()`, `page.info()`, and `page.response()`:
 
 ```python
+>>> page = wptools.page()
+>>> page.get()
+
 >>> page.query()
 ['imageinfo', 'restbase', 'labels', 'parse', 'wikidata', 'query']
 ```
