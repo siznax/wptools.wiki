@@ -5,6 +5,7 @@
 * [Examples](Examples)
 * [Request actions](Request-actions)
 * [Data captured](Data-captured)
+* [Caching](Caching)
 * [CLI wptool](CLI-wptool)
 * [Contributing](https://github.com/siznax/wptools/blob/master/CONTRIBUTING.md)
 * [Testing](Testing-in-python-2-and-3)
