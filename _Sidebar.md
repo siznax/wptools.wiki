@@ -14,12 +14,12 @@ Knowledge base
 
 * [Categories](Categories)
 * [DBPedia](DBPedia)
-* [Dumps](Dumps) ⭐️ 
+* [Dumps](Dumps) ⭐️
 * [Extracts](Extracts)
 * [GraphQL](GraphQL)
 * [Hovercards](Hovercards)
 * [Images](Images)
-* [Infoboxes](Infoboxes)
+* [Infoboxes](Infoboxes) ⭐️
 * [Language Codes](Language-Codes)
 * [Parse tree](Parse-tree)
 * [Parsoid](Parsoid)
