@@ -55,3 +55,49 @@ Mahatma Gandhi (en) data
  'signature': 'Mohandas K. Gandhi signature.svg',
  'spouse': '{{marriage|[[Kasturba Gandhi]]|1883|1944|end|=|died}}'}
 ```
+
+### Alternate parser
+
+Sometimes the wikitext in an Infobox is not easily transformed into a dict. In those cases, we try a more general approach that results in a pretty verbose data structure, but it's probably better than nothing:
+
+```python
+>>> page = wptools.page('Okapi', lang='fr')
+>>> page.get_parse()
+fr.wikipedia.org (parse) Okapi
+Okapi (fr) data
+{
+  infobox: <dict(2)> count, boxes
+  ...
+}
+```
+
+```python
+>>> page.data['infobox']['count']
+13
+
+>>> page.data['infobox']['boxes']
+[{u'Taxobox d\xe9but': [[{'index': '1'}, 'animal'],
+   [{'index': '2'}, "''Okapia johnstoni''"],
+   [{'index': '3'}, 'Okapi2.jpg'],
+   [{'index': '4'}, 'Okapi']]},
+ {'Taxobox': [[{'index': '1'}, 'embranchement'],
+   [{'index': '2'}, 'Chordata']]},
+ {'Taxobox': [[{'index': '1'}, 'classe'], [{'index': '2'}, 'Mammalia']]},
+ {'Taxobox': [[{'index': '1'}, 'sous-classe'], [{'index': '2'}, 'Theria']]},
+ {'Taxobox': [[{'index': '1'}, 'ordre'], [{'index': '2'}, 'Artiodactyla']]},
+ {'Taxobox': [[{'index': '1'}, 'famille'], [{'index': '2'}, 'Giraffidae']]},
+ {'Taxobox taxon': [[{'index': '1'}, 'animal'],
+   [{'index': '2'}, 'genre'],
+   [{'index': '3'}, 'Okapia'],
+   [{'index': '4'}, '[[Edwin Ray Lankester|Lankester]], [[1901]]']]},
+ {'Taxobox taxon': [[{'index': '1'}, 'animal'],
+   [{'index': '2'}, u'esp\xe8ce'],
+   [{'index': '3'}, 'Okapia johnstoni'],
+   [{'index': '4'}, '([[Philip Lutley Sclater|Sclater]], [[1901]])']]},
+ {'Taxobox synonymes': [[{'index': '1'},
+    "* ''Equus johnstoni'' <small>P.L. Sclater, 1901</small>"]]},
+ {'Taxobox UICN': [[{'index': '1'}, 'EN'], [{'index': '2'}, 'A2abcd+4abcd']]},
+ {u'Taxobox r\xe9partition': [[{'index': '1'}, 'Okapi map.jpg']]},
+ {u'Taxobox r\xe9partition': [[{'index': '1'}, 'Okapi distribution.PNG']]},
+ {'Taxobox fin': []}]
+```
