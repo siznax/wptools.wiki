@@ -1,7 +1,8 @@
-We're getting the Infoboxes from parse tree XML, and converting it to a dict with [`wptools.utils.template_to_dict()`](https://github.com/siznax/wptools/blob/master/wptools/utils.py).
+We're getting the Infoboxes from [parse tree XML](https://www.mediawiki.org/wiki/API:Parsing_wikitext), and converting it to a dict with [`wptools.utils.template_to_dict()`](https://github.com/siznax/wptools/blob/master/wptools/utils.py).
 
 * https://en.wikipedia.org/wiki/Help:Infobox
 * https://meta.wikimedia.org/wiki/Wiki_syntax
+* https://www.mediawiki.org/wiki/API:Parsing_wikitext
 
 Getting data from [Infoboxes](https://en.wikipedia.org/wiki/Template:Infobox) may be unavoidable, but getting [Wikidata](https://www.wikidata.org) (via ``page.get_wikidata()``) is preferred. Wikidata is [structured](https://www.wikidata.org/wiki/Wikidata:Introduction) but sometimes data poor, while Infoboxen are unstructured and frequently data rich. Please consider [updating Wikidata](https://www.wikidata.org/wiki/Wikidata:Contribute) if the information you want is only available in a MediaWiki instance so that others may benefit from open, [linked data](https://en.wikipedia.org/wiki/Linked_data).
 
