@@ -14,7 +14,7 @@ Knowledge base
 
 * [Categories](Categories)
 * [DBPedia](DBPedia)
-* [Dumps](Dumps) 👀
+* [Dumps](Dumps) 🌟
 * [Extracts](Extracts)
 * [GraphQL](GraphQL)
 * [Hovercards](Hovercards)
