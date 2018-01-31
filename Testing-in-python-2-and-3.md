@@ -54,6 +54,9 @@ We get a random language (from over 100 choices) and get a random title from the
 $ python tests/stress.py
 WPTOOLS STRESS TEST Thu Dec  7 18:55:46 2017 delay: 3 lang: 110 pages: +
 ========================================================================
+Python 3.6.3 (default, Oct  4 2017, 06:09:38)
+[GCC 4.2.1 Compatible Apple LLVM 9.0.0 (clang-900.0.37)]
+------------------------------------------------------------------------
 [1] 7 1.4 https://mg.wikipedia.org/wiki/Beaulieu,_Ardèche
 Q317367 44.3617°N 4.2344°E / 44.3617; 4.2344I **Beaulieu, Ardèche** dia
 [2] 7 1.1 https://sr.wikipedia.org/wiki/Владан_Дујовић
