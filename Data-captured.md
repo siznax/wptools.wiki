@@ -6,6 +6,7 @@
 ## Page data
 
 [aliases](#pagedataaliases),
+[assessments](#pagedataassessments),
 [categories](#pagedatacategories),
 [claims](#pagedataclaims),
 [contributors](#pagedatacontributors),
@@ -60,6 +61,30 @@ Example:
 ```
 
 Methods: _get_query()_, _get_wikidata()_
+
+
+### page.data['assessments']
+
+    <list> page assessments by Wikiprojects
+
+This is the list of quality assessments assigned to the article by various Wikiprojects from [Extension:PageAssessments](https://www.mediawiki.org/wiki/Extension:PageAssessments) according to the [Wikipedia quality scale](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Wikipedia/Assessment#Quality_scale).
+
+Example:
+```python
+>>> gandhi.data['assessments']
+{u'Alternative Views': {u'class': u'GA', u'importance': u'High'},
+ u'Biography': {u'class': u'GA', u'importance': u''},
+ u'Hinduism': {u'class': u'GA', u'importance': u'Top'},
+ u'India': {u'class': u'GA', u'importance': u'Top'},
+ u'Pakistan': {u'class': u'GA', u'importance': u'Mid'},
+ u'Philosophy': {u'class': u'GA', u'importance': u'High'},
+ u'Politics': {u'class': u'GA', u'importance': u'Top'},
+ u'Religion': {u'class': u'GA', u'importance': u'Top'},
+ u'South Africa': {u'class': u'GA', u'importance': u'High'},
+ u'Wikipedia 1.0': {u'class': u'GA', u'importance': u'High'}}
+```
+
+Methods: _get_query()_
 
 
 ### page.data['categories']
