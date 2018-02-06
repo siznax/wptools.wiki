@@ -59,7 +59,7 @@ Example:
  u'Bapu']
 ```
 
-Methods: _get_wikidata()_
+Methods: _get_query()_, _get_wikidata()_
 
 
 ### page.data['categories']
