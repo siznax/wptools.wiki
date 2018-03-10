@@ -1,8 +1,8 @@
+# Welcome to the wptools wiki
+
 [![pypi](https://img.shields.io/pypi/v/wptools.svg)](https://pypi.python.org/pypi/wptools/)
 [![travis](https://api.travis-ci.org/siznax/wptools.svg?branch=master)](https://travis-ci.org/siznax/wptools)
 [![coveralls](https://coveralls.io/repos/github/siznax/wptools/badge.svg?branch=master)](https://coveralls.io/github/siznax/wptools)
-
-# Welcome to the wptools wiki
 
 If you are in a hurry, take a look at our fine [examples](https://github.com/siznax/wptools/wiki/Examples), or the menu on the right to dive in.
 
