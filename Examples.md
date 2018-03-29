@@ -116,7 +116,7 @@ Fela Kuti (en) data
 
 ## Get cover images
 
-Most media (album, book, film, etc.) cover images on Wikipedia appear in an [Infobox](https://en.wikipedia.org/wiki/Template:Infobox). For convenience, we put "cover" files from infoboxes in the ``image`` attribute.
+Most media (album, book, film, etc.) cover images on Wikipedia appear in an [Infobox](https://en.wikipedia.org/wiki/Template:Infobox). For convenience, we put "cover" files from infoboxes in the [`image`](https://github.com/siznax/wptools/wiki/Data-captured#pagedataimage) attribute.
 
 ```python
 >>> page = wptools.page('Blue Train (album)')
