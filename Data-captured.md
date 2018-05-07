@@ -7,6 +7,7 @@
 
 [aliases](#pagedataaliases),
 [assessments](#pagedataassessments),
+[backlinks](#pagedatabacklinks),
 [categories](#pagedatacategories),
 [claims](#pagedataclaims),
 [contributors](#pagedatacontributors),
@@ -82,6 +83,22 @@ Example:
  u'Religion': {u'class': u'GA', u'importance': u'Top'},
  u'South Africa': {u'class': u'GA', u'importance': u'High'},
  u'Wikipedia 1.0': {u'class': u'GA', u'importance': u'High'}}
+```
+
+Methods: _get_query()_
+
+
+### page.data['backlinks']
+
+    <list> list of pages that link to this page
+
+This is the list backlinks from [API:Backlinks](https://www.mediawiki.org/wiki/API:Backlinks). 
+
+Example:
+
+```python
+>>> len(gandhi.data['backlinks'])
+3567
 ```
 
 Methods: _get_query()_
