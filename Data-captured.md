@@ -101,7 +101,7 @@ Example:
 3567
 ```
 
-Methods: _get_query()_
+Methods: _get_more()_, _get_querymore()_
 
 
 ### page.data['categories']
