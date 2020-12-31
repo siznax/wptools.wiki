@@ -4,7 +4,7 @@
 [![travis](https://api.travis-ci.org/siznax/wptools.svg?branch=master)](https://travis-ci.org/siznax/wptools)
 [![coveralls](https://coveralls.io/repos/github/siznax/wptools/badge.svg?branch=master)](https://coveralls.io/github/siznax/wptools)
 
-### Next release: [v0.4.18](https://github.com/siznax/wptools/milestone/9) 🤞
+### Next release: [v0.5](https://github.com/siznax/wptools/milestone/9) by 31 Jan 2021!
 
 If you are in a hurry, take a look at our fine [examples](https://github.com/siznax/wptools/wiki/Examples), or the menu on the right to dive in.
 
